@@ -1,5 +1,5 @@
 # TeraStitcher
-### A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images
+#### A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/master/artworks/overview.png" width="95%" height="95%">
 

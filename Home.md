@@ -1,4 +1,4 @@
-#  ![](https://code.google.com/p/terastitcher/logo?cct=1344094330) TeraStitcher
+# TeraStitcher
 A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images [(BMC Bioinformatics 2012, 13:316)](http://www.biomedcentral.com/1471-2105/13/316) 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/master/artworks/overview.png" width="95%" height="95%">

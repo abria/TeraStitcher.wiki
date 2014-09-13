@@ -1,3 +1,3 @@
 <todo>
-![](http://terastitcher.googlecode.com/svn/wiki/pipeline5.png)
+![](https://raw.githubusercontent.com/abria/TeraStitcher/master/artworks/overview.png)
 prova

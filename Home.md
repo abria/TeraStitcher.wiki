@@ -1,5 +1,5 @@
 #  ![](https://code.google.com/p/terastitcher/logo?cct=1344094330) TeraStitcher
-A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images [(BMC Bioinformatics 2012, 13:316)](http://www.biomedcentral.com/1471-2105/13/316)
+A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images [(BMC Bioinformatics 2012, 13:316)](http://www.biomedcentral.com/1471-2105/13/316) <img src="https://code.google.com/p/terastitcher/logo?cct=1344094330" width="50%" height="50%">
 
 Developed by:
 * _Alessandro Bria_ (email: a.bria@unicas.it), Post-Doctoral Fellow at University of Cassino and L.M., Cassino (Italy)

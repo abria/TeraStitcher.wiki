@@ -1,4 +1,4 @@
-#  ![](https://code.google.com/p/terastitcher/logo?cct=1344094330) TeraStitcher v. 1.4.0
+#  ![](https://code.google.com/p/terastitcher/logo?cct=1344094330) TeraStitcher
 A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images [(BMC Bioinformatics 2012, 13:316)](http://www.biomedcentral.com/1471-2105/13/316)
 
 Developed by:

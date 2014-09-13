@@ -8,3 +8,7 @@
 * [Demo]()
 * [Built-in plugins]()
 * [FAQ]()
+
+About
+* [Publications]()
+* [License]()

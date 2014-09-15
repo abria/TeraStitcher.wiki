@@ -37,4 +37,4 @@ _Supervisor and co-developer_
 * data subset selection
 * support for sparse data
 * regular expression based matching for image filenames
-* i/o plugin-based architecture
+* i/o plugin-based architecture ![](http://www.animatedgif.net/new/new2_e0.gif)

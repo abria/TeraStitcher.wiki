@@ -9,11 +9,13 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 <img src="https://avatars2.githubusercontent.com/u/8734882?v=2&s=460" width="70" height="70"><br>
 [Alessandro Bria](https://github.com/abria) (email: [a.bria@unicas.it](mailto:a.bria@unicas.it))<br>
-Post-Doctoral Fellow at University of Cassino and L.M., Cassino (Italy)<br><br>
+Post-Doctoral Fellow at University of Cassino and L.M. (Italy)<br>
+_Main developer_
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/giannello.jpg" width="70" height="70"><br>
 [Giulio Iannello](http://www.grid.unina.it/individual/iannello/) (email: [g.iannello@unicampus.it](mailto:g.iannello@unicampus.it))<br>
 Full Professor at University Campus Bio-Medico of Rome, Rome (Italy)
+_Supervisor and co-developer_
 
 ***
 

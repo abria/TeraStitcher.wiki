@@ -7,9 +7,15 @@
 * [Stitching pipeline]()
 * [Command line interface]()
 * [Demo]()
-* [Built-in plugins]()
+* [Supported volume formats]()
+* [Built-in I/O plugins]()
 * [FAQ]()
 
+###[Developer's guide]()
+* [Write an I/O plugin: example]()
+* [Plugin-API details]()
+
 ###About
+* [Contributors]()
 * [Publications]()
 * [License]()

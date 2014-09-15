@@ -5,8 +5,28 @@
 
 TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled microscopy images even on workstations with relatively limited resources of memory (\<8 GB) and processing power. It exploits the knowledge of approximate tile positions and uses ad-hoc strategies and algorithms designed for such very large datasets. The produced images can be saved into a multiresolution representation to be efficiently visualized (see <a href="https://github.com/abria/TeraStitcher/wiki/Vaa3D-TeraFly">Vaa3D-TeraFly</a>) and processed.
 
-<p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Integrated Research Centre of <a href="http://www.unicampus.it/">Università Campus Bio-Medico of Rome</a> (Italy).</p>
+<p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Integrated Research Centre of <a href="http://www.unicampus.it/">University Campus Bio-Medico of Rome</a> (Italy).</p>
 
+## Quick navigation
+<ul><li><a href="https://github.com/abria/TeraStitcher/wiki" style="font-weight: bold;">GitHub Wiki</a></li>
+<li><a href="https://github.com/abria/TeraStitcher/wiki/Download-and-install">Download and install</a></li>
+<li><a href="https://github.com/abria/TeraStitcher/wiki/User's-guide">User's guide</a></li>
+<li><a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide">Developer's guide</a></li>
+<li><a href="">License</a></li>
+</ul>
+
+## Main features
+<ul>
+<li>designed for very large images (TeraByte-sized or more)</li>
+<li>fast and reliable 3D stitching based on a multi-MIP approach</li>
+<li>typical memory requirement <8 GigaBytes</li>
+<li>2D stitching also supported (experimental)</li>
+<li>support for image files bigger than 2 GB</li>
+<li>regular expression based matching for image file names</li>
+<li>data subset selection</li>
+<li>sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
+<li>i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
+</ul>
 ## Contributors
 
 <img src="https://avatars2.githubusercontent.com/u/8734882?v=2&s=460" width="70" height="70"><br>

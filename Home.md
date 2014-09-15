@@ -33,13 +33,13 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <div style="float:left; margin-top:5px; margin-left:10px; padding-top=0px;"><a href="https://github.com/abria" class="user-mention">Alessandro Bria</a> (<a href="mailto:a.bria@unicas.it">a.bria@unicas.it</a>)<br>
 Post-doctoral Fellow at University of Cassino and L.M. (Italy)<br>
 <i>Main developer</i></div>
-<div style="clear: both"></div>
+<div style="clear: both"></div><br>
 
 <div style="float:left"> <img style="margin:0; padding=0" src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/giannello.jpg" width="70" height="70"></div>
 <div style="float:left; margin-top:5px; margin-left:10px; padding-top=0px;"><a href="http://www.grid.unina.it/individual/iannello/" class="user-mention">Giulio Iannello</a> (<a href="mailto:g.iannello@unicampus.it">g.iannello@unicampus.it</a>)<br>
 Full Professor at University Campus Bio-Medico of Rome (Italy)<br>
 <i>Supervisor and co-developer</i></div>
-<div style="clear: both"></div>
+<div style="clear: both"></div><br>
 
 <div style="float:left"> <img style="margin:0; padding=0" src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/lonofri.jpg" width="70" height="70"></div>
 <div style="float:left; margin-top:5px; margin-left:10px; padding-top=0px;"><a href="https://www.linkedin.com/pub/leonardo-onofri/30/a1b/783" class="user-mention">Leonardo Onofri</a> (<a href="mailto:leonardonofri@gmail.com">leonardonofri@gmail.com</a>)<br>

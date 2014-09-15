@@ -1,7 +1,7 @@
 # TeraStitcher
 > A tool for fast automatic 3D-stitching of teravoxel-sized microscopy images [(BMC Bioinformatics 2012, 13:316)](http://www.biomedcentral.com/1471-2105/13/316)
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/master/artworks/overview.png" width="95%" height="95%">
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/overview.png" width="95%" height="95%">
 
 TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled microscopy images even on workstations with relatively limited resources of memory (\<8 GB) and processing power. It exploits the knowledge of approximate tile positions and uses ad-hoc strategies and algorithms designed for such very large datasets. The produced images can be saved into a multiresolution representation to be efficiently visualized (see <a href="https://github.com/abria/TeraStitcher/wiki/Vaa3D-TeraFly">Vaa3D-TeraFly</a>) and processed.
 

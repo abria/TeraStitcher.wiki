@@ -39,3 +39,8 @@ _Main developer_
 Full Professor at University Campus Bio-Medico of Rome, Rome (Italy)
 _Supervisor and co-developer_
 
+<div style="float:left"> <img style="margin:0; padding=0" src="https://avatars2.githubusercontent.com/u/8734882?v=2&s=460" width="70" height="70"></div>
+<div style="float:left; margin-top:5px; margin-left:10px; padding-top=0px;"><a href="https://github.com/abria" class="user-mention">Alessandro Bria</a> (<a href="mailto:a.bria@unicas.it">a.bria@unicas.it</a>)<br>
+Post-doctoral Fellow at University of Cassino and L.M. (Italy)<br>
+<i>Main developer</i></div>
+<div style="clear: both"></div>

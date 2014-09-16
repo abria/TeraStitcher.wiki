@@ -1,3 +1,3 @@
-Importing  | Aligning  | Projecting | Thresholding | Placing | Merging
+Import  | Align  | Project | Threshold | Place | Merge
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------
-image1 | image2 | image3 | image4 | image5 | image6
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100"> | <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100"> | <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100"> | <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100"> | <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100"> | <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100">

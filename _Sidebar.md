@@ -16,6 +16,6 @@
 * [Plugin-API details]()
 
 ###About
-* [Contributors]()
+* [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)
 * [Publications](https://github.com/abria/TeraStitcher/wiki/Publications)
 * [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE)

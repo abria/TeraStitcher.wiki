@@ -4,7 +4,7 @@
 * [From source code](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code)
 
 ###[User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
-* [Stitching pipeline]()
+* [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
 * [Command line interface]()
 * [Demo]()
 * [Supported volume formats]()

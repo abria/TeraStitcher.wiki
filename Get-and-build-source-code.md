@@ -1,8 +1,9 @@
 ## TeraStitcher-standalone
 
 ###Prerequisites
-* a C++ compiler
-* [CMake](http://www.cmake.org/) installed on your system
+* 64-bit operating system
+* 64-bit C++ compiler
+* [CMake](http://www.cmake.org/) (with GUI) installed on your system
 * [OpenCV](http://opencv.org/) installed on your system (no need to compile it, just download the latest precompiled binary package)
 
 ###Step-by-step procedure
@@ -10,4 +11,7 @@
 `$ git clone https://github.com/abria/TeraStitcher`<br><br>
 or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher/tarball/master) or [ZIP file](https://github.com/abria/TeraStitcher/zipball/master) and extract it to your designated **\<source\>** folder 
 
-2. asd
+2. Launch CMake and set the source code directory to the **\<source\>** folder created in Step 1. Then, set your **\<build\>** folder where your C++ project and binaries will be placed (choose a folder different from **\<source\>**)
+
+3. Press "*Configure*" button and choose your desired project output (e.g. Unix Makefile, Visual Studio solution, Eclipse project) from the list.<br>
+![](http://ny2011.absentdesign.com/images3/icon_warning_animated.gif) For Visual Studio projects, please choose a "Win64"-labeled entry to enable 64-bit compilation.

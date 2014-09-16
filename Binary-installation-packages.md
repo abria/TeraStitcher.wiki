@@ -1,4 +1,5 @@
-# Latest release (v1.6.0)
+# Latest release
+## v1.6.0
 
 Download  | File  | Architecture
 ------------- | ------------- | ------------- | ------------- | -------------

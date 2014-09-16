@@ -6,6 +6,10 @@ In the following section we describe how the volume tiles should be arranged on 
 
 testo
 
+  | Description
+------------- | -------------
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="30"> | Root directory containing all the acquisition’s files and where metadata files (i.e. xml files and preview images) are uusally stored.
+
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="30"> Root directory containing all the acquisition’s files and where metadata files (i.e. xml files and preview images) are uusally stored.
 
 

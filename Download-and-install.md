@@ -4,5 +4,5 @@ TeraStitcher is available in two versions:
 * **TeraStitcher-vaa3D**: plugin (with graphical user interface) for the free visualization-assisted analysis software tool [Vaa3D](http://www.vaa3d.org/). Ideal for user interaction (it has a usable GUI) and data inspection. 
 
 We provide, for free, both binary installation packages (Windows, Linux) and cross-platform compilable source code.
-* [Binary installation packages](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
-* [Get and build from source code]()
+###[Binary installation packages](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
+###[Get and build from source code]()

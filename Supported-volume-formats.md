@@ -1,4 +1,4 @@
-In this section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, [Link-name2](#Usexml)
+In this section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, [Link-name2](##Usexml)
 
 ## Two-level hierarchical folder structure
 
@@ -14,4 +14,4 @@ testo
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-F.png" width="40"> testo
 
-## Use xml
+## Usexml

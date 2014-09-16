@@ -18,7 +18,11 @@ or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher
 
 4. Press "*Finish*" button and CMake will check your configuration before your can generate the output project. Then, your screen should look like this (click to enlarge):<br><br>
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png"></a><br><br>
-From this screen, you can include/exclude I/O plugins and indicate your OpenCV installation directory if it is not discovered automatically.<br><br>
+From this screen, you can 
+    * include/discard I/O plugins (which are automatically discovered from the **\<source\>/iomanager/plugins** folder)
+    * indicate your OpenCV installation directory if it is not discovered automatically.<br><br>
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you get an "*OpenCV not found*" error, you have to manually input the **\<OpenCV_installation_directory\\build\>** directory in the **OpenCV_DIR** entry (just click on it)
 
-5. asd
+5. Press "*Generate*" button and CMake will create your output C++ project in your **\<build\>** folder.
+
+6. Build your generated project using your IDE (or MakeFile). Binaries will be generated in the **\<build\>/bin** folder.

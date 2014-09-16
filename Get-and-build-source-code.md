@@ -18,6 +18,7 @@ or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher
 
 4. Press "*Finish*" button and CMake will check your configuration before your can generate the output project. Then, your screen should look like this (click to enlarge):<br><br>
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png"></a><br><br>
+From this screen, you can include/exclude I/O plugins and indicate your OpenCV installation directory if it is not discovered automatically.<br><br>
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you get an "*OpenCV not found*" error, you have to manually input the **\<OpenCV_installation_directory\\build\>** directory in the **OpenCV_DIR** entry (just click on it)
 
 5. asd

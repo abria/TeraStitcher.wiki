@@ -18,4 +18,4 @@
 ###About
 * [Contributors]()
 * [Publications]()
-* [License]()
+* [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE)

@@ -6,15 +6,7 @@ In the following section we describe how the volume tiles should be arranged on 
 
   | Description
 ------------- | -------------
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="80"> | Root directory containing all the acquisition’s files and where metadata files (i.e. xml files and preview images) are uusally stored.
-
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="30"> Root directory containing all the acquisition’s files and where metadata files (i.e. xml files and preview images) are uusally stored.
-
-
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png" width="30"> testo
-
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-2.png" width="30"> testo
-
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-F.png" width="30"> testo
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="80"> | Root directory containing all the acquisition’s files and where metadata files (i.e. xml files and preview images) are usually stored.
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png" width="80"> | First directory level of the hierarchy with 6 digits `FFFFFF`. It contains one row or one column of stacks which have first coordinate `FFFFFF` measured in tenths of micron.
 
 ## Usexml

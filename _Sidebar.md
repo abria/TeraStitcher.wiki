@@ -7,7 +7,7 @@
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
 * [Command line interface]()
 * [Demo]()
-* [Supported volume formats]()
+* [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
 * [Built-in I/O plugins]()
 * [FAQ]()
 

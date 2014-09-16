@@ -17,5 +17,5 @@
 
 ###About
 * [Contributors]()
-* [Publications]()
+* [Publications](https://github.com/abria/TeraStitcher/wiki/Publications)
 * [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE)

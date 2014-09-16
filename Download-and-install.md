@@ -1,4 +1,4 @@
-There are two versions of TeraStitcher currently available:
+TeraStitcher is available in two versions:
 * **TeraStitcher-standalone**: standalone application with command-line interface. Ideal for batch runs (scripts are included). 
 
 * **TeraStitcher-vaa3D**: plugin (with graphical user interface) for the free visualization-assisted analysis software tool [Vaa3D](http://www.vaa3d.org/). Ideal for user interaction (it has a usable GUI) and data inspection. 

@@ -7,5 +7,5 @@ We provide, for free, both binary installation packages (Windows, Linux) and cro
 ***
 ###[Binary installation packages >>>](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
 ***
-###[Get and build source code]()
+###[Get and build source code >>>]()
 ***

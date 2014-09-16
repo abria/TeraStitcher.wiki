@@ -5,7 +5,7 @@
 
 ###[User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
-* [Command line interface]()
+* <a href="" onclick="return confirm('Please click on OK to continue.');">prova</a>[Command line interface]()
 * [Demo]()
 * [Supported volume formats]()
 * [Built-in I/O plugins]()

@@ -23,6 +23,6 @@ From this screen, you can
     * indicate your OpenCV installation directory if it is not discovered automatically.<br><br>
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you get an "*OpenCV not found*" error, you have to manually input the `<OpenCV installation dir>/build>` directory in the `OpenCV_DIR` entry (just click on it)
 
-5. Press "*Generate*" button and CMake will create your output C++ project in your **\<build\>** folder.
+5. Press "*Generate*" button and CMake will create your output C++ project in your `<build>` folder.
 
 6. Build your generated project using your IDE (or MakeFile). Binaries will be generated in the `<build>/bin` folder.

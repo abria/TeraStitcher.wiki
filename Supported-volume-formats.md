@@ -4,10 +4,10 @@ Page under construction
 
 testo
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png"> testo
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="40"> testo
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png"> testo
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png" width="40"> testo
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-2.png"> testo
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-2.png" width="40"> testo
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-F.png"> testo
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-F.png" width="40"> testo

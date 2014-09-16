@@ -27,5 +27,6 @@ From this screen, you can
 
 6. Build your generated project using your IDE (or MakeFile). Binaries will be generated in the `<build>/bin` folder.
 
+___
 ## TeraStitcher-vaa3d
 The TeraStitcher plugin for Vaa3D comes along with the [Vaa3D](www.vaa3d.org) source code distribution and thus is automatically compiled during the build process like all the other plugins. Please refer to the [Vaa3D Google Code website](https://code.google.com/p/vaa3d/) for instructions on how to get the code and build it.

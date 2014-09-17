@@ -26,7 +26,6 @@ We support all folder structures based on 2D-tiling (along `X` and `Y`). Dependi
 #### XML descriptor for 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
-<br>
 ##### `volume_format`
 attribute identifying the volume format. For 2D-tiling over 2D image series (as in this case), it should be `TiledXY|2Dseries`.
 ___
@@ -39,8 +38,14 @@ ___
 ##### `origin`
 origin (in millimeters) of the reference system.
 ___
-##### `mechanical_displacements`
-estimated displacement (in microns) between two adjacent stacks along V and H axes.
+##### `ABS_V`, `ABS_H` and `ABS_D`
+estimated absolute position (in voxels) of the stack in the image space.
+___
+##### `STITCHABLE`
+whether the corresponding stack is stitchable or not ("no" for all stacks initially).
+___
+##### `DIR_NAME`
+relative path of the folder containing the corresponding stack.
 
 <br><br>
 #### XML descriptor for 3D image series

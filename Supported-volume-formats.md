@@ -56,6 +56,7 @@ ___
 ##### `stack_slices`
 number of slices per tile. In the case of sparse matrices and incomplete tiles (sparse data), this is the maximum number of slices per tile. 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> With the term "*slice*" we mean the tile image data at a certain coordinate along axis `D` (or, equivalently, `Z`). In the case of 2D image series, a slice does correspond to an image file, which is not necessarily true for 3D image series.
+
 ___
 ##### `ABS_V`, `ABS_H` and `ABS_D`
 estimated absolute position (in voxels) of the stack in the image space.

@@ -58,14 +58,20 @@ number of slices per tile. In the case of sparse matrices and incomplete tiles (
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> With the term "*slice*" we mean the tile image data sampled at a certain coordinate along `D` (or `Z`). For 2D image series, a slice does correspond to an image file, which is not necessarily true for 3D image series.
 
 ___
-##### `ABS_V`, `ABS_H` and `ABS_D`
-estimated absolute position (in voxels) of the stack in the image space.
+##### `ABS_V`, `ABS_H`, `ABS_D`
+estimated absolute position (in voxels) of the current tile in the image space.
 ___
 ##### `STITCHABLE`
-whether the corresponding stack is stitchable or not ("no" for all stacks initially).
+whether the corresponding tile is stitchable or not ("no" for all tiles initially, but you can edit this later to exclude specific tiles from stitching).
 ___
 ##### `DIR_NAME`
-relative path of the folder containing the corresponding stack.
+relative path of the folder containing the current tile.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> No assumptions are made here about the directory name. If you provide an XML descriptor, you can name your directories as you prefer.
+___
+##### `Z_RANGES`
+available slices along `D` (or `Z`).<br>
+For complete tiles, insert `[0,N)` where `N` = [stack_slices](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#stack_slices)<br>
+For empty tiles, insert an empty string ``.
 
 <br><br>
 #### XML descriptor for 3D image series

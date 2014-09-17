@@ -26,5 +26,8 @@ We support all folder structures based on 2D-tiling (along `X` and `Y`). Dependi
 #### XML descriptor for 2D image series
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-2D.png">
 
+##### params
+asd
+
 #### XML descriptor for 3D image series
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-3D.png">

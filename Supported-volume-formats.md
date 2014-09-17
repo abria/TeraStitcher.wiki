@@ -4,7 +4,6 @@ In this section we describe how the volume tiles should be arranged on the disk 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Volume tiles arrangement does not depend on the file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported file formats.
 
 
-<br>
 ### Two-level hierarchical folder structure
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
@@ -24,7 +23,6 @@ In this section we describe how the volume tiles should be arranged on the disk 
 We support all folder structures based on 2D-tiling (along `X` and `Y`). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
-<br>
 #### XML descriptor for 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 

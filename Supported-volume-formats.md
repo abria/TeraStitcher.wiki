@@ -88,7 +88,7 @@ ___
 comma-separated block dimensions. Leave it blank for empty tiles.
 ___
 ##### `BLOCKS_ABS_D`
-comma-separated block coordinates along `D` (or `Z`). Leave it blank for empty tiles.
+comma-separated block coordinates along `D` (or `Z`). Blank for empty tiles.
 ___
 ##### `N_CHANS`
 number of channels in the current tile.

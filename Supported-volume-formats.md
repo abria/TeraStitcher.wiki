@@ -75,7 +75,7 @@ For complete tiles, insert `"[0,N)"` where `N` = [stack_slices](https://github.c
 For empty tiles, leave it blank `""`.<br>
 For incomplete tiles, insert a sequence of intervals`"[a1,b2);...[ai,bi]"` separated by `;` where `[ai,bi)` is your ith interval containing slices from `ai` to `bi-1`.
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> incomplete tiles are currently supported for `TiledXY|2Dseries` format only. Support for `TiledXY|3Dseries` is currently in development  (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> incomplete tiles are supported for `TiledXY|2Dseries` only. Support for `TiledXY|3Dseries` is currently in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 <br><br>
 #### XML descriptor for 3D image series

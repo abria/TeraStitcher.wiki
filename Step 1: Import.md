@@ -3,7 +3,7 @@ You can import your volume into TeraStitcher either [from a two-level hierarchy 
 ###Import from two-level hierarchy of folders
 
 ####Prerequisites
-* a volume stored according a [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) or, alternatively, an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).
+* a volume stored according a [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) 
 * an installed [TeraStitcher I/O plugin](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) supporting your image file format. You can also [write your own I/O plugin](https://github.com/abria/TeraStitcher/wiki/Developer's-guide).
 
 ####Input
@@ -17,4 +17,6 @@ You can import your volume into TeraStitcher either [from a two-level hierarchy 
     terastitcher -t --volin="%CD%" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --projout=xml_import --sparse_data --volin_plugin="TiledXY|3Dseries" --imin_plugin="tiff3D"
 
 ###Import from XML descriptor
-1. Clone the reposito
+####Prerequisites
+* an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).
+* an installed [TeraStitcher I/O plugin](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) supporting your image file format. You can also [write your own I/O plugin](https://github.com/abria/TeraStitcher/wiki/Developer's-guide).

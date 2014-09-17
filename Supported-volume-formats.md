@@ -5,7 +5,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 
 
 
-## Two-level hierarchical folder structure
+### Two-level hierarchical folder structure
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
 

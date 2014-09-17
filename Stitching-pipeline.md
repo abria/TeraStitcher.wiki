@@ -1,6 +1,6 @@
 In this section, we provide a brief overview of the stitching pipeline used by our tool. For further details, please see our [Publications](https://github.com/abria/TeraStitcher/wiki/Publications).
 
-TeraStitcher uses a pipeline of 6 steps and XML files to input/output processing metadata. An overview of the pipeline is given below (click on individual steps for more details).
+TeraStitcher uses a pipeline of 6 steps and [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors) to input/output processing metadata. An overview of the pipeline is given below (click on individual steps for more details).
 
 [Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)  | [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)  | [Project](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project) | [Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold) | [Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) | [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge)
 ------------- | ------------- | ------------- | ------------- | ------------- | -------------

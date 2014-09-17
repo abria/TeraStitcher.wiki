@@ -1,4 +1,4 @@
-In the following section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, you can use your own structure and provide a valid XML file like described in the [XML section](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#Other folder structures)
+In the following section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, you can use your own structure and provide a valid XML file like described in the [XML section](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#Other-folder-structures)
 
 ## Two-level hierarchical folder structure
 

@@ -20,7 +20,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 
 <br>
 ### Other folder structures
-We support all folder structures based on 2D-tiling (along `X` and `Y`). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
+We support all folder structures based on 2D-tiling along `X` and `Y` in which you have a 2D matrix of tiles (sparse matrices are supported). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 #### XML descriptor for 2D image series
@@ -34,18 +34,28 @@ absolute path of the acquisition root directory.
 ___
 ##### `voxel_dims`
 voxel dimensions (in microns*) along the three axes. The minus "-" sign indicates that the corresponding axis is rotated by 180°.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims), [origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
 ___
 ##### `origin`
 origin (in millimeters*) of the reference system.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims), [origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
 ___
 ##### `mechanical_displacements`
 estimated displacement (in microns*) between two adjacent stacks along `V` and `H` axes.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims), [origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
+___
+##### `stack_rows`
+number of rows in the 2D matrix of tiles.
+___
+##### `stack_columns`
+number of columns in the 2D matrix of tiles.
+___
+##### `stack_slices`
+number of slices per tile. In the case of sparse matrices and incomplete tiles (sparse data), this is the maximum number of slices per tile. 
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> With the term "*slice*" we mean the tile image data at a certain coordinate along axis `D` (or, equivalently, `Z`). In the case of 2D image series, a slice does correspond to an image file, which is not necessarily true for 3D image series.
 ___
 ##### `ABS_V`, `ABS_H` and `ABS_D`
 estimated absolute position (in voxels) of the stack in the image space.

@@ -33,7 +33,7 @@ First axis of the used reference system. Supported values are:
 * `X` or `2` for the horizontal axis
 * `Z` or `3` for the depth axis.
 
-Use the '-' prefix for inverted axis (e.g. '-X')
+Use the '-' prefix for inverted axis (e.g. `-X`)
 ___
 ##### `--ref2=<string>`
 Second axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))

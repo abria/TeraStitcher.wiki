@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100%">
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="50%">
 
 ####Prerequisites
 * a volume stored according a [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) or, alternatively, an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).

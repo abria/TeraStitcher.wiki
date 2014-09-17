@@ -8,6 +8,8 @@
 * [Command line interface]()
 * [Demo]()
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
+   * [Hierarchy of folders]()
+   * [XML descriptor]()
 * [Built-in I/O plugins]()
 * [FAQ]()
 

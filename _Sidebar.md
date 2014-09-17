@@ -9,7 +9,7 @@
 * [Demo]()
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
    * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)
-   * [XML descriptor]()
+   * [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors)
 * [Built-in I/O plugins]()
 * [FAQ]()
 

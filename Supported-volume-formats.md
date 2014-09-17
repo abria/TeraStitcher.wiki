@@ -78,11 +78,11 @@ For incomplete tiles, insert a sequence of intervals`"[a1,b2);...[ai,bi]"` separ
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> incomplete tiles are supported for `TiledXY|2Dseries` only. Support for `TiledXY|3Dseries` is currently in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
-<br><br>
+<br>
 #### XML descriptor for `TiledXY|3Dseries`
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
 
-Please refer to [XML descriptor for `TiledXY|2Dseries](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptor-for-tiledxy2dseries) for the xml attributes not described in this section.
+Please refer to [XML descriptor for `TiledXY|2Dseries`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptor-for-tiledxy2dseries) for the xml attributes not described in this section.
 
 ##### `N_BLOCKS`
 number of 3D image blocks in the current tile.

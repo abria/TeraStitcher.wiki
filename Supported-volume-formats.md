@@ -19,5 +19,6 @@ In this section we describe how the volume tiles should be arranged on the disk 
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. voxel size).
 
-## Other folder structures
-asd
+### Other folder structures
+We support all folder structures based on 2D-tiling (along `X` and `Y`). 
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is current in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments))

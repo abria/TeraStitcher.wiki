@@ -22,7 +22,7 @@ In this section we describe [how the volume tiles should be arranged](https://gi
 ### XML descriptors
 TeraStitcher supports any volume format consisting of a 2D matrix of tiles which divide the volume in the `XY` plane. Let us refer to it as the `TiledXY` volume format. Each tile can be composed either by a series of 2D image files (`TiledXY|2Dseries`) or by a series of 3D image files (`TiledXY|3Dseries`).
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support (i.e. `TiledXYZ`) is currently in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support (i.e. `TiledXYZ`) is in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 #### XML descriptor for `TiledXY|2Dseries`
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>

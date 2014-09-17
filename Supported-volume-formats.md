@@ -34,12 +34,17 @@ absolute path of the acquisition root directory.
 ___
 ##### `voxel_dims`
 voxel dimensions (in microns*) along the three axes. The minus "-" sign indicates that the corresponding axis is rotated by 180°.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. [origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. [origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), [mechanical_displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
 ___
 ##### `origin`
 origin (in millimeters*) of the reference system.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. [voxel_dims](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. [voxel_dims](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims), [mechanical_displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+
+___
+##### `mechanical_displacements`
+estimated displacement (in microns*) between two adjacent stacks along `V` and `H` axes.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. [voxel_dims](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin)).
 
 ___
 ##### `ABS_V`, `ABS_H` and `ABS_D`

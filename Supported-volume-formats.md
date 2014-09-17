@@ -23,7 +23,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 We support all folder structures based on 2D-tiling along `X` and `Y` in which you have a 2D matrix of tiles (sparse matrices are supported). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
-#### XML descriptor for 2D image series
+#### XML descriptor for 2D-tiled volumes over 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
 ##### `volume_format`
@@ -78,7 +78,7 @@ For incomplete tiles, insert a sequence of intervals`"[a1,b2);...[ai,bi]"` separ
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> incomplete tiles are supported for `TiledXY|2Dseries` only. Support for `TiledXY|3Dseries` is currently in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 <br><br>
-#### XML descriptor for 3D image series
+#### XML descriptor for 2D-tiled volumes over 3D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
 
 Please refer to [XML descriptor for 2D image series](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptor-for-2d-image-series) for the xml attributes not described in this section.

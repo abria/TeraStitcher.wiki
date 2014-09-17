@@ -8,7 +8,7 @@ In this section we describe [how the volume tiles should be arranged](https://gi
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
 
-  | Legend
+  | Description
 ------------- | -------------
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="180"> | Root directory containing all the acquisition’s folders and files.
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png"> | First  level in the folder hierarchy and named as `FFFFFF` (6 digits). It contains one row or one column of tiles which share the coordinate `FFFFFF` along the first axis of the used reference system.

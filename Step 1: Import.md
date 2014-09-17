@@ -1,4 +1,4 @@
-You can import your volume into TeraStitcher either [from a two-level hierarchy of folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-two-level-hierarchy-of-folders) or from an XML descriptor. 
+You can import your volume into TeraStitcher either [from a two-level hierarchy of folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-two-level-hierarchy-of-folders) or [from an XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-xml-descriptor). See  [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats) for further details.
 
 ###Import from two-level hierarchy of folders
 

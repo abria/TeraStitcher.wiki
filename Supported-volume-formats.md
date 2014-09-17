@@ -17,7 +17,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-F.png"> | Image file named as `ZZZZZZ` (6 digits) corresponding to the coordinate along the Z axis. Both 2D and 3D image files are supported. As to the specific image format (e.g. `.tif`, `.jpe`), please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section.
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-RS.png"> | Reference system used. In this example, the reference system is `(V,H,D)` (or, equivalently, `(Y,X,Z)`). More generally, it could be any combination of axes provided that the third axis is always `D` (or, equivalently, `Z`).
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. voxel size, origin).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. voxel size).
 
 ## Other folder structures
 asd

@@ -33,4 +33,5 @@ Attribute that identifies the volume format. In this case, it should be `TiledXY
 Attribute that identifies the volume format. In this case, it should be `TiledXY|2Dseries` (2D-tiling over 2D image series).
 
 #### XML descriptor for 3D image series
-<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
+<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
+asd

@@ -71,8 +71,9 @@ relative path of the folder containing the current tile.
 ___
 ##### `Z_RANGES`
 available slices along `D` (or `Z`).<br>
-For complete tiles, insert `[0,N)` where `N` = [stack_slices](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#stack_slices)<br>
-For empty tiles, insert an empty string ``.
+For complete tiles, insert `"[0,N)"` where `N` = [stack_slices](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#stack_slices)<br>
+For empty tiles, insert an empty string `""`.
+For incomplete tiles, insert a sequence of ranges `"[z1,z2);[z3,z4)..."` separated by `;`.
 
 <br><br>
 #### XML descriptor for 3D image series

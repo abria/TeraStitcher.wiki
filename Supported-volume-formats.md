@@ -78,4 +78,20 @@ For incomplete tiles, insert a sequence of ranges `"[a1,b2);...[ai,bi]"` separat
 <br><br>
 #### XML descriptor for 3D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
-asd
+
+Please refer to [XML descriptor for 2D image series](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptor-for-2d-image-series) for the xml attributes not described in this section.
+
+##### `N_BLOCKS`
+number of 3D image blocks in the current tile.
+___
+##### `BLOCK_SIZES`
+comma-separated block dimensions. Leave it blank for empty tiles.
+___
+##### `BLOCKS_ABS_D`
+comma-separated block coordinates along `D` (or `Z`). Leave it blank for empty tiles.
+___
+##### `N_CHANS`
+number of channels in the current tile.
+___
+##### `N_BYTESxCHAN`
+number of bytes per channel in the current tile.

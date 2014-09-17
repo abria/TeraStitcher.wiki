@@ -20,7 +20,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 
 <br>
 ### XML descriptors
-We support all folder structures based on 2D-tiling along `X` and `Y` in which you have a 2D matrix of tiles (sparse matrices are supported). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
+We support all folder structures based on 2D-tiling along `X` and `Y` in which you have a 2D matrix of tiles (sparse matrices are supported). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML descriptors are used.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 #### XML descriptor for 2D-tiled volumes over 2D image series

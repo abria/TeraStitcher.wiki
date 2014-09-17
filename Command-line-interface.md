@@ -27,19 +27,19 @@ ___
 File path of the XML descriptor to be saved.
 ___
 ##### `--ref1=<string>`
-First axis of the used reference system. Supported values are:
+First axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders). Supported values are:
 
-* `Y` or `1` for the vertical axis 
-* `X` or `2` for the horizontal axis
-* `Z` or `3` for the depth axis.
+* `Y` or `V` or `1` for the vertical axis 
+* `X` or `H` or `2` for the horizontal axis
+* `Z` or `D` or `3` for the depth axis
 
 Use the '-' prefix for inverted axis (e.g. `-X`)
 ___
 ##### `--ref2=<string>`
-Second axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
+Second axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--ref3=<string>`
-Third axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
+Third axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--vxl1=<real>`
 Voxel size along first axis (in microns*).

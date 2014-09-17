@@ -39,12 +39,12 @@ voxel dimensions (in microns*) along the three axes. The minus "-" sign indicate
 ___
 ##### `origin`
 origin (in millimeters*) of the reference system.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures inputted to the tool (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
 ___
 ##### `mechanical_displacements`
 estimated displacement (in microns*) between two adjacent stacks along `V` and `H` axes.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures inputted to the tool (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly all the measures (i.e. [voxel size](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#voxel_dims),[origin](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#origin), and [mechanical displacements](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements)).
 
 ___
 ##### `ABS_V`, `ABS_H` and `ABS_D`

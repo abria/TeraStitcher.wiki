@@ -1,4 +1,6 @@
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="50%">
+You can import your volume into TeraStitcher either from a two-level hierarchy of folder or from an XML descriptor. 
+
+###Import from two-level hierarchy of folders
 
 ####Prerequisites
 * a volume stored according a [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) or, alternatively, an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).
@@ -14,5 +16,5 @@
 
     terastitcher -t --volin="%CD%" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --projout=xml_import --sparse_data --volin_plugin="TiledXY|3Dseries" --imin_plugin="tiff3D"
 
-####Procedure for XML volume descriptor
+###Import from XML descriptor
 1. Clone the reposito

@@ -8,7 +8,7 @@
 * [Command line interface]()
 * [Demo]()
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
-   * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#2-level-hierarchy-of-folders)
+   * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)
    * [XML descriptor]()
 * [Built-in I/O plugins]()
 * [FAQ]()

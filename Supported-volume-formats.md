@@ -4,12 +4,12 @@ In this section we describe how the volume tiles should be arranged on the disk 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Volume tiles arrangement does not depend on the file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported file formats.
 
 
-
+<br>
 ### Two-level hierarchical folder structure
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
 
-  | Description
+  | Legend
 ------------- | -------------
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-R.png" width="180"> | Root directory containing all the acquisition’s folders and files.
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-1.png"> | First  level in the folder hierarchy and named as `FFFFFF` (6 digits). It contains one row or one column of tiles which share the coordinate `FFFFFF` along the first axis of the used reference system.
@@ -25,7 +25,8 @@ We support all folder structures based on 2D-tiling (along `X` and `Y`). Dependi
 
 #### XML descriptor for 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
-___
+
+<br>
 ##### `volume_format`
 attribute identifying the volume format. For 2D-tiling over 2D image series (as in this case), it should be `TiledXY|2Dseries`.
 ___
@@ -35,7 +36,7 @@ ___
 ##### `voxel_dims`
 voxel dimensions (in microns) along the three axes. The minus "-" sign indicates that the corresponding axis is rotated by 180°.
 
-
+<br><br>
 #### XML descriptor for 3D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
 asd

@@ -29,9 +29,9 @@ ___
 ##### `--ref1=<string>`
 First axis of the used reference system. Supported values are:
 
-* 'Y' or '1' for the vertical axis 
-* 'X' or '2' for the horizontal axis
-* 'Z' or '3' for the depth axis.
+* `Y` or `1` for the vertical axis 
+* `X` or `2` for the horizontal axis
+* `Z` or `3` for the depth axis.
 
 Use the '-' prefix for inverted axis (e.g. '-X')
 ___

@@ -72,7 +72,7 @@ ___
 ##### `Z_RANGES`
 available slices along `D` (or `Z`).<br>
 For complete tiles, insert `"[0,N)"` where `N` = [stack_slices](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#stack_slices)<br>
-For empty tiles, insert an empty string `""`.<br>
+For empty tiles, leave it blank `""`.<br>
 For incomplete tiles, insert a sequence of ranges `"[a1,b2);...[ai,bi]"` separated by `;` where `[ai,bi)` is your ith interval containing slices from `ai` to `bi-1`.
 
 <br><br>
@@ -85,7 +85,7 @@ Please refer to [XML descriptor for 2D image series](https://github.com/abria/Te
 number of 3D image blocks in the current tile.
 ___
 ##### `BLOCK_SIZES`
-comma-separated block dimensions. Leave it blank for empty tiles.
+comma-separated block dimensions. Blank for empty tiles.
 ___
 ##### `BLOCKS_ABS_D`
 comma-separated block coordinates along `D` (or `Z`). Blank for empty tiles.

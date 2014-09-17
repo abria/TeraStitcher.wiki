@@ -1,4 +1,4 @@
-In this section we describe how the volume tiles should be arranged on the disk in order to be imported by TeraStitcher. Alternatively, you can use your own structure by providing an XML descriptor (see [Other folder structures](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#other-folder-structures)).
+In this section we describe how the volume tiles should be arranged on the disk in order to be imported by TeraStitcher. Alternatively, you can use your own structure by providing an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#other-folder-structures)).
 
  
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Volume tiles arrangement does not depend on the file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported file formats.
@@ -19,7 +19,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. voxel size).
 
 <br>
-### Other folder structures
+### XML descriptors
 We support all folder structures based on 2D-tiling along `X` and `Y` in which you have a 2D matrix of tiles (sparse matrices are supported). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 

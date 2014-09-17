@@ -67,6 +67,7 @@ ___
 ##### `DIR_NAME`
 relative path of the folder containing the current tile.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> No assumptions are made here about the directory name. If you provide an XML descriptor, you can name your directories as you prefer.
+
 ___
 ##### `Z_RANGES`
 available slices along `D` (or `Z`).<br>

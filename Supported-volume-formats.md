@@ -25,13 +25,17 @@ We support all folder structures based on 2D-tiling (along `X` and `Y`). Dependi
 
 #### XML descriptor for 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
-
+___
 ##### `volume_format`
-attribute identifying the volume format. In this case, it should be `TiledXY|2Dseries` (2D-tiling over 2D image series).
+attribute identifying the volume format. For 2D-tiling over 2D image series (as in this case), it should be `TiledXY|2Dseries`.
 ___
 ##### `stacks_dir`
 absolute path of the root directory where the acquisition is stored.
 ___
+##### `voxel_dims`
+voxel dimensions (in microns) along the three axes. The minus "-" sign indicates that the corresponding axis is rotated by 180°.
+
+
 #### XML descriptor for 3D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
 asd

@@ -13,7 +13,7 @@
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
 * [FAQ]()
 
-###[Developer's guide]()
+###[Developer's guide](https://github.com/abria/TeraStitcher/wiki/Developer's-guide)
 * [Write an I/O plugin: example]()
 * [Plugin-API details]()
 

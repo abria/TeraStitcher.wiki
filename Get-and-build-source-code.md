@@ -1,5 +1,3 @@
-## TeraStitcher-standalone
-
 ####Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler

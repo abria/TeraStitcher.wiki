@@ -42,16 +42,16 @@ ___
 Third axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--vxl1=<real>`
-Voxel dimension along first axis (in microns*).
+Voxel size along first axis (in microns*).
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly also folder and file names (see [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)).
 
 ___
 ##### `--vxl2=<real>`
-Voxel dimension along second axis (in microns).
+Voxel size along second axis (in microns*).
 ___
 ##### `--vxl3=<real>`
-Voxel dimension along third axis (in microns).
+Voxel size along third axis (in microns*).
 ___
 ##### `--algorithm=<string>`
 Forces the use of the given algorithm.

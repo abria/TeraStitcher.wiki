@@ -1,4 +1,4 @@
-In the following section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, you can use your own structure and provide a valid XML file like described in the [XML section](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#usexml)
+In the following section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, you can use your own structure and provide a valid XML file like described in the [XML section](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#Other folder structures)
 
 ## Two-level hierarchical folder structure
 
@@ -14,4 +14,5 @@ In the following section we describe how the volume tiles should be arranged on 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` should be expressed in tenths of microns. However, you can use your own scale provided that you will scale accordingly all the other measures inputted to the tool (e.g. voxel size, origin).
 
-## Usexml
+## Other folder structures
+asd

@@ -4,7 +4,7 @@ In this section we describe how the volume tiles should be arranged on the disk 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Volume tiles arrangement does not depend on the file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported file formats.
 
 
-### 2-level hierarchy of folders
+### Two-level hierarchy of folders
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
 

@@ -19,10 +19,12 @@ In this section we describe how the volume tiles should be arranged on the disk 
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly all the other measures inputted to the tool (e.g. voxel size).
 
+<br>
 ### Other folder structures
 We support all folder structures based on 2D-tiling (along `X` and `Y`). Depending on individual tile composition (2D image series or 3D image series), two slightly different XML file descriptors can be used to import your volume into TeraStitcher.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
+<br>
 #### XML descriptor for 2D image series
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
@@ -35,6 +37,12 @@ absolute path of the root directory where the acquisition is stored.
 ___
 ##### `voxel_dims`
 voxel dimensions (in microns) along the three axes. The minus "-" sign indicates that the corresponding axis is rotated by 180°.
+___
+##### `origin`
+origin (in millimeters) of the reference system.
+___
+##### `mechanical_displacements`
+estimated displacement (in microns) between two adjacent stacks along V and H axes.
 
 <br><br>
 #### XML descriptor for 3D image series

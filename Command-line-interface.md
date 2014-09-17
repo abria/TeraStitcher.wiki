@@ -53,8 +53,13 @@ ___
 ##### `--vxl3=<real>`
 Voxel size along third axis (in microns*).
 ___
-##### `--algorithm=<string>`
+##### `--algorithm=<string>` (developers only)
 Forces the use of the given algorithm(s) instead of the default ones. Supported values are:
 * `MIPNCC` for *MIP Normalized Cross-Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
 * `PC` for *Phase Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
 * `MST` for *Minimum Spanning Tree* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `SCAN_V` for *Scan along vertical axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `SCAN_H` for *Scan along horizontal axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+* `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+* `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)

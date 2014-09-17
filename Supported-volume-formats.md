@@ -24,7 +24,7 @@ We support all folder structures based on 2D-tiling (along `X` and `Y`). Dependi
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support is currently in develoment (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 #### XML descriptor for 2D image series
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-2D.png">
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png">
 
 ##### `volume_format`
 Attribute that identifies the volume format. In this case, it should be `TiledXY|2Dseries` (2D-tiling over 2D image series).
@@ -33,4 +33,4 @@ Attribute that identifies the volume format. In this case, it should be `TiledXY
 Attribute that identifies the volume format. In this case, it should be `TiledXY|2Dseries` (2D-tiling over 2D image series).
 
 #### XML descriptor for 3D image series
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-3D.png">
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png">

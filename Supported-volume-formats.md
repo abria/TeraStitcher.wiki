@@ -27,7 +27,7 @@ We support all folder structures based on 2D-tiling along `X` and `Y` in which y
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
 ##### `volume_format`
-volume format identifier. For 2D-tiling over 2D image series (as in this case), it is `TiledXY|2Dseries`.
+volume format identifier. For 2D-tiling over 2D image series (as in this case), it is `TiledXY|2Dseries` For 2D-tiling over 3D image series is `TiledXY|3Dseries`.
 ___
 ##### `stacks_dir`
 absolute path of the acquisition root directory.

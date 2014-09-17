@@ -18,4 +18,5 @@
 ###About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)
 * [Publications](https://github.com/abria/TeraStitcher/wiki/Publications)
+* [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)
 * [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE)

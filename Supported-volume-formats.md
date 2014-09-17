@@ -87,10 +87,10 @@ Please refer to [XML descriptor for 2D image series](https://github.com/abria/Te
 number of 3D image blocks in the current tile.
 ___
 ##### `BLOCK_SIZES`
-comma-separated block dimensions. Blank for empty tiles.
+comma-separated block dimensions. Blank if tile is empty.
 ___
 ##### `BLOCKS_ABS_D`
-comma-separated block coordinates along `D` (or `Z`). Blank for empty tiles.
+comma-separated block coordinates along `D` (or `Z`). Blank if tile is empty.
 ___
 ##### `N_CHANS`
 number of channels in the current tile.

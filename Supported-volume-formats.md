@@ -1,9 +1,9 @@
 In the following section we describe how the volume tiles should be arranged on the disk in order to be imported in TeraStitcher. Alternatively, you can use your own structure and provide a valid XML file like described in the [Other folder structures](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#other-folder-structures) section.
 
- <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="40"> | This section does not deal with the supported image file formats. It just describes how to make TeraStitcher import your tile organization and it does not depend on any specific file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported image file formats
-------------- | -------------
+ <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="40"> 
+> This section does not deal with the supported image file formats. It just describes how to make TeraStitcher import your tile organization and it does not depend on any specific file format. Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-I-O-plugins) section for the list of supported image file formats
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> .
+
 
 ## Two-level hierarchical folder structure
 

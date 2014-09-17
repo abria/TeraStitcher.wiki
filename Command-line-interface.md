@@ -55,6 +55,6 @@ Voxel size along third axis (in microns*).
 ___
 ##### `--algorithm=<string>`
 Forces the use of the given algorithm(s) instead of the default ones. Supported values are:
-* `MIPNCC` for *Maximum Intensity Projection Normalized Cross-Correlation* (use it in the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
+* `MIPNCC` for *MIP Normalized Cross-Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
 * `PC` for *Phase Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
 * `MST` for *Minimum Spanning Tree* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)

@@ -16,13 +16,11 @@ or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher
 3. Press "*Configure*" button and choose your desired project output (e.g. Unix Makefile, Visual Studio solution, Eclipse project) from the list.<br>
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> For Visual Studio projects, please choose a "Win64"-labeled entry to enable 64-bit compilation.
 
-4. Press "*Finish*" button and CMake will check your configuration before your can generate the output project. Then, your screen should look like this (click to enlarge):<br><br>
+4. Press "*Finish*" button and CMake will check your configuration before your can generate the output project. Then, your screen should look like this (click to enlarge):<br>
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png"></a><br><br>
 From this screen, you can 
     * include/discard I/O plugins (which are automatically discovered from the `<source>/iomanager/plugins` folder)
-    * indicate your OpenCV installation directory if it is not discovered automatically.
-
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you get an "*OpenCV not found*" error, you have to manually input the `<OpenCV installation dir>/build` directory in the `OpenCV_DIR` entry (just click on it)
+    * indicate your `<OpenCV installation dir>/build` directory if it is not discovered automatically (an "*OpenCV not found*" will be displayed in this case).
 
 5. Press "*Generate*" button and CMake will create your output C++ project in your `<build>` folder.
 

@@ -26,7 +26,7 @@ ___
 ##### `--projout=<string>`
 File path of the XML descriptor to be saved.
 ___
-#### `--ref1=<string>`
+##### `--ref1=<string>`
 First axis of the used reference system. Supported values are:
 
  *'Y' or '1' for the vertical axis 
@@ -35,17 +35,17 @@ First axis of the used reference system. Supported values are:
 
 Use the '-' prefix for inverted axis (e.g. '-X')
 ___
-#### `--ref2=<string>`
-Second axis of the used reference system (see `--ref1`)
-
---ref3=<string>
-  Third axis of the used reference system (see --ref1)
-
---vxl1=<real>
-  Voxel dimension along first axis (in microns).
-
---vxl2=<real>
-  Voxel dimension along second axis (in microns).
-
---vxl3=<real>
-  Voxel dimension along third axis (in microns).
+##### `--ref2=<string>`
+Second axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
+___
+##### `--ref3=<string>`
+Third axis of the used reference system (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
+___
+##### `--vxl1=<real>`
+Voxel dimension along first axis (in microns).
+___
+##### `--vxl2=<real>`
+Voxel dimension along second axis (in microns).
+___
+##### `--vxl3=<real>`
+Voxel dimension along third axis (in microns).

@@ -6,7 +6,7 @@
 ###[User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
 * [Command line interface](https://github.com/abria/TeraStitcher/wiki/Command-line-interface)
-* [Demo]()
+* [Demo and batch scripts](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts)
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
    * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)
    * [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors)

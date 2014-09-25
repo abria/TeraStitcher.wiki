@@ -3,6 +3,7 @@ Here follows a list of TeraStitcher's command-line parameters along with their c
 ___
 ##### `--volin=<string>`
 Directory path where the volume is stored.
+> in the gui asd
 ___
 ##### `--volin_plugin=<string>`
 Plugin that manages the input [volume format](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats). Available plugins are:

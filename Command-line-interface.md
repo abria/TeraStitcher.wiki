@@ -22,6 +22,8 @@ ___
 Directory path where to save the stitched volume.
 ___
 ##### `--volout_plugin=<string>`
+> In the GUI: `--- Volume format ---` pull-down list in the "Merging" tab. 
+
 Plugin that manages the output [volume format](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats). Available plugins are:
 * `TiledXY|2Dseries`
 * `TiledXY|3Dseries`
@@ -29,12 +31,18 @@ Plugin that manages the output [volume format](https://github.com/abria/TeraStit
 Default is `TiledXY|2Dseries`.
 ___
 ##### `--projin=<string>`
+> In the GUI: `Volume/XML path:` field in the "Importing" tab. 
+
 File path of the XML descriptor to be loaded.
 ___
 ##### `--projout=<string>`
+> In the GUI: `Save to:` field in the "Merging" tab. 
+
 File path of the XML descriptor to be saved.
 ___
 ##### `--ref1=<string>`
+> In the GUI: `--- first axis ---` pull-down list in the "Importing" tab. 
+
 First axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders). Supported values are:
 
 * `Y` or `V` or `1` for the vertical axis 
@@ -44,12 +52,18 @@ First axis of the used [reference system](https://github.com/abria/TeraStitcher/
 Use the '-' prefix for inverted axis (e.g. `-X`)
 ___
 ##### `--ref2=<string>`
+> In the GUI: `--- second axis ---` pull-down list in the "Importing" tab. 
+
 Second axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--ref3=<string>`
+> In the GUI: `--- third axis ---` pull-down list in the "Importing" tab. 
+
 Third axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--vxl1=<real>`
+> In the GUI: `voxel` field under `--- first axis ---` pull-down list in the "Importing" tab. 
+
 Voxel size along first axis (in microns*).
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> *You can use your own scale provided that you scale accordingly also folder and file names (see [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)).

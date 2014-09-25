@@ -91,6 +91,7 @@ Forces the use of the given algorithm(s) instead of the default ones. Supported 
 * `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 * `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 * `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+
 ___
 ##### `--R0=<integer>`
 > In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 

@@ -183,3 +183,10 @@ ___
 Reliability threshold applied to the computed displacements to select the most reliable ones. Values are in `[0,1]` where `0` means _unreliable_ and `1` means _reliable_. See [Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold) step.
 
 Default is `0.7`.
+___
+##### `--slice_width=<integer>`
+> In the GUI: `width` field in the "Merging" tab. 
+
+Desidered slice width of the stitched image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step.
+
+Default is `0.7`.

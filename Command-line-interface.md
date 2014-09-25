@@ -2,11 +2,14 @@
 Here follows a list of TeraStitcher's command-line parameters along with their counterpart in the GUI. Entries tagged with **(advanced)** label are meant for advanced use and therefore should be ignored for basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only.
 ___
 ##### `--volin=<string>`
-Directory path where the volume is stored.
 > In the GUI: `Volume/XML path:` field in the "Importing" tab. 
+
+Directory path where the volume is stored.
 
 ___
 ##### `--volin_plugin=<string>`
+> In the GUI: `--- Volume format ---` pull-down list in the "Importing" tab. 
+
 Plugin that manages the input [volume format](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats). Available plugins are:
 * `TiledXY|2Dseries`
 * `TiledXY|3Dseries`
@@ -14,6 +17,8 @@ Plugin that manages the input [volume format](https://github.com/abria/TeraStitc
 Default is `TiledXY|2Dseries`.
 ___
 ##### `--volout=<string>`
+> In the GUI: `Save to:` field in the "Merging" tab. 
+
 Directory path where to save the stitched volume.
 ___
 ##### `--volout_plugin=<string>`

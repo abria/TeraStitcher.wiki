@@ -97,44 +97,89 @@ ___
 > In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
+
+By default, all tile rows are processed. 
 ___
 ##### `--R1=<integer>`
 > In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
+
+By default, all tile rows are processed. 
 ___
 ##### `--C0=<integer>`
 > In the GUI: `Data subset selection (cols)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
+
+By default, all tile columns are processed. 
 ___
 ##### `--C1=<integer>`
 > In the GUI: `Data subset selection (cols)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
+
+By default, all tile columns are processed. 
 ___
 ##### `--D0=<integer>`
 > In the GUI: `Data subset selection (slices)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
+
+By default, all slices are processed. 
 ___
 ##### `--D1=<integer>`
 > In the GUI: `Data subset selection (slices)` field in the "Aligning" and "Merging" tabs. 
 
 Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
+
+By default, all slices are processed. 
 ___
 ##### `--oV=<integer>` (advanced)
 > In the GUI: `Overlap` field in the "Aligning" tab. 
 
 Estimated overlap (in pixels) along axis `V`(`Y`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is automatically computed using nominal stage coordinates.
 ___
 ##### `--oH=<integer>` (advanced)
 > In the GUI: `Overlap` field in the "Aligning" tab. 
 
 Estimated overlap (in pixels) along axis `H`(`X`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is automatically computed using nominal stage coordinates.
 ___
 ##### `--sV=<integer>` (advanced)
 > In the GUI: `Search Region` field in the "Aligning" tab. 
 
-Radius of search (in pixels) for displacements computation along axis `V`(`Y`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.<br>
-Default is `20`.
+Radius of search (in pixels) for displacements computation along axis `V`(`Y`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--sH=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `H`(`X`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--sD=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `D`(`Z`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--subvoldim=<integer>`
+> In the GUI: `Number of slices per layer` field in the "Aligning" tab. 
+
+Layer thickness along `Z` axis when the volume is processed layer by layer. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `100` slices per layer.
+___
+##### `--threshold=<real>` (advanced)
+> In the GUI: `Reliability threshold` field in the "Thresholding" tab. 
+
+Reliability threshold applied to the computed displacements to select the most reliable ones. Values are in `[0,1]` where `0` means _unreliable_ and `1` means _reliable_. See [Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold) step.
+
+Default is `0.7`.

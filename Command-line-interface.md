@@ -1,8 +1,9 @@
 ###Parameters
-Here follows a list of TeraStitcher's command-line (CMD) parameters along with their counterpart in the GUI. Entries tagged with **(advanced)** label are meant for advanced use and therefore should be ignored for basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only.
+Here follows a list of TeraStitcher's command-line parameters along with their counterpart in the GUI. Entries tagged with **(advanced)** label are meant for advanced use and therefore should be ignored for basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only.
 ___
-##### CMD: `--volin=<string>` | GUI: `Volume/XML path:` field in the "Importing" tab. 
+##### `--volin=<string>`
 Directory path where the volume is stored.
+> In the GUI: `Volume/XML path:` field in the "Importing" tab. 
 
 ___
 ##### `--volin_plugin=<string>`

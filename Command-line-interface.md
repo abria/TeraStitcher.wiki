@@ -62,7 +62,7 @@ ___
 Third axis of the used [reference system](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) (see [`--ref1`](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string))
 ___
 ##### `--vxl1=<real>`
-> In the GUI: `voxel` field under `--- first axis ---` pull-down list in the "Importing" tab. 
+> In the GUI: `voxel` field in the "Importing" tab. 
 
 Voxel size along first axis (in microns*).
 
@@ -70,12 +70,18 @@ Voxel size along first axis (in microns*).
 
 ___
 ##### `--vxl2=<real>`
+> In the GUI: `voxel` field in the "Importing" tab. 
+
 Voxel size along second axis (in microns*).
 ___
 ##### `--vxl3=<real>`
+> In the GUI: `voxel` field in the "Importing" tab. 
+
 Voxel size along third axis (in microns*).
 ___
-##### `--algorithm=<string>` (developers only)
+##### `--algorithm=<string>` (advanced)
+> In the GUI: `algorithm` field in the "Aligning" and "Placing" tabs and `blending` field in the "Merging" tab.
+
 Forces the use of the given algorithm(s) instead of the default ones. Supported values are:
 * `MIPNCC` for *MIP Normalized Cross-Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
 * `PC` for *Phase Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
@@ -87,6 +93,8 @@ Forces the use of the given algorithm(s) instead of the default ones. Supported 
 * `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 ___
 ##### `--R0=<integer>`
+> In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
 ___
 ##### `--R1=<integer>`

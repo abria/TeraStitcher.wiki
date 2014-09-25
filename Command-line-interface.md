@@ -62,4 +62,22 @@ Forces the use of the given algorithm(s) instead of the default ones. Supported 
 * `SCAN_H` for *Scan along horizontal axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
 * `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 * `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
-* `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+* `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+___
+##### `--R0=<integer>`
+Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
+___
+##### `--R1=<integer>`
+Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
+___
+##### `--C0=<integer>`
+Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
+___
+##### `--C1=<integer>`
+Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
+___
+##### `--D0=<integer>`
+Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
+___
+##### `--D1=<integer>`
+Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 

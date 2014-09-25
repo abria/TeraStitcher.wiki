@@ -99,16 +99,42 @@ ___
 Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
 ___
 ##### `--R1=<integer>`
+> In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `Y` axis. Only tile rows in `[R0,R1]` will be processed. 
 ___
 ##### `--C0=<integer>`
+> In the GUI: `Data subset selection (cols)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
 ___
 ##### `--C1=<integer>`
+> In the GUI: `Data subset selection (cols)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `X` axis. Only tile columns in `[C0,C1]` will be processed. 
 ___
 ##### `--D0=<integer>`
+> In the GUI: `Data subset selection (slices)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
 ___
 ##### `--D1=<integer>`
+> In the GUI: `Data subset selection (slices)` field in the "Aligning" and "Merging" tabs. 
+
 Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
+___
+##### `--oV=<integer>` (advanced)
+> In the GUI: `Overlap` field in the "Aligning" tab. 
+
+Estimated overlap (in pixels) along axis `V`(`Y`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+___
+##### `--oH=<integer>` (advanced)
+> In the GUI: `Overlap` field in the "Aligning" tab. 
+
+Estimated overlap (in pixels) along axis `H`(`X`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+___
+##### `--sV=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `V`(`Y`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.<br>
+Default is `20`.

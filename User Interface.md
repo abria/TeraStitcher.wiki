@@ -1,7 +1,7 @@
 ### Command-Line Interface (CLI)
-TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus divided into six steps as follows:
+TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus is divided into six steps as follows (optional inputs are indicated by [` `]):
 
-####[Import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+#####[Step 1a: import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
@@ -12,8 +12,12 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 [`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
 [`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
 [[`--volin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
-[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]<br>
-[to be completed]
+[[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
+[[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
+[[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
+[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
+[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
+
 
 ### Graphical User Interface (GUI)
 [to be completed]

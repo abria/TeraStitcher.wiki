@@ -294,8 +294,25 @@ ___
 Displays the list of available I/O plugins and accepted parameters.
 ___
 ##### `--imin_plugin=<string>`
-> In the GUI: `--- I/O plugin ---` pull-down list in the "Importing" and "Merging" tabs.  
+> In the GUI: `--- I/O plugin ---` pull-down list in the "Importing" tab.  
 
-The channel(s) to be selected in input. Allowed values are `all`,`R`,`G`, and `B`. 
+Plugin that manages the input image format. See [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) for the list of available I/O plugins.
 
-Default is `all`: image RGB components will be mapped to grayscale. 
+Default is `auto`: the plugin will be automatically chosen. 
+___
+##### `--imin_plugin_params=<string>` (advanced)
+> not available in the GUI. 
+
+A series of parameters "`param1=val,param2=val,...`" to configure [`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
+___
+##### `--imout_plugin=<string>`
+> In the GUI: `--- I/O plugin ---` pull-down list in the "Merging" tab.  
+
+Plugin that manages the output image format. Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
+
+Default is `auto`: the plugin will be automatically chosen. 
+___
+##### `--imout_plugin_params=<string>` (advanced)
+> not available in the GUI. 
+
+A series of parameters "`param1=val,param2=val,...`" to configure [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.

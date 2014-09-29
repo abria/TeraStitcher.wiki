@@ -18,10 +18,8 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 ### Graphical User Interface (GUI)
 [to be completed]
 
-### Basic User inputs
-Here follows a detailed list of TeraStitcher's command-line parameters along with their counterpart in the GUI. 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Inputs tagged with "**advanced**" label are meant for advanced use and therefore should be ignored by basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
-
+### Basic user inputs
+Here follows a detailed list of TeraStitcher's _basic_ command-line and GUI inputs. For more advanced options, see [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs). 
 ___
 ##### `--volin=<string>`
 > In the GUI: `Volume/XML path:` field in the "Importing" tab. 
@@ -243,6 +241,8 @@ Output image bits per pixel.
 Default is `8`.
 
 ### Advanced user inputs
+Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
+
 ##### `--oV=<integer>` (advanced)
 > In the GUI: `Overlap` field in the "Aligning" tab. 
 

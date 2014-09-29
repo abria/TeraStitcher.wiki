@@ -33,7 +33,7 @@ ___
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
 [[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
 [[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
-[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
+[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
 #####[Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
@@ -57,17 +57,57 @@ ___
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
 
-#####[Step 3: Project](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
+#####[Step 3: Project displacements](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
 `terastitcher --displproj`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
 <br>
 
-#####[Step 4: Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
+#####[Step 4: Threshold displacements](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
 `terastitcher --displthres`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
 [[`--threshold`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--thresholdreal)]
+<br>
+
+#####[Step 5: Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place)
+`terastitcher --placetiles`
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
+[[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
+<br>
+
+#####[Step 6: Merge tiles](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge)
+`terastitcher --merge`
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[`--volout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--voloutstring)
+[[`--volout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volout_pluginstring)]
+[[`--resolutions`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--resolutionsstring)]
+[[`--slicewidth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--slicewidthinteger)]
+[[`--sliceheight`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sliceheightinteger)]
+[[`--slicedepth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--slicedepthinteger)]
+[[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]
+[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
+[[`--imout_format`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_formatstring)]
+[[`--imout_depth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_depthstring)]
+[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]
+[[`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring)]
+[[`--imout_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_plugin_paramsstring-advanced)]
+[[`--stitchablesonly`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--stitchablesonly-advanced)]
+[[`--R0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r0integer)]
+[[`--R1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r1integer)]
+[[`--C0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c0integer)]
+[[`--C1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c1integer)]
+[[`--D0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--D0integer)]
+[[`--D1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--D1integer)]
+[[`--oV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ovinteger-advanced)]
+[[`--oH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ohinteger-advanced)]
+[[`--sV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--svinteger-advanced)]
+[[`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced)]
+[[`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced)]
+[[`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced)]
+[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredir-advanced)]
+[[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
 
 

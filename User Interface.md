@@ -8,7 +8,7 @@ ___
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#basic-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#basic-user-inputs">**Basic user inputs**</a>
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs">**Advanced user inputs**</a>
 ___
-### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="30"> Command-Line Interface (CLI)
+### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="25"> Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
 #####[Step 1a: import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
@@ -28,10 +28,10 @@ ___
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
 
-### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="30"> Graphical User Interface (GUI)
+### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="25"> Graphical User Interface (GUI)
 [to be completed]
 
-### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png"  width="30"> Basic user inputs
+### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png"  width="25"> Basic user inputs
 Here follows a detailed list of TeraStitcher's _basic_ command-line and GUI inputs. For more advanced options, see [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs). 
 ___
 ##### `--volin=<string>`
@@ -253,7 +253,7 @@ Output image bits per pixel.
 
 Default is `8`.
 
-### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png"  width="30"> Advanced user inputs
+### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png"  width="25"> Advanced user inputs
 Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and become visible in `Advanced mode` (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 ___
 ##### `--oV=<integer>` (advanced)

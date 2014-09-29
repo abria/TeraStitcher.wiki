@@ -11,7 +11,7 @@ ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="25"> Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
-#####[Step 1a: import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+#####[Step 1a: Import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
@@ -27,7 +27,7 @@ ___
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
-#####[Step 1b: import from XML](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+#####[Step 1b: Import from XML](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
@@ -36,7 +36,7 @@ ___
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
-#####[Step 2: align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
+#####[Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
 `terastitcher --displcompute `
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
@@ -56,6 +56,20 @@ ___
 [[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredir-advanced)]
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
+
+#####[Step 3: Project](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
+`terastitcher --displproj`
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
+<br>
+
+#####[Step 4: Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
+`terastitcher --displthres`
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
+[[`--threshold`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--thresholdreal)]
+<br>
+
 
 ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="25"> Graphical User Interface (GUI)

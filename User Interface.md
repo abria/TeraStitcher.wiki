@@ -209,6 +209,6 @@ ___
 ##### `--slice_width=<integer>`
 > In the GUI: `width` field in the "Merging" tab. 
 
-Desidered slice width of the stitched image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step.
+Desired width of tiles in the stitched image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
 
-Default is `0.7`.
+Default is `-1`, that means that no tiling will be applied along axis `X`(`H`).

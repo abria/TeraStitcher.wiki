@@ -1,4 +1,5 @@
-TeraStitcher' User Interface (UI) is based on the stitching processing pipeline we have designed. Please give a look at the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section to better understand the rest of this section.
+TeraStitcher' User Interface (UI) is based on the stitching processing pipeline we have designed. Please give a look at the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section before proceeding to read this page.
+
 ### Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 

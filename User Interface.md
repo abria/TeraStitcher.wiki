@@ -206,9 +206,42 @@ Reliability threshold applied to the computed displacements to select the most r
 
 Default is `0.7`.
 ___
-##### `--slice_width=<integer>`
+##### `--slicewidth=<integer>`
 > In the GUI: `width` field in the "Merging" tab. 
 
-Desired width of tiles in the stitched image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+Supposing the output image is saved in a tiled format, this is the width of output tiles. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
 
 Default is `-1`, that means that no tiling will be applied along axis `X`(`H`).
+___
+##### `--sliceheight=<integer>`
+> In the GUI: `height` field in the "Merging" tab. 
+
+Supposing the output image is saved in a tiled format, this is the height of output tiles. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+
+Default is `-1`, that means that no tiling will be applied along axis `Y`(`V`).
+___
+##### `--slicedepth=<integer>`
+> In the GUI: `width` field in the "Merging" tab. 
+
+Supposing the output image is saved in a format supporting 3D-tiling, this is the dimension of tiles in `Z`(`D`). See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+
+Default is `-1`, that means that no tiling will be applied along axis `Z`(`D`).
+___
+##### `--resolutions=<string>`
+> In the GUI: `Resolution` column in the "Merging" tab. 
+
+Resolutions to be produced. Possible values are `[[i]...]` where `i = 0,..,10` and `2^i` is the subsampling factor. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+
+Default is `0`, that means that only the highest resolution (subsampling factor `2^0=1`) will be produced.
+##### `--stitchablesonly` (advanced)
+> In the GUI: `stitchables only` checkbox in the "Merging" tab. 
+
+If activated, nonstitchables tiles will be excluded from merging phase. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+##### `--restoreSPIM` (advanced)
+> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
+
+If activated, SPIM zebrated patterns will be removed from the output image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+##### `--restoredir=<string>`
+> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
+
+Direction of SPIM artifacts removal (see [--ref1](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string)).

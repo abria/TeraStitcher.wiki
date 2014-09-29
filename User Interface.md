@@ -244,7 +244,17 @@ ___
 
 If activated, SPIM zebrated patterns will be removed from the output image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
 ___
-##### `--restoredir=<string>`
+##### `--restoredir=<string>` (advanced)
 > In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
 
 Direction of SPIM artifacts removal (see [--ref1](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string)).
+___
+##### `--exectimes` (advanced)
+> not available in the GUI. 
+
+If activated, per-step execution times will be saved in a text file stored in the volume directory.
+___
+##### `--exectimesfile=<string>` (advanced)
+> not available in the GUI. 
+
+Output filename (see

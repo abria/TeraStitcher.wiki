@@ -337,6 +337,7 @@ Output image bits per pixel.
 
 Default is `8`.
 
+___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png"  width="25"> Advanced user inputs
 Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and become visible in `Advanced mode` (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 ___

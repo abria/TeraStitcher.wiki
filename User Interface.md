@@ -27,10 +27,10 @@ ___
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
-
+___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="25"> Graphical User Interface (GUI)
 [to be completed]
-
+___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png"  width="25"> Basic user inputs
 Here follows a detailed list of TeraStitcher's _basic_ command-line and GUI inputs. For more advanced options, see [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs). 
 ___

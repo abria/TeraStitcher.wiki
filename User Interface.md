@@ -1,5 +1,10 @@
 ### Command-Line Interface (CLI)
-[to be completed]
+TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus divided into six steps as follows.
+
+[1. Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+
+    `terastitcher --import`
+ [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 
 ### Graphical User Interface (GUI)
 [to be completed]

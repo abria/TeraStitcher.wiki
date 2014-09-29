@@ -1,10 +1,19 @@
 ### Command-Line Interface (CLI)
-TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus divided into six steps as follows.
+TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus divided into six steps as follows:
 
-[1. Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
-
-    `terastitcher --import`
- [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
+####[Import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+`terastitcher --import`
+[`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
+[`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
+[`--ref2`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref2string)
+[`--ref3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref3string)
+[`--vxl1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl1real)
+[`--vxl2`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl2real)
+[`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
+[`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
+[[`--volin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
+[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]<br>
+[to be completed]
 
 ### Graphical User Interface (GUI)
 [to be completed]

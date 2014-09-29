@@ -284,6 +284,18 @@ ___
 ##### `--imin_channel=<string>`
 > In the GUI: `Channel selection` field in the "Aligning" and "Merging" tabs.  
 
-The channel(s) to be selected when the images are loaded. Allowed values are `all`,`R`,`G`,`B`}. 
+The channel(s) to be selected in input. Allowed values are `all`,`R`,`G`, and `B`. 
 
-Default is `all`, meaning that images will be converted to grayscale. 
+Default is `all`: image RGB components will be mapped to grayscale. 
+___
+##### `--pluginsinfo`
+> not available in the GUI.  
+
+Displays the list of available I/O plugins and accepted parameters.
+___
+##### `--imin_plugin=<string>`
+> In the GUI: `--- I/O plugin ---` pull-down list in the "Importing" and "Merging" tabs.  
+
+The channel(s) to be selected in input. Allowed values are `all`,`R`,`G`, and `B`. 
+
+Default is `all`: image RGB components will be mapped to grayscale. 

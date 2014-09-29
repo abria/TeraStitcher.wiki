@@ -1,5 +1,11 @@
+### Command-Line Interface (CLI)
+[to be completed]
+
+### Graphical User Interface (GUI)
+[to be completed]
+
 ### Parameters
-Here follows a detailed list of TeraStitcher's command-line parameters along with their counterpart in the **Graphical User Interface** (GUI). 
+Here follows a detailed list of TeraStitcher's command-line parameters along with their counterpart in the GUI. 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Entries tagged with "**advanced**" label are meant for advanced use and therefore should be ignored by basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 
 ___

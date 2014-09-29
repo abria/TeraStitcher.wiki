@@ -27,6 +27,36 @@ ___
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
+#####[Step 1b: import from XML](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+`terastitcher --import`
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
+[[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
+[[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
+[[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
+[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
+
+#####[Step 2: align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
+`terastitcher --displcompute `
+[`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
+[[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
+[[`--subvoldim`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--subvoldiminteger)]
+[[`--R0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r0integer)]
+[[`--R1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r1integer)]
+[[`--C0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c0integer)]
+[[`--C1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c1integer)]
+[[`--D0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--D0integer)]
+[[`--D1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--D1integer)]
+[[`--oV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ovinteger-advanced)]
+[[`--oH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ohinteger-advanced)]
+[[`--sV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--svinteger-advanced)]
+[[`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced)]
+[[`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced)]
+[[`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced)]
+[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredir-advanced)]
+[[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
+<br>
+
 ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="25"> Graphical User Interface (GUI)
 [to be completed]

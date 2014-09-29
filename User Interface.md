@@ -113,7 +113,7 @@ ___
 
 ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png"  width="25"> Graphical User Interface (GUI)
-<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-gui-pipeline.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-gui-pipeline.png"></a>
+<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-gui-pipeline.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-gui-pipeline-lowres.png"></a>
 ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png"  width="25"> Basic user inputs
 Here follows a detailed list of TeraStitcher's _basic_ command-line and GUI inputs. For more advanced options, see [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs). 

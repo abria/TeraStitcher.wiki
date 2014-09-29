@@ -53,7 +53,7 @@ ___
 [[`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced)]
 [[`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced)]
 [[`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced)]
-[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredir-advanced)]
+[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced)]
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
 
@@ -106,7 +106,7 @@ ___
 [[`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced)]
 [[`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced)]
 [[`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced)]
-[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredir-advanced)]
+[[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced)]
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
 

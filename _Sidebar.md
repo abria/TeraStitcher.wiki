@@ -8,7 +8,7 @@
 * [User Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface)
   * [Command-Line Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#command-line-interface-cli)
    * [Graphical User Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#graphical-user-interface-gui)
-   * [Basic user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#basic-user-inputs)
+   * [Basic user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#-basic-user-inputs)
    * [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs)
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
    * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)

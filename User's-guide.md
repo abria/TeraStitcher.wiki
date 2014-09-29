@@ -1,5 +1,3 @@
-asd
-
 <a href="https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-pipeline.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline">Stitching processing pipeline</a>
 ------------- | -------------
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-ui.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface">**User Interface**</a>

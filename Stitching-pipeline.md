@@ -9,4 +9,4 @@ TeraStitcher uses a pipeline of 6 steps and [XML descriptors](https://github.com
 <br>
 An high-resolution poster-like overview of the same pipeline is provided below (click to enlarge):
 
-<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline.png"></a>
+<a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-lowres.png"></a>

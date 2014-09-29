@@ -258,3 +258,32 @@ ___
 > not available in the GUI. 
 
 Output filename (see [`--exectimes`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--exectimes-advanced)).
+___
+##### `--noprogressbar` (advanced)
+> not available in the GUI. 
+
+If activated, no progress bar will be shown during processing.
+___
+##### `--sparse_data`
+> In the GUI: `Sparse data` checkbox in the "Importing" tab.  
+
+If activated, this option allows to import sparse data organizations, i.e. with empty or incomplete tiles. See [Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) step. 
+___
+##### `--rescan`
+> In the GUI: `(Re)-scan all files` checkbox in the "Importing" tab.  
+
+If activated, TeraStitcher will rescan all acquisition files according to the given user inputs. See [Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) step. 
+___
+##### `--imin_regex=<string>`
+> In the GUI: `Image name regex` field in the "Importing" tab.  
+
+Regular expression to be applied on image file names in the import phase. Files not matching with the given regular expression will be ignored. See [Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) step. 
+
+By default, all files found by TeraStitcher within the volume folders are imported as images.
+___
+##### `--imin_channel=<string>`
+> In the GUI: `Channel selection` field in the "Aligning" and "Merging" tabs.  
+
+The channel(s) to be selected when the images are loaded. Allowed values are `all`,`R`,`G`,`B`}. 
+
+Default is `all`, meaning that images will be converted to grayscale. 

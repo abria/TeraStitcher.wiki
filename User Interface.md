@@ -24,6 +24,7 @@ ___
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
 [[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
 [[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
+[[`--imin_plugin`|--volin_pluginstring]]
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 

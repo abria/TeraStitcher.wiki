@@ -20,7 +20,7 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 
 ### User inputs
 Here follows a detailed list of TeraStitcher's command-line parameters along with their counterpart in the GUI. 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Entries tagged with "**advanced**" label are meant for advanced use and therefore should be ignored by basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Inputs tagged with "**advanced**" label are meant for advanced use and therefore should be ignored by basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 
 ___
 ##### `--volin=<string>`
@@ -101,20 +101,6 @@ ___
 
 Voxel size along third axis (in microns*).
 ___
-##### `--algorithm=<string>` (advanced)
-> In the GUI: `algorithm` field in the "Aligning" and "Placing" tabs and `blending` field in the "Merging" tab.
-
-Forces the use of the given algorithm(s) instead of the default ones. Supported values are:
-* `MIPNCC` for *MIP Normalized Cross-Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
-* `PC` for *Phase Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
-* `MST` for *Minimum Spanning Tree* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
-* `SCAN_V` for *Scan along vertical axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
-* `SCAN_H` for *Scan along horizontal axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
-* `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
-* `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
-* `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
-
-___
 ##### `--R0=<integer>`
 > In the GUI: `Data subset selection (rows)` field in the "Aligning" and "Merging" tabs. 
 
@@ -156,41 +142,6 @@ ___
 Data subset selector along `Z` axis. Only slices in `[D0,D1]` will be processed. 
 
 By default, all slices are processed. 
-___
-##### `--oV=<integer>` (advanced)
-> In the GUI: `Overlap` field in the "Aligning" tab. 
-
-Estimated overlap (in pixels) along axis `V`(`Y`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
-
-Default is automatically computed using nominal stage coordinates.
-___
-##### `--oH=<integer>` (advanced)
-> In the GUI: `Overlap` field in the "Aligning" tab. 
-
-Estimated overlap (in pixels) along axis `H`(`X`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
-
-Default is automatically computed using nominal stage coordinates.
-___
-##### `--sV=<integer>` (advanced)
-> In the GUI: `Search Region` field in the "Aligning" tab. 
-
-Radius of search (in pixels) for displacements computation along axis `V`(`Y`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
-
-Default is `25` pixels.
-___
-##### `--sH=<integer>` (advanced)
-> In the GUI: `Search Region` field in the "Aligning" tab. 
-
-Radius of search (in pixels) for displacements computation along axis `H`(`X`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
-
-Default is `25` pixels.
-___
-##### `--sD=<integer>` (advanced)
-> In the GUI: `Search Region` field in the "Aligning" tab. 
-
-Radius of search (in pixels) for displacements computation along axis `D`(`Z`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
-
-Default is `25` pixels.
 ___
 ##### `--subvoldim=<integer>`
 > In the GUI: `Number of slices per layer` field in the "Aligning" tab. 
@@ -234,36 +185,6 @@ Resolutions to be produced. Possible values are `[[i]...]` where `i = 0,..,10` a
 
 Default is `0`, that means that only the highest resolution (subsampling factor `2^0=1`) will be produced.
 ___
-##### `--stitchablesonly` (advanced)
-> In the GUI: `stitchables only` checkbox in the "Merging" tab. 
-
-If activated, nonstitchables tiles will be excluded from merging phase. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
-___
-##### `--restoreSPIM` (advanced)
-> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
-
-If activated, SPIM zebrated patterns will be removed from the output image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
-___
-##### `--restoredir=<string>` (advanced)
-> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
-
-Direction of SPIM artifacts removal (see [--ref1](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string)).
-___
-##### `--exectimes` (advanced)
-> not available in the GUI. 
-
-If activated, per-step execution times will be saved in a text file stored in the volume directory.
-___
-##### `--exectimesfile=<string>` (advanced)
-> not available in the GUI. 
-
-Output filename (see [`--exectimes`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--exectimes-advanced)).
-___
-##### `--noprogressbar` (advanced)
-> not available in the GUI. 
-
-If activated, no progress bar will be shown during processing.
-___
 ##### `--sparse_data`
 > In the GUI: `Sparse data` checkbox in the "Importing" tab.  
 
@@ -300,22 +221,12 @@ Plugin that manages the input image format. See [Built-in I/O plugins](https://g
 
 Default is `auto`: the plugin will be automatically chosen. 
 ___
-##### `--imin_plugin_params=<string>` (advanced)
-> not available in the GUI. 
-
-A series of parameters "`param1=val,param2=val,...`" to configure [`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
-___
 ##### `--imout_plugin=<string>`
 > In the GUI: `--- I/O plugin ---` pull-down list in the "Merging" tab.  
 
 Plugin that manages the output image format. Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
 
 Default is `auto`: the plugin will be automatically chosen. 
-___
-##### `--imout_plugin_params=<string>` (advanced)
-> not available in the GUI. 
-
-A series of parameters "`param1=val,param2=val,...`" to configure [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
 ___
 ##### `--imout_format=<string>`
 > In the GUI: `format` pull-down list in the "Merging" tab.  
@@ -330,3 +241,91 @@ ___
 Output image bits per pixel.
 
 Default is `8`.
+___
+##### `--oV=<integer>` (advanced)
+> In the GUI: `Overlap` field in the "Aligning" tab. 
+
+Estimated overlap (in pixels) along axis `V`(`Y`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is automatically computed using nominal stage coordinates.
+___
+##### `--oH=<integer>` (advanced)
+> In the GUI: `Overlap` field in the "Aligning" tab. 
+
+Estimated overlap (in pixels) along axis `H`(`X`) between two adjacent tiles. The higher the overlap, the more memory is used. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is automatically computed using nominal stage coordinates.
+___
+##### `--sV=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `V`(`Y`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--sH=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `H`(`X`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--sD=<integer>` (advanced)
+> In the GUI: `Search Region` field in the "Aligning" tab. 
+
+Radius of search (in pixels) for displacements computation along axis `D`(`Z`) . The higher the radius, the more computation is done. See [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step.
+
+Default is `25` pixels.
+___
+##### `--stitchablesonly` (advanced)
+> In the GUI: `stitchables only` checkbox in the "Merging" tab. 
+
+If activated, nonstitchables tiles will be excluded from merging phase. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+___
+##### `--restoreSPIM` (advanced)
+> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
+
+If activated, SPIM zebrated patterns will be removed from the output image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+___
+##### `--restoredir=<string>` (advanced)
+> In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
+
+Direction of SPIM artifacts removal (see [--ref1](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--ref1string)).
+___
+##### `--exectimes` (advanced)
+> not available in the GUI. 
+
+If activated, per-step execution times will be saved in a text file stored in the volume directory.
+___
+##### `--exectimesfile=<string>` (advanced)
+> not available in the GUI. 
+
+Output filename (see [`--exectimes`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--exectimes-advanced)).
+___
+##### `--noprogressbar` (advanced)
+> not available in the GUI. 
+
+If activated, no progress bar will be shown during processing.
+___
+##### `--imin_plugin_params=<string>` (advanced)
+> not available in the GUI. 
+
+A series of parameters "`param1=val,param2=val,...`" to configure [`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
+___
+##### `--imout_plugin_params=<string>` (advanced)
+> not available in the GUI. 
+
+A series of parameters "`param1=val,param2=val,...`" to configure [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
+___
+##### `--algorithm=<string>` (advanced)
+> In the GUI: `algorithm` field in the "Aligning" and "Placing" tabs and `blending` field in the "Merging" tab.
+
+Forces the use of the given algorithm(s) instead of the default ones. Supported values are:
+* `MIPNCC` for *MIP Normalized Cross-Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
+* `PC` for *Phase Correlation* ([Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step)
+* `MST` for *Minimum Spanning Tree* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `SCAN_V` for *Scan along vertical axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `SCAN_H` for *Scan along horizontal axis* ([Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step)
+* `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+* `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+* `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)

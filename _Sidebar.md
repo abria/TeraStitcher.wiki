@@ -15,7 +15,7 @@
    * [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors)
 * [Demo and batch scripts](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts)
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
-* [FAQ]()
+* [FAQ](https://github.com/abria/TeraStitcher/wiki/FAQ)
 
 ###[Developer's guide](https://github.com/abria/TeraStitcher/wiki/Developer's-guide)
 * [Write an I/O plugin: example]()

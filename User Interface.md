@@ -148,7 +148,7 @@ Layer thickness along `Z` axis when the volume is processed layer by layer. See 
 
 Default is `100` slices per layer.
 ___
-##### `--threshold=<real>` (advanced)
+##### `--threshold=<real>`
 > In the GUI: `Reliability threshold` field in the "Thresholding" tab. 
 
 Reliability threshold applied to the computed displacements to select the most reliable ones. Values are in `[0,1]` where `0` means _unreliable_ and `1` means _reliable_. See [Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold) step.
@@ -241,8 +241,8 @@ Output image bits per pixel.
 Default is `8`.
 
 ### Advanced user inputs
-Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
-
+Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and become visible in `Advanced mode` (menu "`Options`" -> "`Mode`" -> "`Advanced`").
+___
 ##### `--oV=<integer>` (advanced)
 > In the GUI: `Overlap` field in the "Aligning" tab. 
 

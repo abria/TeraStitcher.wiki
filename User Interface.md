@@ -2,7 +2,7 @@
 TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus is divided into six steps as follows (optional inputs are indicated by [` `]):
 
 #####[Step 1a: import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
-`terastitcher --import`
+> `terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
 [`--ref2`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref2string)

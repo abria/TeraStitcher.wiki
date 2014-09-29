@@ -316,3 +316,17 @@ ___
 > not available in the GUI. 
 
 A series of parameters "`param1=val,param2=val,...`" to configure [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring). Use [`terastitcher --pluginsinfo`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--pluginsinfo) to obtain the list of available I/O plugins and accepted parameters.
+___
+##### `--imout_format=<string>`
+> In the GUI: `format` pull-down list in the "Merging" tab.  
+
+Output image format extension.
+
+Default is `tif`.
+___
+##### `--imout_depth=<string>`
+> In the GUI: `format` pull-down list in the "Merging" tab.  
+
+Output image bits per pixel.
+
+Default is `8`.

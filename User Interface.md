@@ -1,8 +1,9 @@
+TeraStitcher' User Interface (UI) is based on the stitching processing pipeline we have implemented. Please give a look at the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section to better understand the rest of this section.
 ### Command-Line Interface (CLI)
-TeraStitcher's command-line interface is based on the [stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) and thus is divided into six steps as follows (optional inputs are indicated by [` `]):
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
 #####[Step 1a: import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
-> `terastitcher --import`
+`terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
 [`--ref2`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref2string)

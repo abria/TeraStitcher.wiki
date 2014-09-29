@@ -233,14 +233,17 @@ ___
 Resolutions to be produced. Possible values are `[[i]...]` where `i = 0,..,10` and `2^i` is the subsampling factor. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
 
 Default is `0`, that means that only the highest resolution (subsampling factor `2^0=1`) will be produced.
+___
 ##### `--stitchablesonly` (advanced)
 > In the GUI: `stitchables only` checkbox in the "Merging" tab. 
 
 If activated, nonstitchables tiles will be excluded from merging phase. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+___
 ##### `--restoreSPIM` (advanced)
 > In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
 
 If activated, SPIM zebrated patterns will be removed from the output image. See [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 
+___
 ##### `--restoredir=<string>`
 > In the GUI: `Remove SPIM artifacts` pull-down list in the "Merging" tab. 
 

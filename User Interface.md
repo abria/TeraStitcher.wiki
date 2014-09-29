@@ -10,7 +10,6 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 [`--vxl1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl1real)
 [`--vxl2`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl2real)
 [`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
-[`--vxl3`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--vxl3real)
 [[`--volin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
 [[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]

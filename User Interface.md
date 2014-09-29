@@ -18,7 +18,7 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 ### Graphical User Interface (GUI)
 [to be completed]
 
-#### Basic user inputs
+### Basic user inputs
 Here follows a detailed list of TeraStitcher's _basic_ command-line and GUI inputs. For more advanced options, see [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs). 
 ___
 ##### `--volin=<string>`
@@ -240,7 +240,7 @@ Output image bits per pixel.
 
 Default is `8`.
 
-#### Advanced user inputs
+### Advanced user inputs
 Here follows a detailed list of TeraStitcher's _advanced_ command-line and GUI inputs. These are meant for advanced use and therefore should be ignored by basic users. In the GUI, these inputs are hidden by default and become visible in `Advanced mode` (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 ___
 ##### `--oV=<integer>` (advanced)

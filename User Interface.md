@@ -1,5 +1,11 @@
 TeraStitcher' User Interface (UI) is based on the stitching processing pipeline we have designed. Please give a look at the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section before proceeding to read this page.
 
+<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#command-line-interface-cli"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#command-line-interface-cli">Command-Line Interface</a>
+------------- | -------------
+<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#graphical-user-interface-gui"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#graphical-user-interface-gui">**Graphical User Interface**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#basic-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_contribute.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#basic-user-inputs">**Basic user inputs**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_contribute.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#advanced-user-inputs">**Advanced user inputs**</a>
+___
 ### Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 

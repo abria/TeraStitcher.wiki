@@ -257,4 +257,4 @@ ___
 ##### `--exectimesfile=<string>` (advanced)
 > not available in the GUI. 
 
-Output filename (see
+Output filename (see [`--exectimes`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--exectimes-advanced)).

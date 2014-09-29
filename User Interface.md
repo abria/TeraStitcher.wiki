@@ -4,7 +4,7 @@ ___
 ### Quick navigation
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli">Command-Line Interface</a>
 ------------- | -------------
-<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-graphical-user-interface-gui"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#graphical-user-interface-gui">**Graphical User Interface**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-graphical-user-interface-gui"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-GUI.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-graphical-user-interface-gui">**Graphical User Interface**</a>
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-basic-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-basic-inputs.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-basic-user-inputs">**Basic user inputs**</a>
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-advanced-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-advanced-user-inputs">**Advanced user inputs**</a>
 ___

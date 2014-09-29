@@ -18,7 +18,7 @@ TeraStitcher's command-line interface is based on the [stitching pipeline](https
 ### Graphical User Interface (GUI)
 [to be completed]
 
-### User inputs
+### Basic User inputs
 Here follows a detailed list of TeraStitcher's command-line parameters along with their counterpart in the GUI. 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Inputs tagged with "**advanced**" label are meant for advanced use and therefore should be ignored by basic users. In the GUI, these parameters are hidden and can be shown in `Advanced mode` only (menu "`Options`" -> "`Mode`" -> "`Advanced`").
 
@@ -241,7 +241,8 @@ ___
 Output image bits per pixel.
 
 Default is `8`.
-___
+
+### Advanced user inputs
 ##### `--oV=<integer>` (advanced)
 > In the GUI: `Overlap` field in the "Aligning" tab. 
 

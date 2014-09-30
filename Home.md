@@ -17,7 +17,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <ul>
 <li>designed for very large images (TeraByte-sized or more)</li>
 <li>fast and reliable 3D stitching based on a multi-MIP approach</li>
-<li>typical memory requirement <8 GigaBytes</li>
+<li>typical memory requirement below 8 GigaBytes</li>
 <li>2D stitching also supported (experimental)</li>
 <li>support for image files bigger than 2 GB</li>
 <li>regular expression based matching for image file names</li>

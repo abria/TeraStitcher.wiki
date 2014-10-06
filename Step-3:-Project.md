@@ -1,4 +1,4 @@
-asd
+In this step TeraStitcher generates one displacement for each pair of adjacent tiles by "projecting" the displacements previously computed in the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step into the "most reliable" displacement.
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-project.png" width="100%">
 

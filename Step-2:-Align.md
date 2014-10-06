@@ -10,6 +10,7 @@ In the _Align_ step, TeraStitcher computes a series of displacements (one per la
 * absolute path of the XML descriptor ([`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring))
 
 ####Other inputs (optional)
+* output XML descriptor filepath ([`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring))
 * number of slices per layer ([`--subvoldim`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--subvoldiminteger))
 * data subset selection ([`--R0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r0integer) [`--R1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r1integer) [`--C0`] (https://github.com/abria/TeraStitcher/wiki/User-Interface#--c0integer) [`--C1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c1integer) [`--D0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--d0integer) [`--D1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--d1integer))
 * estimated tile overlap ([`--oV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ovinteger-advanced) [`--oH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ohinteger-advanced))
@@ -18,7 +19,7 @@ In the _Align_ step, TeraStitcher computes a series of displacements (one per la
 * algorithm ([`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced))
 
 ####Output
-* XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing the computed displacements.
+* XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing a series of displacements for each pair of adjacent tiles.
 
 ####Demo (command line)
 

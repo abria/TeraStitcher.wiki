@@ -5,6 +5,12 @@
 
 ###[User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
+  * [Step 1: Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+  * [Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
+  * [Step 3: Project](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
+  * [Step 4: Threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
+  * [Step 5: Place](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place)
+  * [Step 6: Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge)
 * [User Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface)
   * [Command-Line Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli)
    * [Graphical User Interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-graphical-user-interface-gui)

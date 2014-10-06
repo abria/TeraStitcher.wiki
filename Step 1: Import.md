@@ -33,7 +33,7 @@ ___
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=hDQfRDqZUjU
 " target="_blank"><img src="http://img.youtube.com/vi/hDQfRDqZUjU/0.jpg" 
-alt="Click to play" width="240" height="180" border="10" /></a>
+alt="Click to play" width="100%" /></a>
 ___
 ###Import from XML descriptor
 ####Prerequisites
@@ -56,4 +56,4 @@ Same as [Import from two-level hierarchy of folders](https://github.com/abria/Te
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=LIY6hWjiQNg
 " target="_blank"><img src="http://img.youtube.com/vi/LIY6hWjiQNg/0.jpg" 
-alt="Click to play" width="240" height="180" border="10" /></a>
+alt="Click to play" width="100%" /></a>

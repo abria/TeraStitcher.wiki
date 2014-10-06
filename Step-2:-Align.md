@@ -16,3 +16,13 @@ In the _Align_ step, TeraStitcher computes a series of displacements (one per la
 * displacement search region ([`--sV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--svinteger-advanced) [`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced) [`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced))
 * whether to compute images descriptors to enable subsequent SPIM artifacts removal ([`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced) [`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced))
 * algorithm ([`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced))
+
+####Output
+* XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing the computed displacements.
+
+####Demo (command line)
+
+    terastitcher --displcompute --projin=C:/volume/xml_import.xml" --subvoldim=100
+
+####Demo (GUI)
+asd

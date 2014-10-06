@@ -11,7 +11,7 @@ ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="25"> Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
-#####[Step 1a: Import from volume folder](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+#####[Step 1a: Import from two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)

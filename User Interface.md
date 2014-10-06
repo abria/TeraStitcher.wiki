@@ -27,7 +27,7 @@ ___
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
 
-#####[Step 1b: Import from XML](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+#####[Step 1b: Import from XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]

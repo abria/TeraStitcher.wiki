@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-import.png" width="100%">
+
 You can import your volume into TeraStitcher either [from a two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-two-level-hierarchy-of-folders) or [from an XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-xml-descriptor). See the   [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats) section for further details.
 ___
 ###Import from two-level hierarchy of folders

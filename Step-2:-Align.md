@@ -28,4 +28,4 @@ In the _Align_ step, TeraStitcher computes a series of displacements (one per la
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=AXmvh3cDXpI
 " target="_blank"><img src="http://img.youtube.com/vi/AXmvh3cDXpI/0.jpg" 
-alt="Click to play" width="240" height="180" border="10" /></a>
+alt="Click to play" width="100%" /></a>

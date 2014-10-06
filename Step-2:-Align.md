@@ -1,6 +1,6 @@
 Prova
 
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-align.png" width="100%">
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/pipeline-align.png" width="80%">
 
 ####Prerequisites
 asd

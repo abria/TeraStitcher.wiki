@@ -21,4 +21,4 @@ In this step TeraStitcher generates one displacement for each pair of adjacent t
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=QVSxAtFh_bg
 " target="_blank"><img src="http://img.youtube.com/vi/QVSxAtFh_bg/0.jpg" 
-alt="Click to play" width="400" border="10" /></a>
+alt="Click to play" width="100%" border="10" /></a>

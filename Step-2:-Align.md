@@ -25,4 +25,6 @@ In the _Align_ step, TeraStitcher computes a series of displacements (one per la
     terastitcher --displcompute --projin=C:/volume/xml_import.xml" --subvoldim=100
 
 ####Demo (GUI)
-asd
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=AXmvh3cDXpI
+" target="_blank"><img src="http://img.youtube.com/vi/AXmvh3cDXpI/0.jpg" 
+alt="Click to play" width="240" height="180" border="10" /></a>

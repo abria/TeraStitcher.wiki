@@ -1,4 +1,4 @@
-In this step TeraStitcher generates one displacement for each pair of adjacent tiles by "projecting" the displacements previously computed in the [Align](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project) step into the "most reliable" displacement.
+In this step, TeraStitcher evaluates the displacements reliability according to a given threshold between `0`(unreliable) and `1`(reliable). If lower, the displacement is substituted with a new one using nominal stages coordinates. If a tile does not have any reliable displacements with its neighbors, it is marked as a _nonstitchable_ tile. 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-threshold.png" width="100%">
 

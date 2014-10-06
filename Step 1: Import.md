@@ -35,3 +35,23 @@ ___
 ####Prerequisites
 * an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).
 * an installed [TeraStitcher I/O plugin](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) supporting your image file format. You can also [write your own I/O plugin](https://github.com/abria/TeraStitcher/wiki/Developer's-guide).
+
+####Inputs
+* absolute path of the XML descriptor ([`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring))
+
+####Other inputs (optional)
+* output XML descriptor filepath ([`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring))
+* whether data is sparse ([`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data))
+* whether folders have to be re-scanned and metadata overwritten ([`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan))
+* regular expression to filter image filenames ([`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring))
+* image file format plugin ([`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring) [`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced))
+
+####Output
+Same as 
+
+####Demo (command line)
+
+    terastitcher --import --volin="C:/volume" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --volin_plugin="TiledXY|2Dseries"
+
+####Demo (GUI)
+asd

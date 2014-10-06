@@ -158,7 +158,7 @@ ___
 
 File path of the XML descriptor to be saved.
 
-By default, it is automatically named like the step being executed (e.g. `xml_import.xml`, `xml_displ.xml`) and saved in the volume root folder.
+By default, it is automatically named like the step being executed (e.g. `xml_import.xml`, `xml_displcomp.xml`, `xml_displproj.xml`, `xml_displthres.xml`, `xml_merging.xml`) and saved in the volume root folder.
 ___
 ##### `--ref1=<string>`
 > In the GUI: `--- first axis ---` pull-down list in the "Importing" tab. 

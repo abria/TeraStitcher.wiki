@@ -24,11 +24,11 @@ ___
 * XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)
 * 2D image named `test_middle_slice` and stored in the volume root folder. It contains a slice that spans the whole `XY` plane at `Z=N/2` where `N` is the highest `Z`-coordinate of the volume. Here, stitching is performed quickly using the nominal stage coordinates. This result is used primarily to visually check that TeraStitcher had correctly imported the volume. For advanced users, a careful inspection of tile borders in this slice can tell which is the extent of displacements between tiles and help tuning the region of search ([`--sV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--svinteger-advanced) [`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced) [`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced))
 
-####Example command
+####Demo (command line)
 
     terastitcher --import --volin="C:/volume" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --volin_plugin="TiledXY|2Dseries"
 
-####GUI
+####Demo (GUI)
 asd
 ___
 ###Import from XML descriptor

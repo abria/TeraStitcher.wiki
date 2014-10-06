@@ -9,7 +9,7 @@ ___
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-advanced-user-inputs"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-advanced.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface#-advanced-user-inputs">**Advanced user inputs**</a>
 ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="25"> Command-Line Interface (CLI)
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Click on the desired step for further info. Optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
 #####[Step 1a: Import from two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`

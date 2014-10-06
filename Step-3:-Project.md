@@ -19,6 +19,6 @@ In this step TeraStitcher generates one displacement for each pair of adjacent t
     terastitcher --displproj --projin=C:/volume/xml_displcomp.xml"
 
 ####Demo (GUI)
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=AXmvh3cDXpI
-" target="_blank"><img src="http://img.youtube.com/vi/AXmvh3cDXpI/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=QVSxAtFh_bg
+" target="_blank"><img src="http://img.youtube.com/vi/QVSxAtFh_bg/0.jpg" 
 alt="Click to play" width="240" height="180" border="10" /></a>

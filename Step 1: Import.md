@@ -31,7 +31,9 @@ ___
     terastitcher --import --volin="C:/volume" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --volin_plugin="TiledXY|2Dseries"
 
 ####Demo (GUI)
-asd
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=hDQfRDqZUjU
+" target="_blank"><img src="http://img.youtube.com/vi/hDQfRDqZUjU/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 ___
 ###Import from XML descriptor
 ####Prerequisites

@@ -52,6 +52,6 @@ Save the stitched image into a series of big 2D tiffs (no multiresolution).
 
 
 ####Demo (GUI)
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=tujMflei5rc
-" target="_blank"><img src="http://img.youtube.com/vi/tujMflei5rc/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=zCXowJoWu4s
+" target="_blank"><img src="http://img.youtube.com/vi/zCXowJoWu4s/0.jpg" 
 alt="Click to play" width="100%" border="10" /></a>

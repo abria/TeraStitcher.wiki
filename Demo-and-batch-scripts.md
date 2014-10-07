@@ -1,5 +1,4 @@
-We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher on a small example dataset available [here](https://drive.google.com/folderview?id=0B8KT_cRbCqAINmtZcUxjdG93cU0&usp=sharing&tid=0B8KT_cRbCqAITW1WSHhod2t2aDQ). 
+We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher on a small example dataset available at [this link](https://drive.google.com/folderview?id=0B8KT_cRbCqAINmtZcUxjdG93cU0&usp=sharing&tid=0B8KT_cRbCqAITW1WSHhod2t2aDQ), where you can also find a batch script named `stitch.bat` to automatically perform the individual stitching steps described in this demo.
 
-You can find other demos (both of command line and GUI usage) and usage details in the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section.
-
+>  <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> New demos will be added soon to cover most of the use cases. Meanwhile, you can find other demos (both of command line and GUI usage) and usage details in the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section.
 

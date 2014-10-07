@@ -1,4 +1,4 @@
-In this step, TeraStitcher merges all tiles in a (optionally) multiresolution representation suited for further processing and visualization. 
+In this step, TeraStitcher merges all tiles in a multiresolution representation suited for further processing and visualization. Optionally, TeraStitcher can also produce one big image file (at the original resolution) where all data are stored.
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-merge.png" width="100%">
 

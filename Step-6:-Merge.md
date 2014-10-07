@@ -11,10 +11,15 @@ A blending function is applied along tile borders to ensure a smooth transition 
 
 ####Inputs
 * absolute path of the XML descriptor ([`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring))
+* absolute path of the output volume folder ([`--volout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--voloutstring))
 
 ####Other inputs (optional)
-* output XML descriptor filepath ([`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring))
-* algorithm ([`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced))
+* output volume and image format ([`--volout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volout_pluginstring) [`--slicewidth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--slicewidthinteger) [`--sliceheight`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sliceheightinteger) [`--slicedepth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--slicedepthinteger) [`--imout_format`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_formatstring) [`--imout_depth`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_depthstring) [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring) [`--imout_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_plugin_paramsstring-advanced))
+* resolution to be produced ([`--resolutions`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--resolutionsstring))
+* data subset selection ([`--R0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r0integer) [`--R1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--r1integer) [`--C0`] (https://github.com/abria/TeraStitcher/wiki/User-Interface#--c0integer) [`--C1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--c1integer) [`--D0`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--d0integer) [`--D1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--d1integer))
+* blending algorithm ([`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced))
+* whether to exclude _nonstitchable_ tiles from merging ([`--stitchablesonly`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--stitchablesonly-advanced))
+* whether to apply SPIM artifacts removal ([`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced) [`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced))
 
 ####Output
 * XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing globally optimal tile positions.

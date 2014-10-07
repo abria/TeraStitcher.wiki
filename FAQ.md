@@ -1,5 +1,7 @@
 Questions are still being actively added to the list. If you have more questions to ask, or if you want to share your experience in dealing with your problems, please open a new thread in the [Issue](https://github.com/abria/TeraStitcher/issues) section or, alternatively, send an e-mail to a.bria@unicas.it or g.iannello@unicampus.it.
 
+___
+
 * list1
 * list2 
 

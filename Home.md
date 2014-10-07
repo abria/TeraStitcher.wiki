@@ -12,6 +12,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 ------------- | -------------
 <a href="https://github.com/abria/TeraStitcher/wiki/User's-guide"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User's-guide">**User's guide**</a>
 <a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_contribute.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide">**Developer's guide**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/Developments"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-about.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Developments">**About**</a>
 
 ## Main features
 <ul>

@@ -26,9 +26,25 @@ A blending function is applied along tile borders to ensure a smooth transition 
 
 ####Demo (command line)
 #####Case 1
-Save 5 resolutions in 3D tiled format (multipage TIFFs will be used by default) with tile dimensions `512`x`512`x`256` along `XYZ`:
+Save the stitched image into a 5-level multiresolution representation. Each level is stored according to a 3D tiled format with tile dimensions `512`x`512`x`256` along `XYZ` and image format `tif`. 
 
-    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --resolutions=01234  --volout_plugin="TiledXY|3Dseries" --slicewidth=512 --sliceheight=512 --slicedepth=256
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --resolutions=01234  --volout_plugin="TiledXY|3Dseries" --imout_format="tif" --slicewidth=512 --sliceheight=512 --slicedepth=256
+
+#####Case 2
+Save the stitched image into one big 3D tiff (no multiresolution). 
+
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|3Dseries" --imout_format="tif"
+
+#####Case 3
+Save the stitched image into a series of 3D tiffs each composed by 512 slices (no multiresolution). 
+
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|3Dseries" --imout_format="tif" --slicedepth=512
+
+#####Case 4
+Save the stitched image into a series of big 2D tiffs (no multiresolution). 
+
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|2Dseries" --imout_format="tif"
+
 
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=tujMflei5rc

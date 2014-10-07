@@ -25,7 +25,7 @@
 
 ###[Developer's guide](https://github.com/abria/TeraStitcher/wiki/Developer's-guide)
 * [Write an I/O plugin: example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)
-* [Plugin-API details]()
+* [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
 
 ###About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)

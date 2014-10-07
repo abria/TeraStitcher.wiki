@@ -2,8 +2,9 @@ Questions are still being actively added to the list. If you have more questions
 
 ___
 
-* list1
-* list2 
+* [CMake error: OpenCV not found when generating makefiles with CMake](https://github.com/abria/TeraStitcher/wiki/FAQ#cmake-error-opencv-not-found-when-generating-makefiles-with-cmake)
+* [Runtime error: cannot find OpenCV shared libraries (`.so`, `.dylib` or `.dll`)](https://github.com/abria/TeraStitcher/wiki/FAQ#runtime-error-cannot-find-opencv-shared-libraries-so-dylib-or-dll)
+* [Which data formats are supported?](https://github.com/abria/TeraStitcher/wiki/FAQ#which-data-formats-are-supported)
 
 ___
 ####CMake error: OpenCV not found when generating makefiles with CMake

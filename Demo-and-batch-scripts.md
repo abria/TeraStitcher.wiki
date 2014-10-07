@@ -55,10 +55,12 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
         terastitcher --placetiles --projin=<my_data>/xml_displthres.xml
 
-8. [merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) tiles into a 5-level multiresolution representation where each level is stored as a series of 2D tiffs sized:
+8. [merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) tiles into a 5-level multiresolution representation where each level is stored as a series of 2D tiffs:
 
         terastitcher --merge --projin=<my_data>/xml_merging.xml --volout=<my_stitched_data> --resolutions=01234 --volout_plugin="TiledXY|2Dseries" --imout_plugin="opencv2D" --imout_format="tif" 
 
    or, equivalently, by:
 
         terastitcher --merge --projin=<my_data>/xml_merging.xml --volout=<my_stitched_data> --resolutions=01234
+
+   Please note that there are [many other ways](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge#demo-command-line) to store stitched data. 

@@ -25,7 +25,7 @@ The algorithm used by default is called `MIP-NCC` and it is based on the [Normal
 
 ####Demo (command line)
 
-    terastitcher --displcompute --projin=C:/volume/xml_import.xml" --subvoldim=100
+    terastitcher --displcompute --projin="C:/volume/xml_import.xml" --subvoldim=100
 
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=AXmvh3cDXpI

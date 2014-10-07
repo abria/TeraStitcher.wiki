@@ -22,11 +22,13 @@ A blending function is applied along tile borders to ensure a smooth transition 
 * whether to apply SPIM artifacts removal ([`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced) [`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced))
 
 ####Output
-* XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing globally optimal tile positions.
+* stitched image saved at [`--volout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--voloutstring).
 
 ####Demo (command line)
+#####Case 1
+Save 5 resolutions in 3D tiled format (multipage TIFFs will be used by default) with tile dimensions `512`x`512`x`256` along `XYZ`:
 
-    terastitcher --placetiles --projin=C:/volume/xml_displthres.xml"
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --resolutions=01234  --volout_plugin="TiledXY|3Dseries" --slicewidth=512 --sliceheight=512 --slicedepth=256
 
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=tujMflei5rc

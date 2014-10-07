@@ -31,16 +31,21 @@ Save the stitched image into a 5-level multiresolution representation. Each leve
     terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --resolutions=01234  --volout_plugin="TiledXY|3Dseries" --imout_format="tif" --slicewidth=512 --sliceheight=512 --slicedepth=256
 
 #####Case 2
+Save the stitched image into a 5-level multiresolution representation. Each level is stored into a big 3D tiff file. 
+
+    terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --resolutions=01234  --volout_plugin="TiledXY|3Dseries" --imout_format="tif"
+
+#####Case 3
 Save the stitched image into one big 3D tiff (no multiresolution). 
 
     terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|3Dseries" --imout_format="tif"
 
-#####Case 3
+#####Case 4
 Save the stitched image into a series of 3D tiffs each composed by 512 slices (no multiresolution). 
 
     terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|3Dseries" --imout_format="tif" --slicedepth=512
 
-#####Case 4
+#####Case 5
 Save the stitched image into a series of big 2D tiffs (no multiresolution). 
 
     terastitcher --merge --projin="C:/volume/xml_merging.xml" --volout="C:/volume.stitched" --volout_plugin="TiledXY|2Dseries" --imout_format="tif"

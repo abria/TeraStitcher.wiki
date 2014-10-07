@@ -9,7 +9,7 @@ ___
 ___
 ####CMake error: OpenCV not found when generating makefiles with CMake
 
-Be sure that you have OpenCV >= 2.2.0 installed on your system download [here](http://opencv.org/downloads.html), included its sources and CMakefiles. If the error still persists, you should manually assign to the `OpenCV_DIR `entry the absolute path of the folder where `OpenCVConfig.cmake` is located (usually, `<where is OpenCV>/build`).
+Be sure that you have OpenCV >= 2.2.0 installed on your system (download [here](http://opencv.org/downloads.html)), included its sources and CMakefiles. If the error still persists, you should manually assign to the `OpenCV_DIR `entry the absolute path of the folder where `OpenCVConfig.cmake` is located (usually, `<where is OpenCV>/build`).
 ___
 ####Runtime error: cannot find OpenCV shared libraries (`.so`, `.dylib` or `.dll`)
 
@@ -17,5 +17,7 @@ TeraStitcher needs the OpenCV shared libraries to be located in a path known by 
 ___
 ####Which data formats are supported?
 
-!TeraStitcher supports many image formats (BMP, DIB, JPEG, JPG, JPE, PNG, PBM, PGM, PPM, SR, RAS, TIFF, TIF). The only assumption we require is that each stack should be stored into a folder containing its slices into separate image files and that stacks should be arranged according to a bidimensional grid. For further information, please refer to the <a href="http://code.google.com/p/terastitcher/wiki/SupportedFormats">Supported formats</a> page.
+In TeraStitcher we have decoupled the volume format (i.e. how files are arranged on the disk) from the image file format (e.g. `.tif`, `.jpe`), which is handled by I/O plugins. This virtually enables to import any volume acquisition.
+
+Please refer to the [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats) and [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) sections for the list of supported volume formats and image file formats, respectively.
 ___

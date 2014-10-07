@@ -1,3 +1,5 @@
+TeraStitcher user's guide is still being actively updated. If you have any questions to ask, or if you want to share your user experience in dealing with your problems, please open a new thread in the [Issue](https://github.com/abria/TeraStitcher/issues) section or, alternatively, send an e-mail to a.bria@unicas.it or g.iannello@unicampus.it. We thank you in advance for your contribution.
+
 <a href="https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-pipeline.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline">Stitching processing pipeline</a>
 ------------- | -------------
 <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-ui.png" width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User-Interface">**User Interface**</a>

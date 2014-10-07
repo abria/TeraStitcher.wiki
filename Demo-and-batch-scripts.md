@@ -21,12 +21,28 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 4. [align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) tiles, i.e. find a series of displacements (one per layer: layers divide the volume along `Z`) for each pair of adjacent tiles:
 
-        terastitcher --displcompute --projin=<my_data>/xml_import.xml --subvoldim=100
+        terastitcher --displcompute --projin=<my_data>/xml_import.xml --subvoldim=100 --projout=xml_displcomp
 
    where we have set layer thickness [`--subvoldim`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--subvoldiminteger) to `100` as it is a good compromise between RAM usage and computational effort.
 
-   BTW, we could have performed the same operation simply by
+   BTW, we could have performed the same operation simply by:
 
         terastitcher --displcompute --projin=<my_data>/xml_import.xml
 
    where we omitted optional user inputs and their default values (see [here](https://github.com/abria/TeraStitcher/wiki/User-Interface#step-2-align) for further details).
+
+5. [project](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project) displacements so that the "most reliable" displacement is generated for each pair of adjacent tiles:
+
+        terastitcher --displproj --projin=<my_data>/xml_displcomp.xml --projout=xml_displproj
+
+   or, equivalently, by:
+
+        terastitcher --displproj --projin=<my_data>/xml_displcomp.xml
+
+6. [threshold](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold) displacements according to a given reliability threshold between `0`(unreliable) and `1`(reliable):
+
+        terastitcher --displthres --projin=<my_data>/xml_displproj.xml --projout=xml_displthres --threshold=0.7
+
+   or, equivalently, by
+
+        terastitcher --displthres --projin=<my_data>/xml_displproj.xml

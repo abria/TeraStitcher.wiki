@@ -3,7 +3,7 @@
 
 Download  | File  |   Architecture
 ------------- | ------------- | ------------- | ------------- | -------------
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-1.6.1-standalone-Windows-x64.exe](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe) (currently in release, please wait)| Windows-x64
+<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-1.6.10-standalone-Windows-x64.exe](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe) (currently in release, please wait)| Windows-x64
 
 ___
 #### Old releases

@@ -9,7 +9,7 @@
 `$ git clone https://github.com/abria/TeraStitcher`<br><br>
 or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher/tarball/master) or [ZIP file](https://github.com/abria/TeraStitcher/zipball/master) and extract it to your designated `<source>` folder 
 
-2. Launch CMake and set the source code directory to the `<source>` folder created in Step 1. Then, set your `<build>` folder where you want to place your C++ project and binaries (choose a folder different from `<source>`
+2. Launch CMake and set the source code directory to the `<source>` folder created in Step 1. Then, set your `<build>` folder where you want to place your C++ project and binaries (choose a folder different from `<source>`)
 
 3. Press "*Configure*" button and choose your desired project output (e.g. Unix Makefile, Visual Studio solution, Eclipse project) from the list.<br>
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> For Visual Studio projects, please choose a "Win64"-labeled entry to enable 64-bit compilation.

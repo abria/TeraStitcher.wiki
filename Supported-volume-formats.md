@@ -60,7 +60,7 @@ number of slices per tile. In the case of sparse matrices and incomplete tiles (
 
 ___
 ##### `ABS_V`, `ABS_H`, `ABS_D`
-estimated absolute position (in voxels) of the current tile in the image space respect to the origin. <br><br>_Before_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this position is calculated using [`mechanical_displacements`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements) for `X` and `Y` and supposing perfect alignment along `Z` (i.e., `ABS_D=0` for all tiles). <br><br>_After_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this is the optimal placement calculated by TeraStitcher using all the previously computed displacements.
+estimated absolute position (in voxels) of the current tile in the image space respect to the origin. <br><br>_Before_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this position is calculated using [`mechanical_displacements`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements) for `X` and `Y` and supposing perfect alignment along `Z` (i.e., `ABS_D=0` for all tiles). <br><br>_After_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this is the "globally optimal" tile position calculated by TeraStitcher and used to merge tiles in the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step.
 ___
 ##### `STITCHABLE`
 whether the corresponding tile is stitchable or not ("no" for all tiles initially, but you can edit this later to exclude specific tiles from stitching).

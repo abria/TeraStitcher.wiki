@@ -24,7 +24,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <li>data subset selection</li>
 <li>sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
 <li>i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
-<li>stop and resume the last step of stitching (merge) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
+<li>stop and automatic resume of the last step of stitching (merge) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
 </ul>
 ## Contributors
 

@@ -51,7 +51,7 @@ Same as [Import from two-level hierarchy of folders](https://github.com/abria/Te
 
 ####Demo (command line)
 
-    terastitcher --projin="C:/volume/xml_import.xml" 
+    terastitcher --import --projin="C:/volume/xml_import.xml" 
 
 ####Demo (GUI)
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=LIY6hWjiQNg

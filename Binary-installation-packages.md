@@ -1,3 +1,5 @@
+The package files are hosted on [Bintray](https://bintray.com/alexandro86/terastitcher). Direct links are provided below.<br><br>
+
 #### Latest release
 ##### v1.8.0
 

@@ -1,9 +1,14 @@
 #### Latest release
-##### v1.7.0
+##### v1.8.0
 
 Download  | File  |   Architecture
 ------------- | ------------- | ------------- | ------------- | -------------
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-1.6.10-standalone-Windows-x64.exe](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.6.10-standalone-Windows-x64.exe) (currently in release, please wait)| Windows-x64
+Download  | File  | Architecture
+------------- | ------------- | ------------- | ------------- | -------------
+<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-1.8.0-standalone-Windows-x64.msi](https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi) | Windows-x64
+<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar](https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar)  | Ubuntu-x86_64
+<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.912-TeraStitcher-v1.8.0.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_win.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.912-1.8.0-Windows-x64.rar](https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.912-TeraStitcher-v1.8.0.rar) | Windows-x64
+<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.925-TeraStitcher-v1.8.0.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.925-1.8.0-Ubuntu-x86_64.zip](https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.925-TeraStitcher-v1.8.0.rar)  | Ubuntu-x86_64
 
 ___
 #### Old releases

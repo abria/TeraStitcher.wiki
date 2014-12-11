@@ -1,8 +1,6 @@
 #### Latest release
 ##### v1.8.0
 
-Download  | File  |   Architecture
-------------- | ------------- | ------------- | ------------- | -------------
 Download  | File  | Architecture
 ------------- | ------------- | ------------- | ------------- | -------------
 <a href="https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-1.8.0-standalone-Windows-x64.msi](https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi) | Windows-x64

@@ -2,7 +2,6 @@
 * 64-bit operating system
 * 64-bit C++ compiler
 * [CMake](http://www.cmake.org/) (with GUI) installed on your system
-* [OpenCV](http://opencv.org/) installed on your system (no need to compile it, just download the latest precompiled binary package)
 
 ####Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>
@@ -18,7 +17,7 @@ or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/cmake-screenshot-1.png"></a><br><br>
 From this screen, you can 
     * include/discard I/O plugins (which are automatically discovered from the `<source>/iomanager/plugins` folder)
-    * indicate your `<OpenCV installation dir>/build` directory if it is not discovered automatically (an "*OpenCV not found*" error will be displayed in this case).
+    * include/discard utilities (which are automatically discovered from the `<source>/utils` folder)
 
 5. Press "*Generate*" button and CMake will create your output C++ project in your `<build>` folder.
 

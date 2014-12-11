@@ -26,6 +26,11 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <li>i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
 <li>stop and automatic resume of the last step of stitching (merge) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
 </ul>
+
+## News
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. New version 1.8.0 is out! See the [changelog](https://github.com/abria/TeraStitcher/blob/master/changelog.txt) and [download](https://github.com/abria/TeraStitcher/wiki/Download-and-install) the latest release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. Removed dependency from OpenCV library! The build process has never been so smooth (no 3rd party library dependencies)!
+
 ## Contributors
 
 <div style="float:left"> <img style="margin:0; padding=0" src="https://avatars2.githubusercontent.com/u/8734882?v=2&s=460" width="70" height="70"></div>

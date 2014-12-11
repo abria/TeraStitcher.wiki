@@ -1,7 +1,7 @@
 ####Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
-* [CMake](http://www.cmake.org/) (with GUI) installed on your system
+* [CMake](http://www.cmake.org/) installed on your system
 
 ####Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>

@@ -72,7 +72,12 @@ ___
 ##### `DIR_NAME`
 relative path of the folder containing the current tile.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> No assumptions are made here about the directory name. If you provide an XML descriptor, you can name your directories as you prefer.
+___
+##### `IMG_REGEX`
+regular expression used to select the image files within the stack folder indicated in [`DIR_NAME`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#dir_name).<br>
+If you do not need to use this functionality, you can omit this attribute or leave it blank `""`.<br>
 
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **Supported starting from TeraStitcher v.1.9.x.**.
 ___
 ##### `Z_RANGES`
 available slices along `D` (or `Z`).<br>

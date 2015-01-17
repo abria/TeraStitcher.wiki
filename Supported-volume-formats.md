@@ -5,6 +5,7 @@ Here we describe:
 * what you need in all the other cases (i.e. an [xml volume descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors))
 
 ### Two-level hierarchy of folders
+You can [directly import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-two-level-hierarchy-of-folders) your volume into TeraStitcher if tiles are organized as follows:
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/format-tiled.png">
 

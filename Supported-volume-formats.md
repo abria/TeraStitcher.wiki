@@ -1,8 +1,8 @@
-In this section we describe [how the volume tiles should be arranged](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) on the disk in order to be imported by TeraStitcher. Alternatively, you can use your own way to store image files and provide an [XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors).
+We have decoupled the volume format (i.e. how files are arranged on the disk) from the image file format (e.g. `.tif`, `.jpe`). Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) section for the list of supported file formats.
 
- 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> In TeraStitcher we have decoupled the volume format (i.e. how files are arranged on the disk) from the image file format (e.g. `.tif`, `.jpe`). Please refer to the [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins) section for the list of supported file formats.
-
+Here we describe:
+* a volume format that can be directly imported into TeraStitcher (i.e. [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders))
+* what you need for all the other cases (i.e. an [xml descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors))
 
 ### Two-level hierarchy of folders
 

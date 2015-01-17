@@ -21,7 +21,7 @@ You can [directly import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Imp
 
 <br>
 ### XML descriptors
-TeraStitcher supports any volume format consisting of a 2D matrix of tiles which divide the volume in the `XY` plane. Let us refer to it as the `TiledXY` volume format. Each tile can be composed either by a series of 2D image files (`TiledXY|2Dseries`) or by a series of 3D image files (`TiledXY|3Dseries`). 
+TeraStitcher supports _any_ volume format consisting of a 2D matrix of tiles which divide the volume in the `XY` plane. Let us refer to it as the `TiledXY` volume format. Each tile can be composed either by a series of 2D image files (`TiledXY|2Dseries`) or by a series of 3D image files (`TiledXY|3Dseries`). 
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **Starting from TeraStitcher v.1.9.x, no assumptions are made on how files are arranged on the disk. They could be stored either in separated folders or even all in the same folder**.
 
@@ -81,7 +81,6 @@ regular expression used to select the image files within the stack folder indica
 If you do not need to use this functionality, you can omit this attribute or leave it blank `""`.<br>
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **Supported starting from TeraStitcher v.1.9.x.**.
-
 <br>
 ___
 ##### `Z_RANGES`

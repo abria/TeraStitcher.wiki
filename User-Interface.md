@@ -299,6 +299,8 @@ ___
 Regular expression to be applied on image file names in the import phase. Files not matching with the given regular expression will be ignored. See [Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) step. 
 
 By default, all files found by TeraStitcher within the volume folders are imported as images.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> This parameter is ignored when [importing from an XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import#import-from-xml-descriptor) containing nonempty [`IMG_REGEX`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#img_regex) attributes.
+
 ___
 ##### `--imin_channel=<string>`
 > In the GUI: `Channel selection` field in the "Aligning" and "Merging" tabs.  

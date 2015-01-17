@@ -26,6 +26,18 @@ Accepted configuration parameters:
 
 ___
 
+####tiff2D
+2D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write 2D tiffs. 
+
+Supported image format extentions are:
+* `TIFF`
+* `TIF`
+
+Accepted configuration parameters:
+* none
+
+___
+
 ####tiff3D
 3D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write multipage tiffs. 
 

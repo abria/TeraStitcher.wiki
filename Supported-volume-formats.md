@@ -2,7 +2,7 @@ We have decoupled the volume format (i.e. how files are arranged on the disk) fr
 
 Here we describe:
 * a volume format that can be directly imported into TeraStitcher (i.e. [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders))
-* what you need for all the other cases (i.e. an [xml descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors))
+* what you need for all the other cases (i.e. an [xml volume descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors))
 
 ### Two-level hierarchy of folders
 

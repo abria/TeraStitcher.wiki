@@ -7,5 +7,6 @@ We provide, for free (see [LICENSE](https://github.com/abria/TeraStitcher/wiki/L
 ***
 ###[Binary installation packages >>>](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
 ***
-###[Get and build source code >>>](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code)
+###[Get and build source code >>>](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) 
+(easy CMake-based cross-platform process, no 3rd-party dependencies, tested on _any_ platform!)
 ***

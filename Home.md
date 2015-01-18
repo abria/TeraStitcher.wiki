@@ -29,7 +29,9 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 ## News
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-01-18. New version 1.9.1 allows importing bunches of image files stored in one single folder and, more generally, _any_ other customized tiles arrangement! See the new [`IMG_REGEX`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#img_regex) xml attribute and [download](https://github.com/abria/TeraStitcher/wiki/Download-and-install) the latest release!.<br>
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. New version 1.8.0 is out! See the [changelog](https://github.com/abria/TeraStitcher/blob/master/changelog.txt) and [download](https://github.com/abria/TeraStitcher/wiki/Download-and-install) the latest release!<br>
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. Removed dependency from OpenCV library! The build process has never been so smooth (no 3rd party library dependencies)!
 
 ## Contributors

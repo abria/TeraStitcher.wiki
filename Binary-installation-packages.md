@@ -2,7 +2,7 @@
 ##### TeraStitcher-standalone v1.9.1
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-1.9.1-standalone-Windows-x64.zip](https://www.dropbox.com/s/q2ycb5g49jboefq/TeraStitcher-1.9.1-standalone-Windows-x64.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.1-Windows-x64.zip](https://www.dropbox.com/s/q2ycb5g49jboefq/TeraStitcher-1.9.1-standalone-Windows-x64.zip?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.1-Linux-x86_64.tar.gz](https://www.dropbox.com/s/i5zfcd6mcl9zb0a/TeraStitcher-standalone-1.9.1-Linux-x86_64.tar.gz?dl=1)
 `x86_64`| `MacOS X 10.*`| to be released
 

@@ -32,7 +32,6 @@ TeraStitcher supports _any_ volume format consisting of a 2D matrix of tiles whi
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
 ##### `volume_format`
-<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/xml-volumeformat.png">
 volume format identifier. For 2D-tiling over 2D image series (as in this case), it is `TiledXY|2Dseries` For 2D-tiling over 3D image series is `TiledXY|3Dseries`.
 ___
 ##### `stacks_dir`

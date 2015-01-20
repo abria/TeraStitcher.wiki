@@ -9,7 +9,7 @@ Platform | O.S.| File
 ##### TeraStitcher-Vaa3D-plugin v1.9.1
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [Vaa3D-v2.912-TeraStitcher-v1.9.1.zip](https://www.dropbox.com/s/2nbqvjte2fh5s8b/Vaa3D-v2.912-TeraStitcher-v1.9.1.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Vaa3D-plugin-v1.9.1-Windows-x64.zip](https://www.dropbox.com/s/936wydjpx2lvpgc/TeraStitcher-Vaa3D-plugin-v1.9.1-Windows-x64.zip?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Vaa3D-plugin-v1.9.1-Linux-x86_64.tar.gz](https://www.dropbox.com/s/nz1a0tl199w05te/TeraStitcher-Vaa3D-plugin-v1.9.1-Linux-x86_64.tar.gz?dl=1)
 `x86_64`| `MacOS X 10.*`| to be released
 

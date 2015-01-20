@@ -29,6 +29,8 @@ TeraStitcher supports _any_ volume format consisting of a 2D matrix of tiles whi
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> 3D-tiling support (i.e. `TiledXYZ`) is in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 #### XML descriptor for `TiledXY|2Dseries`
+Download the example [here](https://www.dropbox.com/s/gqko06jtk7b89c9/xml_import.xml?dl=1).
+
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-2D.png"></a>
 
 ##### `volume_format`
@@ -90,6 +92,8 @@ For incomplete tiles, insert a sequence of intervals`"[a1,b1);...[ai,bi]"` separ
 
 <br>
 #### XML descriptor for `TiledXY|3Dseries`
+Download the example [here](https://www.dropbox.com/s/naa7emdlyx2tgee/xml_import.xml?dl=1).
+
 <a href="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/screenshot-xml-3D.png"></a>
 
 Please refer to [XML descriptor for `TiledXY|2Dseries`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptor-for-tiledxy2dseries) for the xml attributes not described in this section.

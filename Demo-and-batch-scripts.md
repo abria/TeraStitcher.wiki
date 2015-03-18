@@ -8,9 +8,9 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 2. [import the volume](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) into TeraStitcher to generate metadata files and an XML descriptor named `xml_import.xml`:
 
-        terastitcher --import --volin=<my_data> --volin_plugin="TiledXY|2Dseries" --imin_plugin="opencv2D" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --projout=xml_import
+        terastitcher --import --volin=<my_data> --volin_plugin="TiledXY|2Dseries" --imin_plugin="tiff2D" --ref1=y --ref2=-x --ref3=z --vxl1=0.8 --vxl2=0.8 --vxl3=1 --projout=xml_import
 
-   Please note that we have set [`--volin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring) to `"TiledXY|2Dseries"` as the volume is tiled along `XY` and each tile is stored as a series of 2D tiffs (hence the usage of I/O plugin [opencv2D](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins#opencv2d) which does support 2D tiff images).
+   Please note that we have set [`--volin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring) to `"TiledXY|2Dseries"` as the volume is tiled along `XY` and each tile is stored as a series of 2D tiffs (hence the usage of I/O plugin [tiff2D](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins#tiff2d) which does support 2D tiff images).
 
    BTW, we could have performed the same operation simply by:
 
@@ -56,9 +56,9 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
         terastitcher --placetiles --projin=<my_data>/xml_displthres.xml
 
-8. [merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) tiles into a 5-level multiresolution representation where each level is stored as a series of 2D tiffs:
+8. [merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) tiles into a 5-level multiresolution representation where each level is stored as a series of 3D tiffs:
 
-        terastitcher --merge --projin=<my_data>/xml_merging.xml --volout=<my_stitched_data> --resolutions=01234 --volout_plugin="TiledXY|2Dseries" --imout_plugin="opencv2D" --imout_format="tif" 
+        terastitcher --merge --projin=<my_data>/xml_merging.xml --volout=<my_stitched_data> --resolutions=01234 --volout_plugin="TiledXY|3Dseries" --imout_plugin="tiff3D" --imout_format="tif" 
 
    or, equivalently, by:
 

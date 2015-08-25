@@ -1,5 +1,5 @@
 ### Latest release
-##### TeraStitcher-standalone v1.9.2
+##### TeraStitcher-standalone v1.9.3
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.3-Windows-x64.zip](https://www.dropbox.com/s/4xtbodbhzn5r6v0/TeraStitcher-1.9.3-standalone-Windows-x64.zip?dl=1)

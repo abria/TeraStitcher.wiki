@@ -9,8 +9,8 @@ Platform | O.S.| File
 ### TeraStitcher-Vaa3D-plugin v1.9.41
 To install the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)
-* in the Vaa3D installation folder, go to `bin/plugins/image_stitching/terastitcher`
-* replace `terastitcher.dll` (Windows) / `libterastitcher.so` (Linux) / `libterastitcherplugin_debug.dylib` (MacOS) with the one provided from the following list.
+* from the Vaa3D installation folder, go to `bin/plugins/image_stitching/terastitcher`
+* replace the `dll` (Windows) / `.so` (Linux) / `.dylib` (MacOS) file with the one provided from the following list.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

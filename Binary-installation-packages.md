@@ -7,6 +7,7 @@ Platform | O.S.| File
 `x86_64`| `MacOS X 10.4`+| [TeraStitcher-standalone-1.9.2-MacOS-x86_64.zip](https://www.dropbox.com/s/h49fp1tje6ooz8e/TeraStitcher-standalone-1.9.2-MacOS-x86_64.zip?dl=1)
 
 ##### TeraStitcher-Vaa3D-plugin v1.9.41
+To install the plugin, download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org) and replace the file under `<vaa3d installation folder/bin/plugins/image_stitching/terastitcher` with the one provided.
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [terastitcherplugin.dll](https://www.dropbox.com/s/72ubpzge333k9ur/terastitcherplugin.dll?dl=1)

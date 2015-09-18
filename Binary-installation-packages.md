@@ -11,7 +11,7 @@ To install and launch the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)
 * from the Vaa3D installation folder, go to `bin/plugins/image_stitching/terastitcher`
 * replace the `.dll`/`.so`/`.dylib` file with the one provided from the following list
-* (re-)launch Vaa3D and click on the menu `Plug-In` -> `image_stitching` -> `terastitcher` -> `TeraStitcher`
+* (re-)launch Vaa3D and click on the menu `Plug-In`>`image_stitching`>`terastitcher`>`TeraStitcher`
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

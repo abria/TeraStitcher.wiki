@@ -65,3 +65,8 @@ We provide here a brief demonstration of the usage of the [command line interfac
         terastitcher --merge --projin=<my_data>/xml_merging.xml --volout=<my_stitched_data> --resolutions=01234
 
    Please note that there are [many other ways](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge#demo-command-line) to store stitched data. 
+
+
+#### Vaa3D-TeraStitcher demo.
+
+Download the .zip at [this link](https://www.dropbox.com/s/magfhhteh9j05o5/demo1-stitching.zip?dl=1) which contains both instructions and materials for this demo.

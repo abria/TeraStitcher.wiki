@@ -19,6 +19,7 @@ The algorithm used by default is called `MIP-NCC` and it is based on the [Normal
 * displacement search region ([`--sV`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--svinteger-advanced) [`--sH`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--shinteger-advanced) [`--sD`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sdinteger-advanced))
 * whether to compute images descriptors to enable subsequent SPIM artifacts removal ([`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced) [`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced))
 * algorithm ([`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced))
+* image channel selection ([`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring))
 
 ####Output
 * XML descriptor saved at [`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring) containing a series of displacements for each pair of adjacent tiles.

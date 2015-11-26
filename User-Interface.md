@@ -26,7 +26,8 @@ ___
 [[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
 [[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volin_pluginstring)]
-[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
+[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]
+[[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]<br>
 
 #####[Step 1b: Import from XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
@@ -35,7 +36,8 @@ ___
 [[`--rescan`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--rescan)]
 [[`--imin_regex`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_regexstring)]
 [[`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring)]
-[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]<br>
+[[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]
+[[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]<br>
 
 #####[Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
 `terastitcher --displcompute `
@@ -56,6 +58,7 @@ ___
 [[`--restoreSPIM`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restorespim-advanced)]
 [[`--restoredir`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--restoredirstring-advanced)]
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
+[[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]
 <br>
 
 #####[Step 3: Project displacements](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)

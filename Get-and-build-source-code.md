@@ -2,7 +2,7 @@
 * 64-bit operating system
 * 64-bit C++ compiler
 * [CMake](http://www.cmake.org/) 3.* installed on your system
-* (optional) an opensource, precompiled [Qt](http://www.qt.io/download/) Qt (either 4 or 5) installed on your system
+* [Qt](http://www.qt.io/download/) (either 4 or 5) installed on your system (optional: only needed to build the GUI)
 
 ####Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>

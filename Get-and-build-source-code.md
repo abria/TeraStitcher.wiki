@@ -1,7 +1,7 @@
 ####Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
-* [Qt](http://www.qt.io/download/) (either 4 or 5) installed on your system
+* [Qt](http://www.qt.io/download/) (either 4 or 5) installed(built) for(with) your C++ compiler
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if the `WITH_GUI` option is enabled (disabled by default)
 
 * [CMake](http://www.cmake.org/) 3.* installed on your system

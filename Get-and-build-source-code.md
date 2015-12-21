@@ -1,7 +1,7 @@
 ####Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
-* [CMake](http://www.cmake.org/) installed on your system
+* [CMake](http://www.cmake.org/) 3.* installed on your system
 
 ####Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>
@@ -18,6 +18,8 @@ or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher
 From this screen, you can 
     * include/discard I/O plugins (which are automatically discovered from the `<source>/iomanager/plugins` folder)
     * include/discard utilities (which are automatically discovered from the `<source>/utils` folder)
+    * include/exclude support to HDF5 using the `WITH_HDF5` option
+    * include/exclude the Qt-based Graphical User Interface using the `WITH_QT` option
 
 5. Press "*Generate*" button and CMake will create your output C++ project in your `<build>` folder.
 

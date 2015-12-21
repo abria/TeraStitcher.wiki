@@ -1,8 +1,10 @@
 ####Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
+* [Qt](http://www.qt.io/download/) (either 4 or 5) installed on your system
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if the `WITH_GUI` option is enabled (disabled by default)
+
 * [CMake](http://www.cmake.org/) 3.* installed on your system
-* [Qt](http://www.qt.io/download/) (either 4 or 5) installed on your system (optional: only needed to build the GUI)
 
 ####Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>
@@ -20,7 +22,7 @@ From this screen, you can
     * include/discard I/O plugins (which are automatically discovered from the `<source>/iomanager/plugins` folder)
     * include/discard utilities (which are automatically discovered from the `<source>/utils` folder)
     * include/exclude support to HDF5 using the `WITH_HDF5` option
-    * include/exclude the Qt-based Graphical User Interface using the `WITH_QT` option
+    * include/exclude the Qt-based Graphical User Interface using the `WITH_GUI` option
 
 5. Press "*Generate*" button and CMake will create your output C++ project in your `<build>` folder.
 

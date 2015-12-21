@@ -1,3 +1,12 @@
+### TeraStitcher-standalone-Qt v1.9.45
+Platform | O.S.| File                                 
+------------- | ------------- | ------------- 
+`x64`| `Windows 7`+ | [TeraStitcher-standalone-Qt-1.9.45-Windows-x64.zip](https://www.dropbox.com/s/plxgicik57v02oe/TeraStitcher-1.9.45-standalone-Qt-Windows-x64.zip?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-Qt-1.9.45-Linux-x86_64.tar.gz](https://www.dropbox.com/s/q6f4uqr6mze9zfe/TeraStitcher-standalone-Qt-1.9.45-Linux-x86_64.tar.gz?dl=1)
+`x86_64`| `MacOS X 10.4`+| to be released
+
+<br>
+
 ### TeraStitcher-standalone v1.9.41
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

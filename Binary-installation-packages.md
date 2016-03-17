@@ -11,7 +11,7 @@ Platform | O.S.| File
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.45-Windows-x64.zip](https://www.dropbox.com/sh/arp44h6at3y8zbq/AADvBrofmFArFhtGZyLV1HdWa?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.45-Linux-x86_64.tar.gz](https://www.dropbox.com/sh/ryqw6ntpstr1zos/AACPUDqCKXiY-fO5bkEkHM2wa?dl=0)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.45-Linux-x86_64.tar.gz](https://www.dropbox.com/sh/ryqw6ntpstr1zos/AACPUDqCKXiY-fO5bkEkHM2wa?dl=1)
 `x86_64`| `MacOS X 10.4`+| to be released
 
 <br>

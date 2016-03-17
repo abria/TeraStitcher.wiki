@@ -7,12 +7,12 @@ Platform | O.S.| File
 
 <br>
 
-### TeraStitcher-standalone v1.9.41
+### TeraStitcher-standalone v1.9.45
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.41-Windows-x64.zip](https://www.dropbox.com/s/1ssl9p4rdg4ht4v/TeraStitcher-1.9.41-standalone-Windows-x64.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.45-Windows-x64.zip](https://www.dropbox.com/sh/arp44h6at3y8zbq/AADvBrofmFArFhtGZyLV1HdWa?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.41-Linux-x86_64.tar.gz](https://www.dropbox.com/s/dyhtr7ntegmfkd2/TeraStitcher-standalone-1.9.41-Linux-x86_64.tar.gz?dl=1)
-`x86_64`| `MacOS X 10.4`+| [TeraStitcher-standalone-1.9.2-MacOS-x86_64.zip](https://www.dropbox.com/s/h49fp1tje6ooz8e/TeraStitcher-standalone-1.9.2-MacOS-x86_64.zip?dl=1)
+`x86_64`| `MacOS X 10.4`+| to be released
 
 <br>
 ### TeraStitcher-Vaa3D-plugin v1.9.41

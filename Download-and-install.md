@@ -1,4 +1,4 @@
-TeraStitcher is available in three versions:
+TeraStitcher is available in three different versions:
 * **TeraStitcher-standalone**: standalone application with command-line interface. Ideal for batch runs (scripts are available [here](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts)). 
 
 * **TeraStitcher-standalone-Qt**: standalone application with graphical user interface (GUI). Ideal for user interaction.

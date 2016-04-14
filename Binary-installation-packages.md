@@ -1,18 +1,18 @@
-### TeraStitcher-standalone-Qt v1.9.45
+### TeraStitcher-standalone-Qt v1.9.5
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-standalone-Qt-1.9.45-Windows-x64.zip](https://www.dropbox.com/s/plxgicik57v02oe/TeraStitcher-1.9.45-standalone-Qt-Windows-x64.zip?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-Qt-1.9.45-Linux-x86_64.tar.gz](https://www.dropbox.com/s/q6f4uqr6mze9zfe/TeraStitcher-standalone-Qt-1.9.45-Linux-x86_64.tar.gz?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-standalone-Qt-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/q4b01zjgzreootu/AABkKdP-3lpHBwjVI-tXF7d2a?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-Qt-1.9.5-Linux-x86_64.zip](https://www.dropbox.com/sh/hpv5iafm8fqv2lr/AAAkvXhTyP8QG4emrR4P4p2ua?dl=1)
 `x86_64`| `MacOS X 10.4`+| to be released
 
 <br>
 
-### TeraStitcher-standalone v1.9.45
+### TeraStitcher-standalone v1.9.5
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.45-Windows-x64.zip](https://www.dropbox.com/sh/arp44h6at3y8zbq/AADvBrofmFArFhtGZyLV1HdWa?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.45-Linux-x86_64.tar.gz](https://www.dropbox.com/sh/ryqw6ntpstr1zos/AACPUDqCKXiY-fO5bkEkHM2wa?dl=1)
-`x86_64`| `MacOS X 10.4`+| to be released
+`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/rrbmrd11e275d2j/AADoPrnt4Dc2I-J0VQLo92z5a?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.5-Linux-x86_64.zip](https://www.dropbox.com/sh/h144pr6mpejraua/AAD3cQqn4zTwK2ZmE0AGGscma?dl=1)
+`x86_64`| `MacOS X 10.10`+| [TeraStitcher-standalone-1.9.5-MacOS-x86_64.zip](https://www.dropbox.com/sh/qnxh2v1co5nyrr5/AABu6J-3_LR2h8BJA-PIhwoCa?dl=1)
 
 <br>
 ### TeraStitcher-Vaa3D-plugin v1.9.41

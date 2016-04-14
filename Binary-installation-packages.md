@@ -1,4 +1,4 @@
-### TeraStitcher-standalone-Qt v1.9.5
+### TeraStitcher-standalone-Qt v1.9.5 (with GUI)
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-standalone-Qt-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/q4b01zjgzreootu/AABkKdP-3lpHBwjVI-tXF7d2a?dl=1)

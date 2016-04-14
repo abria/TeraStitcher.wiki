@@ -7,7 +7,7 @@ Platform | O.S.| File
 
 <br>
 
-### TeraStitcher-standalone v1.9.5
+### TeraStitcher-standalone v1.9.5 (command line only)
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/rrbmrd11e275d2j/AADoPrnt4Dc2I-J0VQLo92z5a?dl=1)
@@ -15,7 +15,7 @@ Platform | O.S.| File
 `x86_64`| `MacOS X 10.10`+| [TeraStitcher-standalone-1.9.5-MacOS-x86_64.zip](https://www.dropbox.com/sh/qnxh2v1co5nyrr5/AABu6J-3_LR2h8BJA-PIhwoCa?dl=1)
 
 <br>
-### TeraStitcher-Vaa3D-plugin v1.9.41
+### TeraStitcher-Vaa3D-plugin v1.9.41 (Vaa3D plugin)
 To install and launch the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)
 * from the Vaa3D installation folder, go to `bin/plugins/image_stitching/terastitcher`

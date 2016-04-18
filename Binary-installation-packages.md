@@ -1,18 +1,11 @@
-### TeraStitcher-standalone-Qt v1.9.5 (with GUI)
+### TeraStitcher-standalone-Qt v1.9.61
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-standalone-Qt-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/q4b01zjgzreootu/AABkKdP-3lpHBwjVI-tXF7d2a?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-Qt-1.9.5-Linux-x86_64.zip](https://www.dropbox.com/sh/hpv5iafm8fqv2lr/AAAkvXhTyP8QG4emrR4P4p2ua?dl=1)
-`x86_64`| `MacOS X 10.4`+| to be released
+`x64`| `Windows 7`+ | [TeraStitcher-Qt4-standalone-1.9.61-win64.exe](https://www.dropbox.com/s/wzsbejsq3z92bf8/TeraStitcher-Qt4-standalone-1.9.61-win64.exe?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [https://www.dropbox.com/s/1fxpp2nmvs8utfw/TeraStitcher-Qt4-standalone-1.9.61-Linux.sh](https://www.dropbox.com/s/1fxpp2nmvs8utfw/TeraStitcher-Qt4-standalone-1.9.61-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-standalone-1.9.61-Darwin.zip](https://www.dropbox.com/s/7rwbp1fd4lu0llj/TeraStitcher-Qt5-standalone-1.9.61-Darwin.zip?dl=1)
 
 <br>
-
-### TeraStitcher-standalone v1.9.5 (command line only)
-Platform | O.S.| File                                 
-------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-standalone-1.9.5-Windows-x64.zip](https://www.dropbox.com/sh/rrbmrd11e275d2j/AADoPrnt4Dc2I-J0VQLo92z5a?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-standalone-1.9.5-Linux-x86_64.zip](https://www.dropbox.com/sh/h144pr6mpejraua/AAD3cQqn4zTwK2ZmE0AGGscma?dl=1)
-`x86_64`| `MacOS X 10.10`+| [TeraStitcher-standalone-1.9.5-MacOS-x86_64.zip](https://www.dropbox.com/sh/qnxh2v1co5nyrr5/AABu6J-3_LR2h8BJA-PIhwoCa?dl=1)
 
 <br>
 ### TeraStitcher-Vaa3D-plugin v1.9.41 (Vaa3D plugin)
@@ -29,21 +22,3 @@ Platform | O.S.| File
 `x86_64`| `MacOS X 10.*`| to be released
 
 ___
-
-### Old releases
-##### v1.8.0
-
-Download  | File  | Architecture
-------------- | ------------- | ------------- | ------------- | -------------
-<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-standalone-1.8.0-Windows-x64.msi](https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-1.8.0-standalone-Windows-x64.msi) | Windows-x64
-<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar](https://bintray.com/artifact/download/alexandro86/terastitcher/TeraStitcher-standalone-1.8.0-Ubuntu-x86_64.rar)  | Ubuntu-x86_64
-<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.912-TeraStitcher-v1.8.0.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_win.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.912-1.8.0-Windows-x64.rar](https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.912-TeraStitcher-v1.8.0.rar) | Windows-x64
-<a href="https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.925-TeraStitcher-v1.8.0.rar"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.925-1.8.0-Ubuntu-x86_64.zip](https://bintray.com/artifact/download/alexandro86/terastitcher/Vaa3D-v2.925-TeraStitcher-v1.8.0.rar)  | Ubuntu-x86_64
-
-##### v1.4.0
-Download  | File  | Architecture
-------------- | ------------- | ------------- | ------------- | -------------
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.4.0-standalone-Windows-x64.exe"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_win.png" width="80" height="80"></a>  | [TeraStitcher-standalone-1.4.0-Windows-x64.exe](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-1.4.0-standalone-Windows-x64.exe) | Windows-x64
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-standalone-1.4.0-Ubuntu-x86_64.zip"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_cmd_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-standalone-1.4.0-Ubuntu-x86_64.zip](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-standalone-1.4.0-Ubuntu-x86_64.zip)  | Ubuntu-x86_64
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-vaa3d_v2.868-1.4.0-Windows-x64.zip"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_win.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.868-1.4.0-Windows-x64.zip](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-vaa3d_v2.868-1.4.0-Windows-x64.zip) | Windows-x64
-<a href="http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-vaa3d_v2.901-1.4.0-Ubuntu-x86_64.zip"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/release_logo_gui_ubuntu.png" width="80" height="80"></a>  | [TeraStitcher-vaa3d_v2.901-1.4.0-Ubuntu-x86_64.zip](http://dl.bintray.com/alexandro86/terastitcher/TeraStitcher-vaa3d_v2.901-1.4.0-Ubuntu-x86_64.zip)  | Ubuntu-x86_64

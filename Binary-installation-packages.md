@@ -2,6 +2,7 @@
 Installation instructions:
 * `Windows`: double click on the installer and follow the instructions.
 ** asd
+
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-Qt4-standalone-1.9.61-win64.exe](https://www.dropbox.com/s/wzsbejsq3z92bf8/TeraStitcher-Qt4-standalone-1.9.61-win64.exe?dl=1)

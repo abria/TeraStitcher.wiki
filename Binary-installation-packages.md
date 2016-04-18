@@ -5,9 +5,6 @@ Platform | O.S.| File
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-standalone-1.9.61-Linux.sh](https://www.dropbox.com/s/1fxpp2nmvs8utfw/TeraStitcher-Qt4-standalone-1.9.61-Linux.sh?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-standalone-1.9.61-Darwin.zip](https://www.dropbox.com/s/7rwbp1fd4lu0llj/TeraStitcher-Qt5-standalone-1.9.61-Darwin.zip?dl=1)
 
-<br>
-
-<br>
 ### TeraStitcher-Vaa3D-plugin v1.9.41 (Vaa3D plugin)
 To install and launch the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)

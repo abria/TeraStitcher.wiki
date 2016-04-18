@@ -17,6 +17,6 @@ Platform | O.S.| File
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [terastitcherplugin.dll](https://www.dropbox.com/s/72ubpzge333k9ur/terastitcherplugin.dll?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [libterastitcherplugin.so](https://www.dropbox.com/s/pgt746mklty94hf/libterastitcherplugin.so?dl=1)
-`x86_64`| `MacOS X 10.*`| to be released
+`x86_64`| `MacOS X 10.*`| release not planned yet
 
 ___

@@ -1,4 +1,4 @@
-### TeraStitcher-standalone v1.9.61
+### TeraStitcher-standalone v1.9.61 (includes GUI)
 To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 

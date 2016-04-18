@@ -1,6 +1,5 @@
 ### TeraStitcher-standalone v1.9.61
-#### includes both GUI and command line tools
-To install, just run the installer and follow the instructions.  
+Includes both GUI and command line tools. To install, just run the installer and follow the instructions.  
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

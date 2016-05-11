@@ -77,7 +77,7 @@ relative path to `stacks_dir` of the folder containing the current tile. In othe
 
 ___
 ##### `IMG_REGEX`
-regular expression used to select the image files within the stack folder indicated in [`DIR_NAME`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#dir_name).<br>
+regular expression used to select the image files within the stack folder indicated in [`DIR_NAME`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#dir_name). For instance, if we have filenames like 123456_123456_123456.tiff, the regular expression to be used is `[0-9]+_[0-9]+_[0-9]+.tiff`. A good website to learn and try regular expressions is [RegExr](http://regexr.com/).<br>
 If you do not need to use this functionality, you can omit this attribute or leave it blank `""`.<br>
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **Supported starting from TeraStitcher v.1.9.x. This functionality allows importing _any_ possible `TiledXY` volume format, including bunches of image files stored in one single folder**.
 

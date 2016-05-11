@@ -72,7 +72,7 @@ ___
 whether the corresponding tile is stitchable or not ("no" for all tiles initially, but you can edit this later to exclude specific tiles from stitching).
 ___
 ##### `DIR_NAME`
-relative path of the folder containing the current tile.
+relative path to `stacks_dir` of the folder containing the current tile. In other words, all image files for this tile should be stored within `stacks_dir`/`DIR_NAME`
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> No assumptions are made here about the directory name. If you provide an XML descriptor, you can name your directories as you prefer.
 
 ___

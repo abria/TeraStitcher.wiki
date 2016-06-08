@@ -10,7 +10,9 @@ Platform | O.S.| File
 ***
 ### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> deprecated)
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **TeraStitcher-Vaa3D-plugin** is a **deprecated** project. We still provide the Vaa3D plugin for Vaa3D users who wish to use TeraStitcher from within Vaa3D. We _strongly_ encourage to download and use **TeraStitcher-standalone** instead.  
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> **TeraStitcher-Vaa3D-plugin** is a **deprecated** project. We still provide these (old) binaries for readers interested to our Nature Protocol paper ([link](http://www.nature.com/nprot/journal/v9/n1/full/nprot.2014.011.html))
+
+ TeraStitcher from within Vaa3D. We _strongly_ encourage to download and use **TeraStitcher-standalone** instead.  
 
 To install and launch the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)

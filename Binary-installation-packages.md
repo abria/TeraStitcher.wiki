@@ -8,7 +8,7 @@ Platform | O.S.| File
 `x86_64`| `MacOS X 10.7`+| [TeraStitcher-Qt5-standalone-1.9.61-Darwin.dmg](https://www.dropbox.com/s/f24rlnjwe9sbce4/TeraStitcher-Qt5-standalone-1.9.61-Darwin.dmg?dl=1)
 
 ***
-### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20">)
+### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> deprecated)
 To install and launch the plugin:
 * download and install the latest Vaa3D build from [www.vaa3d.org](www.vaa3d.org)
 * from the Vaa3D installation folder, go to `bin/plugins/image_stitching/terastitcher`

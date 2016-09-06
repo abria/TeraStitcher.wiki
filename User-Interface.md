@@ -436,3 +436,13 @@ Forces the use of the given algorithm(s) instead of the default ones. Supported 
 * `NO_BLEND` for *No blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 * `SIN_BLEND` for *Sinusoidal blending* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
 * `STACK_MARGIN` for *Show stack margin* ([Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step)
+___
+##### `--libtiff_uncompress` (advanced)
+> not available in the GUI. 
+
+Disable libtiff compression when generating output images (enabled by default).
+___
+##### `--libtiff_rowsperstrip` (advanced)
+> not available in the GUI. 
+
+Configure libtiff to pack `n` rows per strip when compression is enabled (default: 1 row per strip).

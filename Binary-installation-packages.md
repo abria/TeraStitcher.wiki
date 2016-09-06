@@ -1,11 +1,11 @@
-### TeraStitcher-standalone v1.9.61 (includes GUI)
+### TeraStitcher-standalone v1.9.62 (includes GUI)
 To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt4-standalone-1.9.61-win64.exe](https://www.dropbox.com/s/wzsbejsq3z92bf8/TeraStitcher-Qt4-standalone-1.9.61-win64.exe?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-standalone-1.9.61-Linux.sh](https://www.dropbox.com/s/1fxpp2nmvs8utfw/TeraStitcher-Qt4-standalone-1.9.61-Linux.sh?dl=1)
-`x86_64`| `MacOS X 10.7`+| [TeraStitcher-Qt5-standalone-1.9.61-Darwin.dmg](https://www.dropbox.com/s/f24rlnjwe9sbce4/TeraStitcher-Qt5-standalone-1.9.61-Darwin.dmg?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt4-standalone-1.9.62-win64.exe](https://www.dropbox.com/s/shy3pnk5urirs1p/TeraStitcher-Qt5-standalone-1.9.62-win64.exe?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-standalone-1.9.62-Linux.sh](https://www.dropbox.com/s/k3sol536b9h7hve/TeraStitcher-standalone-1.9.62-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.7`+| [TeraStitcher-Qt5-standalone-1.9.62-Darwin.dmg](https://www.dropbox.com/s/p426xraqpzqa3sp/TeraStitcher-Qt5-standalone-1.9.62-Darwin.dmg?dl=1)
 
 ***
 ### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)

@@ -28,7 +28,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 </ul>
 
 ## News
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-06. New version 1.9.62 adds advanced libtiff compression options [`--libtiff_uncompress`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_uncompress-advanced) and [`--libtiff_rowsperstrip`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_rowsperstrip-advanced) and fixes a bug in the GUI preventing pure 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-06. New version 1.9.62 adds advanced libtiff compression options [`--libtiff_uncompress`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_uncompress-advanced) and [`--libtiff_rowsperstrip`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_rowsperstrip-advanced) and fixes a bug in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-04-18. New version 1.9.61 with standalone installers for Windows, Linux and MacOS! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
 

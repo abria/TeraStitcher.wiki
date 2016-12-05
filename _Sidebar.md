@@ -27,6 +27,12 @@
 * [Write an I/O plugin: example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)
 * [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
 
+
+###Other tools
+* [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
+* [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
+* [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter)
+
 ###About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)
 * [Publications](https://github.com/abria/TeraStitcher/wiki/Publications)

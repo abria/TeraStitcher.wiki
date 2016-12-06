@@ -97,7 +97,7 @@ todo
 
 ### Memory requirements
 Let be
-* `Dx` and 'Dy' the _x_ and _y_ dimensions of the input image `I`
+* `Dx` and `Dy` the _x_ and _y_ dimensions of the input image `I`
 * `D` = max(`Dx`, `Dy`)
 * `L` the higher resolution layer in [`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)
 * `bx` = [`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)

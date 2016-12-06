@@ -23,7 +23,7 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 ### Limitations
 Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. for compression/decompression), the whole dataset to be converted has to be first _read_ from the original format and then _written_ to the final format.
 
-That said, in order to achieve **high speedups** with ParaConverter (or any other I/O bounded task), one has to consider the following **limitations**:
+That said, in order to achieve **high speedups** with ParaConverter, one has to consider the following **limitations**:
 * **the number of physical CPU cores available**: the `-np` option _should not_ set a number of processes higher than the available physical CPU cores. Thus, with a quad-core CPU, the highest (ideal) achievable speedup is 4x, and so on.
 * **the underlying I/O system**: it is highly desirable to have an I/O subsystem supporting **parallel I/O**, i.e. an hardware I/O architecture that can execute multiple physical accesses to secondary storage and related data transfers in parallel. If I/O is not really parallelised, for the [Amdahl law](http://home.wlu.edu/~whaleyt/classes/parallel/topics/amdahl.html), the achievable speedup is necessarily limited.  
 * **the file format**: it is highly desirable to have a file format (both in input and in output) allowing to access only a portion of the dataset in a single I/O operation so that when multiple I/O operations are issued in parallel the same data are not accessed and transferred twice. Among the [file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) supported by TeraConverter, tiled formats and HDF5 formats do meet this requirement.

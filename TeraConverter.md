@@ -43,7 +43,7 @@ a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D imag
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats can be extended to a **fifth dimension** (time _t_) either by having one separated file (or folder) for each time point (TIFF and Vaa3D formats), or by storing all time points into one file (HDF5 formats).
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats, can be extended to a **sixth dimension** (pyramid resolution layer _l_) either by having separated folders (TIFF and Vaa3D formats), or by storing all image resolutions into one file (HDF5 formats).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats, can be extended to a **sixth dimension** (pyramid resolution layer `l`) either by having separated folders (TIFF and Vaa3D formats), or by storing all image resolutions into one file (HDF5 formats).
 
 The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. 1 micrometer).
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">
@@ -52,8 +52,32 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 ### Usage
 TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in detail the usage options of the command-line version only.
 
-`teraconverter -s=<source> -d=<destination>` [`--sfmt`]() [`--dfmt`]() [[`--resolutions`]]() [[`--width`]]() [[`--height`]]() [[`--depth`]]() [[`--H0`]]() [[`--H1`]]() [[`--V0`]]() [[`--V1`]]() [[`--D0`]]() [[`--D1`]]()
+`teraconverter -s=<source> -d=<destination>` [`--sfmt`]() [`--dfmt`]() [[`--resolutions`]()] [[`--width`]()] [[`--height`]()] [[`--depth`]()] [[`--H0`]()] [[`--H1`]()] [[`--V0`]()] [[`--V1`]()] [[`--D0`]()] [[`--D1`]()]
 
+___
+##### `--sfmt=<string>`
+Any of the supported _input_ formats. 
 
+___
+##### `--dfmt=<string>`
+Any of the supported _output_ formats.
+
+___
 ##### `--resolutions=<string>`
-Resolutions indices ( layers _l_) of the image pyramid to be produced. _l_ must be in [0,10] and `2^l` is the corresponding subsampling factor. Default is `0`, that means that only the original resolution (subsampling factor `2^0=1`) will be produced. For instance: `0123` means pyramid layers 0, 1, 2 and 3 will be produced; `25` means pyramid layers 2 and 5 will be produced; and so on.
+Resolutions indices ( layers `l`) of the image pyramid to be produced. `l` must be in [0,10] and `2^l` is the corresponding subsampling factor. Default is `0`, that means that only the original resolution (subsampling factor `2^0=1`) will be produced. For instance: `0123` means pyramid layers 0, 1, 2 and 3 will be produced; `25` means pyramid layers 2 and 5 will be produced; and so on.
+
+___
+##### `--width=<integer>`
+Tiles width or dimension along _x_ (for _tiled output_ formats, only).
+
+___
+##### `--height=<integer>`
+Tiles height or dimension along _y_ (for _tiled output_ formats, only).
+
+___
+##### `--depth=<integer>`
+Tiles depth or dimension along _z_ (for _tiled output_ formats, only).
+
+___
+##### `--H0=<integer>`, `--H1=<integer>`, `--V0=<integer>`, `--V1=<integer>`, `--D0=<integer>`, `--D1=<integer>`
+[`H0`,`H1`) x [`V0`,`V1`) x [`D0`,`D1`) define the _x_-_y_-_z_ subset of the input data to process.

@@ -105,5 +105,5 @@ Let be
 * `B` the number of bytes per pixel (e.g. 1 for 8-bit, 2 for 16-bit)
 * `C` the number of channels (e.g. 1 for grayscale, 3 for RGB)
 
-Then the overall memory requirement for converting an input image `I` is governed by<br>
+Then the overall memory requirement for converting an input image `I` is governed by<br><br>
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/teraconverter.memory.png"> 

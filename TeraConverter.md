@@ -50,4 +50,10 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 
 
 ### Usage
-TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`.
+TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in detail the usage options of the command-line version only.
+
+`teraconverter -s=<source> -d=<destination>` [`--sfmt`]() [`--dfmt`]() [[`--resolutions`]]() [[`--width`]]() [[`--height`]]() [[`--depth`]]() [[`--H0`]]() [[`--H1`]]() [[`--V0`]]() [[`--V1`]]() [[`--D0`]]() [[`--D1`]]()
+
+
+##### `--resolutions=<string>`
+Resolutions indices ( layers _l_) of the image pyramid to be produced. _l_ must be in [0,10] and `2^l` is the corresponding subsampling factor. Default is `0`, that means that only the original resolution (subsampling factor `2^0=1`) will be produced. For instance: `0123` means pyramid layers 0, 1, 2 and 3 will be produced; `25` means pyramid layers 2 and 5 will be produced; and so on.

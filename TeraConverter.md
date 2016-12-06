@@ -4,8 +4,13 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * **stitch** multiple image stacks given their positions (this replaces the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step of [TeraStitcher](https://github.com/abria/TeraStitcher/wiki))
 * perform _any_ of the previous tasks on a _x_-_y_-_z_ **subset** of the input data, with one or multiple CPUs (for more details about **parallel execution**, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter))
 
+## Quick navigation
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#download"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href=https://github.com/abria/TeraStitcher/wiki/TeraConverter#download">Download and install</a>
+------------- | -------------
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-format.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats">**Supported file formats**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-help.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage">**Usage**</a>
 
-### Download
+## Download
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [teraconverter.exe](https://www.dropbox.com/s/77bzmyhw5uvrcb3/teraconverter.exe?dl=1)
@@ -15,7 +20,7 @@ Platform | O.S.| File
 Alternatively, you can build TeraConverter [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling `WITH_UTILITY_MODULE_teraconverter` at CMake time.
 
 
-### Supported file formats
+## Supported file formats
 * **`TIFF (3D)`** [_input_]<br>
 a multipage 3D TIFF file (grayscale or RGB)
 * **`TIFF (series, 2D)`** [_input_/_output_]<br>

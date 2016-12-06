@@ -10,7 +10,7 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 ### File formats supported
 * `TIFF (3D)`: a multi-page TIFF file containing a 3D image (grayscale or RGB)
 * `TIFF (series, 2D)`: a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* `TIFF (tiled, 2D)`: three-leveled `Y`-`X`-`Z` hierarchy of tiles (see Section 3.2) with each tile composed by a series of 2D TIFF files
+* `TIFF (tiled, 2D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below, only _y_,_x_,_z_ columns) with each tile composed by a series of 2D TIFF files
 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

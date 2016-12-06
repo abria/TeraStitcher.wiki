@@ -11,26 +11,26 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 
 ### File formats supported
 
-* **`TIFF (3D)`**<br>
+* **`TIFF (3D)`** (input)<br>
 a multipage 3D TIFF file (grayscale or RGB)
-* **`TIFF (series, 2D)`**<br>
+* **`TIFF (series, 2D)`** (input/output)<br>
 a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 2D)`**<br>
-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of 2D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 3D)`**<br>
-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of multipage 3D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 4D)`**<br>
-_c_-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of multipage 3D TIFF files (grayscale only)
-* **`Vaa3D raw`**<br>
+* **`TIFF (tiled, 2D)`** (input/output)<br>
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D TIFF files (grayscale or RGB)
+* **`TIFF (tiled, 3D)`** (input/output)<br>
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale or RGB)
+* **`TIFF (tiled, 4D)`** (input/output)<br>
+_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale only)
+* **`Vaa3D raw`** (input)<br>
 a 3D [Vaa3D](www.vaa3d.org) raw file (grayscale or RGB)
-* **`Vaa3D raw (series, 2D)`**<br>
+* **`Vaa3D raw (series, 2D)`** (input/output)<br>
 a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 2D)`**<br>
-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of 2D Vaa3D raw files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 3D)`**<br>
-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of 3D Vaa3D raw files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 4D)`**<br>
-_c_-_y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of 3D Vaa3D raw files (grayscale only)
+* **`Vaa3D raw (tiled, 2D)`** (input/output)<br>
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D Vaa3D raw files (grayscale or RGB)
+* **`Vaa3D raw (tiled, 3D)`** (input/output)<br>
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale or RGB)
+* **`Vaa3D raw (tiled, 4D)`** (input/output)<br>
+_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale only)
 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

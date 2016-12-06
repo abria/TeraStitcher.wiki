@@ -21,7 +21,7 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 * todo
 
 ### Limitations
-Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. compression/decompression), the whole dataset to be converted has to be first _read_ in the original format and then _written_ in the final format.
+Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. for compression/decompression), the whole dataset to be converted has to be first _read_ from the original format and then _written_ to the final format.
 
 That said, in order to achieve **high speedups** with ParaConverter (or any other I/O bounded task), one has to consider the following **limitations**:
 * **the number of physical CPU cores available**: the `-np` option _should not_ set a number of processes higher than the available physical CPU cores. Thus, with a quad-core CPU, the highest (ideal) achievable speedup is 4x, and so on.

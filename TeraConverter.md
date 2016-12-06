@@ -10,29 +10,29 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * you can download the latest pre-built binaries for [Windows](https://www.dropbox.com/s/77bzmyhw5uvrcb3/teraconverter.exe?dl=1), [Linux](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1), or [MacOS](https://www.dropbox.com/s/07ujqsrw148ksp6/teraconverter?dl=1). No external dependencies required.
 
 ### Supported file formats
-* **`TIFF (3D)`** (_input_)<br>
+* **`TIFF (3D)`** [_input_]<br>
 a multipage 3D TIFF file (grayscale or RGB)
-* **`TIFF (series, 2D)`** (_input_/_output_)<br>
+* **`TIFF (series, 2D)`** [_input_/_output_]<br>
 a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 2D)`** (_input_/_output_)<br>
+* **`TIFF (tiled, 2D)`** [_input_/_output_]<br>
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 3D)`** (_input_/_output_)<br>
+* **`TIFF (tiled, 3D)`** [_input_/_output_]<br>
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale or RGB)
-* **`TIFF (tiled, 4D)`** (_input_/_output_)<br>
+* **`TIFF (tiled, 4D)`** [_input_/_output_]<br>
 _c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale only)
-* **`Vaa3D raw`** (_input_)<br>
+* **`Vaa3D raw`** [_input_]<br>
 a 3D [Vaa3D](www.vaa3d.org) raw file (grayscale or RGB)
-* **`Vaa3D raw (series, 2D)`** (_input_/_output_)<br>
+* **`Vaa3D raw (series, 2D)`** [_input_/_output_]<br>
 a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 2D)`** (_input_/_output_)<br>
+* **`Vaa3D raw (tiled, 2D)`** [_input_/_output_]<br>
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D Vaa3D raw files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 3D)`** (_input_/_output_)<br>
+* **`Vaa3D raw (tiled, 3D)`** [_input_/_output_]<br>
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale or RGB)
-* **`Vaa3D raw (tiled, 4D)`** (_input_/_output_)<br>
+* **`Vaa3D raw (tiled, 4D)`** [_input_/_output_]<br>
 _c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale only)
-* **`HDF5 (BigDataViewer)`** (_input_/_output_)<br>
+* **`HDF5 (BigDataViewer)`** [_input_/_output_]<br>
 a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D image (grayscale or RGB)
-* **`HDF5 (Imaris IMS)`** (_input_/_output_)<br>
+* **`HDF5 (Imaris IMS)`** [_input_/_output_]<br>
 a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or RGB)
 
 

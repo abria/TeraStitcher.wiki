@@ -3,12 +3,14 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * generate a **multiresolution pyramid** suited for **real-time visualization** with [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly) and [BigDataViewer](http://imagej.net/BigDataViewer) 
 * **stitch** multiple image stacks given their positions (this replaces the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step of [TeraStitcher](https://github.com/abria/TeraStitcher/wiki))
 * perform _any_ of the previous tasks on a _x_-_y_-_z_ **subset** of the input data, with one or multiple CPUs (for more details about **parallel execution**, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter))
+<br><br>
 
 ## Quick navigation
 <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#download"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href=https://github.com/abria/TeraStitcher/wiki/TeraConverter#download">Download and install</a>
 ------------- | -------------
 <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-format.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats">**Supported file formats**</a>
 <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-help.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage">**Usage**</a>
+<br><br>
 
 ## Download
 Platform | O.S.| File                                 

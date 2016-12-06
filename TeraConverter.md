@@ -9,7 +9,9 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#download"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href=https://github.com/abria/TeraStitcher/wiki/TeraConverter#download">Download and install</a>
 ------------- | -------------
 <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-format.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats">**Supported file formats**</a>
-<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-help.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage">**Usage**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage">**Usage**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-demo.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#demo">**Demo**</a>
+<a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-demo.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/TeraConverter#memory-requirements">**Memory requirements**</a>
 <br><br>
 
 ## Download

@@ -8,9 +8,16 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * you can download the latest pre-built binaries for [Windows](https://www.dropbox.com/s/77bzmyhw5uvrcb3/teraconverter.exe?dl=1), [Linux](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1), or [MacOS](https://www.dropbox.com/s/07ujqsrw148ksp6/teraconverter?dl=1). No external dependencies required.
 
 ### File formats supported
-* `TIFF (3D)`: a multi-page TIFF file containing a 3D image (grayscale or RGB)
+* `TIFF (3D)`: a multipage 3D TIFF file (grayscale or RGB)
 * `TIFF (series, 2D)`: a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
-* `TIFF (tiled, 2D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below, only _y_,_x_,_z_ columns) with each tile composed by a series of 2D TIFF files
+* `TIFF (tiled, 2D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of 2D TIFF files (grayscale or RGB)
+* `TIFF (tiled, 3D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of multipage 3D TIFF files (grayscale or RGB)
+* `TIFF (tiled, 4D)`: four-leveled _c_-_y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of multipage 3D TIFF files (grayscale only)
+* `Vaa3D raw`: a 3D [Vaa3D](www.vaa3d.org) raw file (grayscale or RGB)
+* `Vaa3D raw (series, 2D)`: a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
+* `Vaa3D raw (tiled, 2D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of 2D Vaa3D raw files (grayscale or RGB)
+* `Vaa3D raw (tiled, 3D)`: three-leveled _y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of 3D Vaa3D raw files (grayscale or RGB)
+* `Vaa3D raw (tiled, 4D)`: four-leveled _c_-_y_-_x_-_z_ hierarchy of tiles (see image below) with each tile composed by a series of 3D Vaa3D raw files (grayscale only)
 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

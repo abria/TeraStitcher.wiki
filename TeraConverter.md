@@ -47,3 +47,7 @@ a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D imag
 
 The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. 1 micrometer).
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">
+
+
+### Usage
+TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`.

@@ -25,5 +25,5 @@ todo
 
 ### Credits
 * Massimiliano Guarrasi ([m.guarrasi@cineca.it](mailto:m.guarrasi@cineca.it)), CINECA (Bologna, Italy) 
-* Giulio Iannello ([g.iannello@unicampus.it](mailto:g.iannello@unicampus.it)), Full Professor, University Campus Bio-Medico of Rome (Rome, Italy)
+* Giulio Iannello ([g.iannello@unicampus.it](mailto:g.iannello@unicampus.it)), Full Professor and Dean of the Department of Engineering, University Campus Bio-Medico of Rome (Rome, Italy)
 * Alessandro Bria ([a.bria@unicas.it](mailto:a.bria@unicas.it)), Post-doc, University of Cassino and L. M. (Cassino, Italy)

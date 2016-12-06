@@ -10,7 +10,7 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 
 ### File formats supported
 File format | Description | Support                                
---| --- | -
+---| --- | ---
 **`TIFF (3D)`** | a multipage 3D TIFF file (grayscale or RGB) | input
 **`TIFF (series, 2D)`** | a folder containing a series (1+) of 2D TIFF files (grayscale or RGB) | input, output
 **`TIFF (tiled, 2D)`** | _y_-_x_-_z_ hierarchy of tiles with each tile composed by a series of 2D TIFF files (grayscale or RGB) | input

@@ -5,13 +5,13 @@
 * a working MPI implementation. We suggest Open-MPI v1.10 ([download](https://www.open-mpi.org/software/ompi/v1.10/) and [installation instructions](https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X)).
 * Python 2.6, 2.7, 3.2 or above. We suggest Python 2.7.12 ([download](https://www.python.org/downloads/release/python-2712/)).
 * MPI for Python (`mpi4py`, [installation instructions](https://mpi4py.readthedocs.io/en/stable/install.html))
-* a working TeraConverter executable ([download](https://github.com/abria/TeraStitcher/wiki/TeraConverter#download))
+* a working TeraConverter executable ([download](https://github.com/abria/TeraStitcher/wiki/TeraConverter#download)) in the system `PATH` (i.e. you must be able to call `teraconverter` from command-line from any place)
 
 ### Download
-Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=0) and put it in the same folder of the `teraconverter` executable.
+Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=0).
 
 ### Usage
-todo
+`mpirun` `-np` <degree_of_parallelism+1> `python` <path of `paraconverter.py`> <teraconverter options>
 
 ### Limitations
 todo

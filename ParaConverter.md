@@ -24,6 +24,6 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 todo
 
 ### Credits
-* Massimiliano Guarrasi ([m.guarrasi@cineca.it](mailto:m.guarrasi@cineca.it)), PhD, CINECA (Bologna, Italy) 
+* Massimiliano Guarrasi ([m.guarrasi@cineca.it](mailto:m.guarrasi@cineca.it)), CINECA (Bologna, Italy) 
 * Giulio Iannello ([g.iannello@unicampus.it](mailto:g.iannello@unicampus.it)), Full Professor, University Campus Bio-Medico of Rome (Rome, Italy)
 * Alessandro Bria ([a.bria@unicas.it](mailto:a.bria@unicas.it)), Post-doc, University of Cassino and L. M. (Cassino, Italy)

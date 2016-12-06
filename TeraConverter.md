@@ -18,7 +18,7 @@ Platform | O.S.| File
 `x86_64`| `MacOS X 10.6`+| [teraconverter](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1)
 
 Alternatively, you can build TeraConverter [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling `WITH_UTILITY_MODULE_teraconverter` at CMake time.
-
+<br><br>
 
 ## Supported file formats
 * **`TIFF (3D)`** [_input_]<br>
@@ -52,7 +52,7 @@ a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D imag
 
 The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. 1 micrometer).
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">
-
+<br><br>
 
 ### Usage
 TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in basic usage options of the command-line version only. For advanced options, type `teraconverter --help`.
@@ -85,11 +85,11 @@ ___
 ##### `--parallel`
 Allows parallel execution of multiple instances of TeraConverter.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> activating this flag does not mean that multiple parallel instances will be launched automatically. Instead, this flag **must** be activated when multiple instances of TeraConverter are launched in parallel on the same input (partitioned into _n_ subsets for _n_ CPUs) and output. To fully automatize this process, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter).
+<br><br>
 
-
-### Example
+### Demo
 todo
-
+<br><br>
 
 ### Memory requirements
 todo

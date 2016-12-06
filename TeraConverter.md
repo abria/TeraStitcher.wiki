@@ -96,4 +96,14 @@ todo
 <br><br>
 
 ### Memory requirements
-todo
+Let be
+* `Dx` and 'Dy' the _x_ and _y_ dimensions of the input image `I`
+* `D` = max(`Dx`, `Dy`)
+* `L` the higher resolution layer in [`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)
+* `bx` = [`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
+* `by` = [`--height`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
+* `B` the number of bytes per pixel (e.g. 1 for 8-bit, 2 for 16-bit)
+* `C` the number of channels (e.g. 1 for grayscale, 3 for RGB)
+
+Then the overall memory requirement for converting an input image `I` is governed by<br>
+<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/teraconverter.memory.png"> 

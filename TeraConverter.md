@@ -52,7 +52,7 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 ### Usage
 TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in basic usage options of the command-line version only. For advanced options, type `teraconverter --help`.
 
-`teraconverter -s=<source> -d=<destination>` [`--sfmt`]() [`--dfmt`]() [[`--resolutions`]()] [[`--width`]()] [[`--height`]()] [[`--depth`]()] [[`--H0`]()] [[`--H1`]()] [[`--V0`]()] [[`--V1`]()] [[`--D0`]()] [[`--D1`]()]
+`teraconverter -s=<source> -d=<destination>` [`--sfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--sfmtstring) [`--dfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--dfmtstring) [[`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)] [[`--width`]()] [[`--height`]()] [[`--depth`]()] [[`--H0`]()] [[`--H1`]()] [[`--V0`]()] [[`--V1`]()] [[`--D0`]()] [[`--D1`]()]
 
 ___
 ##### `--sfmt=<string>`
@@ -67,16 +67,8 @@ ___
 Resolutions indices ( layers `l`) of the image pyramid to be produced. `l` must be in [0,10] and `2^l` is the corresponding subsampling factor. Default is `0`, that means that only the original resolution (subsampling factor `2^0=1`) will be produced. For instance: `0123` means pyramid layers 0, 1, 2 and 3 will be produced; `25` means pyramid layers 2 and 5 will be produced; and so on.
 
 ___
-##### `--width=<integer>`
-Tiles width or dimension along _x_ (for _tiled output_ formats, only).
-
-___
-##### `--height=<integer>`
-Tiles height or dimension along _y_ (for _tiled output_ formats, only).
-
-___
-##### `--depth=<integer>`
-Tiles depth or dimension along _z_ (for _tiled output_ formats, only).
+##### `--width=<integer>`, `--height`, `--depth`
+Tiles dimension along _x_, _y_ and _z_, respectively (for _tiled output_ formats, only).
 
 ___
 ##### `--H0=<integer>`, `--H1`, `--V0`, `--V1`, `--D0`, `--D1`

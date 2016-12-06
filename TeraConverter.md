@@ -73,3 +73,8 @@ Tiles dimension along _x_, _y_ and _z_, respectively (for _tiled output_ formats
 ___
 ##### `--H0=<integer>`, `--H1`, `--V0`, `--V1`, `--D0`, `--D1`
 [`H0`,`H1`) `x` [`V0`,`V1`) `x` [`D0`,`D1`) define the _x_-_y_-_z_ subset of the input data to process.
+
+___
+##### `--parallel`
+Allows parallel execution of multiple instances of TeraConverter.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> activating this flag does not mean that multiple parallel instances will be launched automatically. Instead, this flag **must** be activated when multiple instances of TeraConverter are launched in parallel on the same input (partitioned into _n_ subsets for _n_ CPUs) and output. To fully automatize this process, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter).

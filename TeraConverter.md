@@ -35,5 +35,7 @@ a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D ima
 * **`HDF5 (Imaris IMS)`** [_input_/_output_]<br>
 a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or RGB)
 
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats (except HDF5) can be extended to a fifth dimension (time _t_) by having one separated file (or folder) for each time point.
 
+In the image below
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

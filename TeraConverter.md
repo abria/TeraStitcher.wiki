@@ -15,7 +15,7 @@ File format | Description
 **`TIFF (3D)`** | a multipage 3D TIFF file (grayscale or RGB) | input
 **`TIFF (series, 2D)`** | a folder containing a series (1+) of 2D TIFF files
 **`TIFF (tiled, 2D)`** | _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D TIFF files
-**`TIFF (tiled, 3D)`** | _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D TIFF files
+**`TIFF (tiled, 3D)`** | _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D TIFF files (grayscale)
 
 * **`TIFF (3D)`**: a multipage 3D TIFF file (grayscale or RGB)
 * **`TIFF (series, 2D)`**: a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)

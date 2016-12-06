@@ -3,7 +3,7 @@
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/overview.png" width="95%" height="95%">
 
-TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled microscopy images even on workstations with relatively limited resources of memory (\<8 GB) and processing power. It exploits the knowledge of approximate tile positions and uses ad-hoc strategies and algorithms designed for such very large datasets. The produced images can be saved into a multiresolution representation to be efficiently visualized (see <a href="https://github.com/abria/TeraStitcher/wiki/Vaa3D-TeraFly">Vaa3D-TeraFly</a>) and processed.
+TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled microscopy images even on workstations with relatively limited resources of memory (\<8 GB) and processing power. It exploits the knowledge of approximate tile positions and uses ad-hoc strategies and algorithms designed for such very large datasets. The produced images can be saved into a multiresolution representation to be efficiently visualized (see <a href="https://github.com/abria/TeraStitcher/wiki/TeraFly">TeraFly</a>) and processed.
 
 <p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Integrated Research Centre of <a href="http://www.unicampus.it/">University Campus Bio-Medico of Rome</a> (Italy).</p>
 

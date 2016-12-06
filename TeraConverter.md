@@ -45,5 +45,5 @@ a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D imag
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats, can be extended to a **sixth dimension** (pyramid resolution layer _l_) either by having separated folders (TIFF and Vaa3D formats), or by storing all image resolutions into one file (HDF5 formats).
 
-The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. 0.1 micrometer in this example).
+The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. 1 micrometer).
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

@@ -50,7 +50,7 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 
 
 ### Usage
-TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in detail the usage options of the command-line version only.
+TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe in basic usage options of the command-line version only. For advanced options, type `teraconverter --help`.
 
 `teraconverter -s=<source> -d=<destination>` [`--sfmt`]() [`--dfmt`]() [[`--resolutions`]()] [[`--width`]()] [[`--height`]()] [[`--depth`]()] [[`--H0`]()] [[`--H1`]()] [[`--V0`]()] [[`--V1`]()] [[`--D0`]()] [[`--D1`]()]
 

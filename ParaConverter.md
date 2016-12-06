@@ -13,6 +13,7 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 ### Usage
 **`mpirun`** **`-np`** `<number of processes+1>` **`python`** `<paraconverter.py path>` `<teraconverter options>`
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> the number of processes must be increased by 1 because the approach is master/slave and one `mpi` process must be dedicated to act as a master.
+
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.
 
 ### Example

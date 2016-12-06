@@ -80,4 +80,4 @@ Tiles depth or dimension along _z_ (for _tiled output_ formats, only).
 
 ___
 ##### `--H0=<integer>`, `--H1`, `--V0`, `--V1`, `--D0`, `--D1`
-[`H0`,`H1`) x [`V0`,`V1`) x [`D0`,`D1`) define the _x_-_y_-_z_ subset of the input data to process.
+[`H0`,`H1`) `x` [`V0`,`V1`) `x` [`D0`,`D1`) define the _x_-_y_-_z_ subset of the input data to process.

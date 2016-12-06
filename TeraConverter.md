@@ -43,7 +43,7 @@ a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D imag
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats can be extended to a **fifth dimension** (time _t_) either by having one separated file (or folder) for each time point (TIFF and Vaa3D formats), or by storing all time points into one file (HDF5 formats).
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats, where supported for output, can be extended to a **sixth dimension** (pyramid resolution layer _l_) either by having separated folders (TIFF and Vaa3D formats), or by storing all image resolutions into one file (HDF5 formats).
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats, can be extended to a **sixth dimension** (pyramid resolution layer _l_) either by having separated folders (TIFF and Vaa3D formats), or by storing all image resolutions into one file (HDF5 formats).
 
 The image below depicts the general schema of the 3D (_y_-_x_-_z_) tiled formats (TIFF and Vaa3D), with the optional addition of _c_ (channel), _t_ (time) and _l_ (pyramid resolution layer) dimensions. The `u` is the space unit (e.g. micrometer).
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

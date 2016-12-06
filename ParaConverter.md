@@ -16,7 +16,7 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.
 
-### Example
+### Demo
 asd
 
 ### Limitations

@@ -11,7 +11,7 @@
 Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=1).
 
 ### Usage
-**`mpirun`** **`-np`** `<number of processes + 1>` **`python`** `<path of paraconverter.py>` `<teraconverter options>`
+**`mpirun`** **`-np`** `<number of processes+1>` **`python`** `<paraconverter.py path>` `<teraconverter options>`
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> the number of processes must be increased by 1 because the approach is master/slave and one `mpi` process must be dedicated to act as a master.
 
 ### Limitations

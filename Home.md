@@ -32,6 +32,8 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-06. New version 1.9.62 adds advanced libtiff compression options [`--libtiff_uncompress`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_uncompress-advanced) and [`--libtiff_rowsperstrip`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_rowsperstrip-advanced) and fixes a bug in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
 
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-05-03. Support for parallel execution of [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter).
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-04-18. New version 1.9.61 with standalone installers for Windows, Linux and MacOS! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-12-21. New version 1.9.5 with Qt-based GUI! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
@@ -41,6 +43,8 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. New version 1.8.0 is out! See the [changelog](https://github.com/abria/TeraStitcher/blob/master/changelog.txt) and [download](https://github.com/abria/TeraStitcher/wiki/Download-and-install) the latest release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-12-11. Removed dependency from OpenCV library! The build process has never been so smooth (no 3rd party library dependencies)!
+
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2014-11-11. Added [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter) utility.
 
 ## Contributors
 

@@ -8,7 +8,7 @@
 * a working TeraConverter executable ([download](https://github.com/abria/TeraStitcher/wiki/TeraConverter#download))
 
 ### Download
-Download `paraconverter.py` [here](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=0) and put it in the same folder of the `teraconverter` executable.
+Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=0) and put it in the same folder of the `teraconverter` executable.
 
 ### Usage
 todo

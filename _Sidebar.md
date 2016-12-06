@@ -28,7 +28,7 @@
 * [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
 
 
-###Other tools
+###Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 * [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter)

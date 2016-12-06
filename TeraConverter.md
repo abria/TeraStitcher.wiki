@@ -56,11 +56,11 @@ TeraConverter is a **command line tool**. A user-friendly GUI version including 
 
 ___
 ##### `--sfmt=<string>`
-Any of the supported _input_ formats. 
+Any of the supported _input_ formats listed in the [Supported file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) section. 
 
 ___
 ##### `--dfmt=<string>`
-Any of the supported _output_ formats.
+Any of the supported _output_ formats listed in the [Supported file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) section.
 
 ___
 ##### `--resolutions=<string>`

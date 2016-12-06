@@ -31,6 +31,9 @@
 ###Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
+   * [Download](https://github.com/abria/TeraStitcher/wiki/TeraConverter#download)
+   * [Supported file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats)
+   * [Usage](https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage)
 * [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter)
 
 ###About

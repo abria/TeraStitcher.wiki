@@ -9,8 +9,7 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * you can build it [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling `WITH_UTILITY_MODULE_teraconverter` at CMake time.
 * you can download the latest pre-built binaries for [Windows](https://www.dropbox.com/s/77bzmyhw5uvrcb3/teraconverter.exe?dl=1), [Linux](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1), or [MacOS](https://www.dropbox.com/s/07ujqsrw148ksp6/teraconverter?dl=1). No external dependencies required.
 
-### File formats supported
-
+### Supported file formats
 * **`TIFF (3D)`** (input)<br>
 a multipage 3D TIFF file (grayscale or RGB)
 * **`TIFF (series, 2D)`** (input/output)<br>
@@ -31,6 +30,10 @@ _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D Vaa3D raw files (gra
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale or RGB)
 * **`Vaa3D raw (tiled, 4D)`** (input/output)<br>
 _c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale only)
+* **`HDF5 (BigDataViewer)`** (input/output)<br>
+a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D image (grayscale or RGB)
+* **`HDF5 (Imaris IMS)`** (input/output)<br>
+a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or RGB)
 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">

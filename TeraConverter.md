@@ -92,7 +92,7 @@ Allows parallel execution of multiple instances of TeraConverter.
 <br><br>
 
 ## Demo
-Download and unpack the example dataset at [this link](download and unpack the example dataset from [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing) and follow the demo below.<br>
+Download and unpack the example dataset at [this link](download and unpack the example dataset from [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing) and follow the demo below.<br><br>
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=W_kS092Eaoc
 " target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/teraconverter.demo.png" 
 alt="Click to play" width="100%" border="10" /></a>

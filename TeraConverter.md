@@ -58,7 +58,7 @@ The image below depicts the **general schema** of the 3D (_y_-_x_-_z_) tiled for
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/tiled.fileformat.png">
 <br><br>
 
-### Usage
+## Usage
 TeraConverter is a **command line tool**. A user-friendly GUI version including most (but not all) the functionalities of the command-line version is available within [Vaa3D](www.vaa3d.org) under `Vaa3D Menu > Advanced > Big-Image-Data > TeraConverter`. Here, we describe the basic usage options of the command-line version only. For advanced options, type `teraconverter --help`.
 
 `teraconverter -s=<source> -d=<destination>` [`--sfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--sfmtstring) [`--dfmt`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--dfmtstring) [[`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)] [[`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--height`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--depth`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)] [[`--H0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--H1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--V1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D0`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--D1`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1)] [[`--parallel`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--parallel)]
@@ -91,14 +91,14 @@ Allows parallel execution of multiple instances of TeraConverter.
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> activating this flag does not mean that multiple parallel instances will be launched automatically. Instead, this flag **must** be activated when multiple instances of TeraConverter are launched in parallel on the same input (partitioned into _n_ subsets for _n_ CPUs) and output. To fully automatize this process, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter).
 <br><br>
 
-### Demo
-Download and unpack the example dataset at [this link](download and unpack the example dataset from [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)) and follow the demo below.
+## Demo
+Download and unpack the example dataset at [this link](download and unpack the example dataset from [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing) and follow the demo below.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=W_kS092Eaoc
 " target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/teraconverter.demo.png" 
 alt="Click to play" width="100%" border="10" /></a>
 <br><br>
 
-### Memory requirements
+## Memory requirements
 Let be
 * `Dx` and `Dy` the _x_ and _y_ dimensions of the input image `I`
 * `D` = max(`Dx`, `Dy`)

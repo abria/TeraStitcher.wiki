@@ -49,6 +49,8 @@ _c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files 
 a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D image (grayscale or RGB)
 * **`HDF5 (Imaris IMS)`** [_input_/_output_]<br>
 a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or RGB)
+* **`TIFF (unstitched, 3D)`** [_input_]<br>
+a [TeraStitcher XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors) pointing to a valid **unstitched image**
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> all the previous formats can be extended to a **fifth dimension** (time _t_) either by having one separated file (or folder) for each time point (TIFF and Vaa3D formats), or by storing all time points into one file (HDF5 formats).
 

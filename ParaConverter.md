@@ -17,8 +17,13 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> any TeraConverter option can be provided (see [Usage](https://github.com/abria/TeraStitcher/wiki/TeraConverter#usage)) except the data [subset selection](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--h0integer---h1---v0---v1---d0---d1) options.
 
 ### Demo
-* download and unpack the example dataset from [this link]()
-* todo
+* download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)
+* follow the [demo of TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter) to see how long it takes to convert the example image with one instance of TeraConverter
+* follow the demo below and in your case choose the appropriate number of processes depending on your CPUs<br><br>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=VbnANYGe7oU
+" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/paraconverter.demo.png" 
+alt="Click to play" width="100%" border="10" /></a>
+<br><br>
 
 ### Limitations
 Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. for compression/decompression), the whole dataset to be converted has to be first _read_ from the original format and then _written_ to the final format.

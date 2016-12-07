@@ -23,6 +23,8 @@ Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconv
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=VbnANYGe7oU
 " target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/paraconverter.demo.png" 
 alt="Click to play" width="100%" border="10" /></a>
+In this demo, we obtain a _speedup_ of 1.4x and an _efficiency_ of about 70% with 2 instances of TeraConverter running on a MacBook Pro with a dual-core CPU and input/output from/to the local SSD storage.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> the _efficiency_ is calculated as the ratio between _speedup_ and _degree of parallelism_, so in our case it is 1.4/2 = 0.7, or 70%. For more details about the highest achievable speedup and efficiency, see the next section. 
 <br><br>
 
 ### Limitations

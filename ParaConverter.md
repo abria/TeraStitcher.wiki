@@ -42,3 +42,4 @@ An important observation is that the achieved speedups should be evaluated takin
 * Massimiliano Guarrasi ([m.guarrasi@cineca.it](mailto:m.guarrasi@cineca.it)), CINECA (Bologna, Italy) 
 * Giulio Iannello ([g.iannello@unicampus.it](mailto:g.iannello@unicampus.it)), Full Professor and Dean of the Department of Engineering, University Campus Bio-Medico of Rome (Rome, Italy)
 * Alessandro Bria ([a.bria@unicas.it](mailto:a.bria@unicas.it)), Post-doc, University of Cassino and L. M. (Cassino, Italy)
+* Hanchuan Peng ([hanchuanp@alleninstitute.org](mailto:hanchuanp@alleninstitute.org)), Associate Investigator, Allen Institute for Brain Science

@@ -36,7 +36,7 @@ _y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files
 * **`TIFF (tiled, 4D)`** [_input_/_output_]<br>
 _c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale only)
 * **`Vaa3D raw`** [_input_]<br>
-a 3D [Vaa3D](www.vaa3d.org) raw file (grayscale or RGB)
+a 3D [Vaa3D](http://www.vaa3d.org) raw file (grayscale or RGB)
 * **`Vaa3D raw (series, 2D)`** [_input_/_output_]<br>
 a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
 * **`Vaa3D raw (tiled, 2D)`** [_input_/_output_]<br>

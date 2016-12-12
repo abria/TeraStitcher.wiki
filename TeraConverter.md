@@ -104,7 +104,7 @@ alt="Click to play" width="100%" border="10" /></a>
 Let be
 * `Dx` and `Dy` the _x_ and _y_ dimensions of the input image `I`
 * `D` = max(`Dx`, `Dy`)
-* `L` the higher resolution layer in [`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)
+* `L` the lowest requested resolution layer in [`--resolutions`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--resolutionsstring)
 * `bx` = [`--width`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
 * `by` = [`--height`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--widthinteger---height---depth)
 * `B` the number of bytes per pixel (e.g. 1 for 8-bit, 2 for 16-bit)

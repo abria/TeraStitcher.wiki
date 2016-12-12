@@ -21,7 +21,7 @@ Platform | O.S.| File
 `x86_64`| `Linux Redhat`/`Fedora`/`Ubuntu`/`CentOS` | [teraconverter](https://www.dropbox.com/s/xjsjvwz5tpqic61/teraconverter?dl=1)
 `x86_64`| `MacOS X 10.6`+| [teraconverter](https://www.dropbox.com/s/07ujqsrw148ksp6/teraconverter?dl=1)
 
-Alternatively, you can build TeraConverter [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling `WITH_UTILITY_MODULE_teraconverter` at CMake time.
+Alternatively, you can build TeraConverter [from source](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) along with TeraStitcher by enabling the fflags `WITH_UTILITY_MODULE_teraconverter` and `WITH_UTILITY_MODULE_volumeconverter` at CMake time.
 <br><br>
 
 ## Supported file formats

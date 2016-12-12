@@ -60,9 +60,4 @@ Full Professor at University Campus Bio-Medico of Rome (Italy)<br>
 <i>Supervisor and co-developer</i></div>
 <div style="clear: both"></div><br>
 
-<div style="float:left"> <img style="margin:0; padding=0" src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/lonofri.jpg" width="70" height="70"></div>
-<div style="float:left; margin-top:5px; margin-left:10px; padding-top=0px;"><a href="https://www.linkedin.com/pub/leonardo-onofri/30/a1b/783" class="user-mention">Leonardo Onofri</a> (<a href="mailto:leonardonofri@gmail.com">leonardonofri@gmail.com</a>)<br>
-Post-doctoral Fellow at University Campus Bio-Medico of Rome (Italy)<br>
-<i>Co-developer</i></div>
-
 <div style="clear: both"></div>

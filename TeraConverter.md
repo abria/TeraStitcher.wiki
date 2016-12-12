@@ -34,21 +34,21 @@ _y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D TIFF files (grayscal
 * **`TIFF (tiled, 3D)`** [_input_/_output_]<br>
 _y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale or RGB)
 * **`TIFF (tiled, 4D)`** [_input_/_output_]<br>
-_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of multipage 3D TIFF files (grayscale only)
+_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of single-channel multipage 3D TIFF files (grayscale only)
 * **`Vaa3D raw`** [_input_]<br>
-a 3D [Vaa3D](http://www.vaa3d.org) raw file (grayscale or RGB)
+a 3D [Vaa3D](http://www.vaa3d.org) raw file (grayscale or multi-channel)
 * **`Vaa3D raw (series, 2D)`** [_input_/_output_]<br>
-a folder containing a series (1+) of 2D TIFF files (grayscale or RGB)
+a folder containing a series (1+) of 2D Vaa3D raw files (grayscale or multi-channel)
 * **`Vaa3D raw (tiled, 2D)`** [_input_/_output_]<br>
-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D Vaa3D raw files (grayscale or RGB)
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 2D Vaa3D raw files (grayscale or multi-channel)
 * **`Vaa3D raw (tiled, 3D)`** [_input_/_output_]<br>
-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale or RGB)
+_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale or multi-channel)
 * **`Vaa3D raw (tiled, 4D)`** [_input_/_output_]<br>
-_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D Vaa3D raw files (grayscale only)
+_c_-_y_-_x_-_z_ hierarchy of tiles, each tile is a series of 3D single-channel Vaa3D raw files (grayscale only)
 * **`HDF5 (BigDataViewer)`** [_input_/_output_]<br>
-a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D image (grayscale or RGB)
+a HDF5 file containing a [BigDataViewer](http://imagej.net/BigDataViewer) 3D image (grayscale or multi-channel)
 * **`HDF5 (Imaris IMS)`** [_input_/_output_]<br>
-a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or RGB)
+a HDF5 file containing a [Imaris](http://www.bitplane.com/imaris/imaris) 3D image (grayscale or multi-channel)
 * **`TIFF (unstitched, 3D)`** [_input_]<br>
 a [TeraStitcher XML descriptor](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors) pointing to a valid **unstitched image**
 

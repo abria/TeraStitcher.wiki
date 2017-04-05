@@ -1,9 +1,9 @@
-###[Home](https://github.com/abria/TeraStitcher/wiki/Home)
-###[Download and install](https://github.com/abria/TeraStitcher/wiki/Download-and-install)
+### [Home](https://github.com/abria/TeraStitcher/wiki/Home)
+### [Download and install](https://github.com/abria/TeraStitcher/wiki/Download-and-install)
 * [From binary packages](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
 * [From source code](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code)
 
-###[User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
+### [User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
   * [Step 1: Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
   * [Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
@@ -23,17 +23,17 @@
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
 * [FAQ](https://github.com/abria/TeraStitcher/wiki/FAQ)
 
-###Developer's guide
+### Developer's guide
 * [Write an I/O plugin: example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)
 * [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
 
 
-###Other Tera tools
+### Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 * [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter)
 
-###About
+### About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)
 * [Publications](https://github.com/abria/TeraStitcher/wiki/Publications)
 * [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)

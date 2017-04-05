@@ -7,6 +7,9 @@ Platform | O.S.| File
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-standalone-1.9.69-Linux.sh](https://www.dropbox.com/s/a4a9izmggpofv7i/TeraStitcher-Qt4-standalone-1.9.69-Linux.sh?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-standalone-1.9.69-Darwin.dmg](https://www.dropbox.com/s/5qucmtebjx57hei/TeraStitcher-Qt5-standalone-1.9.69-Darwin.dmg?dl=1)
 
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you are only interested to command line tools (TeraStitcher and TeraConverter) w/o external dependencies (such as Qt shared libraries) you can download the executables directly from [this link](https://www.dropbox.com/sh/n8gcmmqrpyvx526/AAAilGzGxkLt2n_qM5_wCIUBa?dl=0).
+
+
 ***
 ### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)
 

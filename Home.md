@@ -24,7 +24,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 * i/o plugin-based architecture
 * stitching of multi-channel images <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
 * support for big tiff files (> 4 GB) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
-* HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
+* HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)  <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
 
 
 

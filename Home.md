@@ -14,19 +14,19 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_contribute.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide">**Developer's guide**</a>
 
 ## Main features
-<ul>
-<li>designed for images exceeding the TeraByte size</li>
-<li>fast and reliable 3D stitching based on a multi-MIP approach</li>
-<li>typical memory requirement below 4 GB (8 at most)</li>
-<li>2D stitching (single slice images) supported</li>
-<li>support for image files bigger than 4 GB</li>
-<li>stitching of multi-channel images</li>
-<li>regular expression based matching for image file names</li>
-<li>data subset selection</li>
-<li>sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
-<li>i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
-<li>HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)</li>
-</ul>
+* designed for images exceeding the TeraByte size
+* fast and reliable 3D stitching based on a multi-MIP approach
+* typical memory requirement below 4 GB (8 at most)
+* 2D stitching (single slice images) supported
+* support for image files bigger than 4 GB
+* stitching of multi-channel images
+* regular expression based matching for image file names
+* data subset selection
+* sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
+* i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
+* HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
+
+
 
 ## News
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-04-05. New version 1.9.69 fixes many bugs related to big tiffs and multi-channel images (some bugs were signaled directly by users: thanks!). See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>

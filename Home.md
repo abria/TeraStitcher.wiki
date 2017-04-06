@@ -18,12 +18,12 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 * fast and reliable 3D stitching based on a multi-MIP approach
 * typical memory requirement below 4 GB (8 at most)
 * 2D stitching (single slice images) supported
-* support for image files bigger than 4 GB
-* stitching of multi-channel images
 * regular expression based matching for image file names
 * data subset selection
-* sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
-* i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
+* sparse data support
+* i/o plugin-based architecture
+* stitching of multi-channel images <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
+* support for big tiff files (> 4 GB) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
 * HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 
 

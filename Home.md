@@ -25,7 +25,7 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 <li>data subset selection</li>
 <li>sparse data support <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
 <li>i/o plugin-based architecture <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"></li>
-<li>HDF5-based formats (with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)) </li>
+<li>HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)</li>
 </ul>
 
 ## News

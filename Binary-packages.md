@@ -1,4 +1,4 @@
-### TeraStitcher-installer v1.9.70 (with GUI)
+## TeraStitcher-installer v1.9.70 (with GUI)
 An installer that ships everything needed (executables, dependent libraries, license, etc.). To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 
@@ -9,7 +9,7 @@ Platform | O.S.| File
 
 ***
 
-### TeraStitcher-portable v1.9.77 (no GUI / only command-line tools)
+## TeraStitcher-portable v1.9.77 (no GUI / only command-line tools)
 Portable executables: you can run them from any device w/o dependencies.
 
 Platform | O.S.| File                                 
@@ -20,7 +20,7 @@ Platform | O.S.| File
 
 ***
 
-#### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)
+### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> This is a _deprecated_ project. We still provide these (old) binaries for users interested to use TeraStitcher from within Vaa3D as described in our [Nature Protocols paper](http://www.nature.com/nprot/journal/v9/n1/full/nprot.2014.011.html). However, we _strongly_ encourage to download and use **TeraStitcher-standalone** instead, which has the same GUI and workflow as the (old) Vaa3D plugin, but includes the most recent bug fixes and improvements.
 

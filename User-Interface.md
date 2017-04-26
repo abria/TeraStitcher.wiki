@@ -11,7 +11,7 @@ ___
 ### <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon-cli.png"  width="25"> Command-Line Interface (CLI)
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> Click on the desired step for further info. Optional inputs are encapsulated in square brackets [` `]. All other inputs are mandatory.
 
-#####[Step 1a: Import from two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+##### [Step 1a: Import from two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--volin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--volinstring)
 [`--ref1`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--ref1string)
@@ -29,7 +29,7 @@ ___
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]
 [[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]<br>
 
-#####[Step 1b: Import from XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
+##### [Step 1b: Import from XML descriptor](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
 `terastitcher --import`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--sparse_data`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--sparse_data)]
@@ -39,7 +39,7 @@ ___
 [[`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced)]
 [[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]<br>
 
-#####[Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
+##### [Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)
 `terastitcher --displcompute `
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
@@ -61,27 +61,27 @@ ___
 [[`--imin_channel`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_channelstring)]
 <br>
 
-#####[Step 3: Project displacements](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
+##### [Step 3: Project displacements](https://github.com/abria/TeraStitcher/wiki/Step-3:-Project)
 `terastitcher --displproj`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
 <br>
 
-#####[Step 4: Threshold displacements](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
+##### [Step 4: Threshold displacements](https://github.com/abria/TeraStitcher/wiki/Step-4:-Threshold)
 `terastitcher --displthres`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
 [[`--threshold`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--thresholdreal)]
 <br>
 
-#####[Step 5: Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place)
+##### [Step 5: Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place)
 `terastitcher --placetiles`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [[`--projout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projoutstring)]
 [[`--algorithm`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--algorithmstring-advanced)]
 <br>
 
-#####[Step 6: Merge tiles](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge)
+##### [Step 6: Merge tiles](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge)
 `terastitcher --merge`
 [`--projin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--projinstring)
 [`--volout`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--voloutstring)

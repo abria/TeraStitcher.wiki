@@ -7,8 +7,8 @@ Platform | O.S.| File
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.9.70-Linux.sh](https://www.dropbox.com/s/4t0wrrsxy06dlz2/TeraStitcher-Qt4-standalone-1.9.70-Linux.sh?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.70-Darwin.dmg](https://www.dropbox.com/s/sutr7chridbyzv1/TeraStitcher-Qt5-standalone-1.9.70-Darwin.dmg?dl=1)
 
-
 ***
+
 ### TeraStitcher-portable v1.9.77 (no GUI / only command-line tools)
 Portable executables: you can run them from any device w/o dependencies.
 
@@ -18,9 +18,9 @@ Platform | O.S.| File
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.9.70-Linux.sh](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.70-Darwin.dmg](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
 
-
 ***
-## TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)
+
+#### TeraStitcher-Vaa3D-plugin v1.9.3 (<img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> _deprecated_)
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> This is a _deprecated_ project. We still provide these (old) binaries for users interested to use TeraStitcher from within Vaa3D as described in our [Nature Protocols paper](http://www.nature.com/nprot/journal/v9/n1/full/nprot.2014.011.html). However, we _strongly_ encourage to download and use **TeraStitcher-standalone** instead, which has the same GUI and workflow as the (old) Vaa3D plugin, but includes the most recent bug fixes and improvements.
 

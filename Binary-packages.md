@@ -15,8 +15,8 @@ Portable executables: you can run them from any device w/o dependencies.
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-portable-1.9.77-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.9.70-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.70-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.9.77-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.77-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
 
 ***
 

@@ -6,7 +6,7 @@ TeraStitcher is available in two different versions:
  
 We provide, for free (see [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE)), both binary installation packages (Windows, Linux, MacOS) and cross-platform compilable source code.
 
-### [Binary installation packages >>>](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
+### [Binary packages >>>](https://github.com/abria/TeraStitcher/wiki/Binary-packages)
 Available for `Windows 7`+, `Linux Redhat`/`Fedora`/`Ubuntu`/`CentOS`, and `MacOS 10.7+` users.
 
 ### [Get and build source code >>>](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code) 

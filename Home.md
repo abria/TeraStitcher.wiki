@@ -29,17 +29,17 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 
 ## News
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-04-13. New version 1.9.70 fixes many bugs related to big tiffs and multi-channel images (some bugs were signaled directly by users: thanks!). See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-04-13. New version 1.9.70 fixes many bugs related to big tiffs and multi-channel images (some bugs were signaled directly by users: thanks!). See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-30. New version 1.9.63 adds support for Big TIFF (tif files larger than 2 GB) and fixes a RAM allocation issue in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-30. New version 1.9.63 adds support for Big TIFF (tif files larger than 2 GB) and fixes a RAM allocation issue in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-06. New version 1.9.62 adds advanced libtiff compression options [`--libtiff_uncompress`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_uncompress-advanced) and [`--libtiff_rowsperstrip`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_rowsperstrip-advanced) and fixes a bug in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-06. New version 1.9.62 adds advanced libtiff compression options [`--libtiff_uncompress`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_uncompress-advanced) and [`--libtiff_rowsperstrip`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--libtiff_rowsperstrip-advanced) and fixes a bug in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-05-03. Support for parallel execution of [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter), see [`--parallel`](https://github.com/abria/TeraStitcher/wiki/TeraConverter#--parallel) option.
 
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-04-18. New version 1.9.61 with standalone installers for Windows, Linux and MacOS! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-04-18. New version 1.9.61 with standalone installers for Windows, Linux and MacOS! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-12-21. New version 1.9.5 with Qt-based GUI! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages) release!<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-12-21. New version 1.9.5 with Qt-based GUI! See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2015-01-18. New version 1.9.1 allows importing bunches of image files stored in one single folder and, more generally, _any_ other customized tiles arrangement! See the new [`IMG_REGEX`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#img_regex) xml attribute and [download](https://github.com/abria/TeraStitcher/wiki/Download-and-install) the latest release!.<br>
 

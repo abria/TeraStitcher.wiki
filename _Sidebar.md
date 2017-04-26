@@ -1,6 +1,6 @@
 ### [Home](https://github.com/abria/TeraStitcher/wiki/Home)
 ### [Download and install](https://github.com/abria/TeraStitcher/wiki/Download-and-install)
-* [From binary packages](https://github.com/abria/TeraStitcher/wiki/Binary-installation-packages)
+* [From binary packages](https://github.com/abria/TeraStitcher/wiki/Binary-packages)
 * [From source code](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code)
 
 ### [User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)

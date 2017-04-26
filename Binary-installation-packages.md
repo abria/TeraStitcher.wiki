@@ -1,13 +1,20 @@
-### TeraStitcher-standalone v1.9.70 (includes GUI)
-To install, just run the installer and follow the instructions.
+### TeraStitcher-installer v1.9.70 (with GUI)
+An installer that ships everything needed (executables, dependent libraries, license, etc.). To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt5-standalone-1.9.70-win64.exe](https://www.dropbox.com/s/mrilrh71mv70kum/TeraStitcher-Qt5-standalone-1.9.70-win64.exe?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-standalone-1.9.70-Linux.sh](https://www.dropbox.com/s/4t0wrrsxy06dlz2/TeraStitcher-Qt4-standalone-1.9.70-Linux.sh?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-standalone-1.9.70-Darwin.dmg](https://www.dropbox.com/s/sutr7chridbyzv1/TeraStitcher-Qt5-standalone-1.9.70-Darwin.dmg?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.9.70-win64.exe](https://www.dropbox.com/s/mrilrh71mv70kum/TeraStitcher-Qt5-standalone-1.9.70-win64.exe?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.9.70-Linux.sh](https://www.dropbox.com/s/4t0wrrsxy06dlz2/TeraStitcher-Qt4-standalone-1.9.70-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.70-Darwin.dmg](https://www.dropbox.com/s/sutr7chridbyzv1/TeraStitcher-Qt5-standalone-1.9.70-Darwin.dmg?dl=1)
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you are only interested to the command line version that **does not** depend on external dependencies (such as Qt shared libraries) you can download the executables directly from [this link](https://www.dropbox.com/sh/n8gcmmqrpyvx526/AAAilGzGxkLt2n_qM5_wCIUBa?dl=0). These executables are meant for 'drag-and-drop'. Wherever you move them (including another computer running the same O.S.) they will work.
+### TeraStitcher-portable v1.9.77 (no GUI / only command-line tools)
+Portable executables: you can run them from any device w/o dependencies.
+
+Platform | O.S.| File                                 
+------------- | ------------- | ------------- 
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.9.77-win64.exe](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.9.70-Linux.sh](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.9.70-Darwin.dmg](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
 
 
 ***

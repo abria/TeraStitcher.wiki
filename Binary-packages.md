@@ -33,7 +33,7 @@ To install and launch the plugin:
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [terastitcherplugin-1.9.3.dll](https://www.dropbox.com/s/lp1ig4b2hzor1ww/terastitcherplugin.dll?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [libterastitcherplugin.so](https://www.dropbox.com/s/3j2e0aj6gq83hhc/libterastitcherplugin-1.9.3.so?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [libterastitcherplugin-1.9.3.so](https://www.dropbox.com/s/3j2e0aj6gq83hhc/libterastitcherplugin.so?dl=1)
 `x86_64`| `MacOS X 10.*`| release not planned yet
 
 ___

@@ -91,6 +91,7 @@ For incomplete tiles, insert a sequence of intervals`"[a1,b1);...[ai,bi]"` separ
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> incomplete tiles are supported for `TiledXY|2Dseries` only. Support for `TiledXY|3Dseries` is currently in development (see [Developments](https://github.com/abria/TeraStitcher/wiki/Developments)).
 
 <br>
+
 #### XML descriptor for `TiledXY|3Dseries`
 Download the example [here](https://www.dropbox.com/s/naa7emdlyx2tgee/xml_import.xml?dl=1).
 

@@ -20,6 +20,7 @@ You can [directly import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Imp
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> Coordinates `FFFFFF`, `SSSSSS` and `ZZZZZZ` are expressed in tenths of microns. However, you can use your own scale provided that you scale accordingly the [voxel size parameters](https://github.com/abria/TeraStitcher/wiki/Command-line-interface#--vxl1real).
 
 <br>
+
 ### XML descriptors
 TeraStitcher supports _any_ volume format consisting of a 2D matrix of tiles which divide the volume in the `XY` plane. Let us refer to it as the `TiledXY` volume format. Each tile can be composed either by a series of 2D image files (`TiledXY|2Dseries`) or by a series of 3D image files (`TiledXY|3Dseries`). 
 

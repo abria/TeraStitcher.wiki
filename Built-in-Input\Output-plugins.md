@@ -26,7 +26,7 @@ Accepted configuration parameters:
 
 ___
 
-####tiff2D
+#### tiff2D
 2D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write 2D tiffs. 
 
 Supported image format extentions are:
@@ -38,7 +38,7 @@ Accepted configuration parameters:
 
 ___
 
-####tiff3D
+#### tiff3D
 3D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write multipage tiffs. 
 
 Supported image format extentions are:
@@ -48,13 +48,28 @@ Supported image format extentions are:
 Accepted configuration parameters:
 * none
 
+
 ___
 
-####exampleplugin2D
+#### IMS_HDF5
+3D image-based I/O plugin that uses the [HDF5](https://support.hdfgroup.org/HDF5/) library to read/write file that comply with the [Imaris File Format (IMS)](http://open.bitplane.com/ims). 
+
+Supported image format extentions are:
+* `ims`
+
+
+Accepted configuration parameters:
+* channel
+* resolution
+* timepoint
+
+___
+
+#### exampleplugin2D
 A dummy 2D image-based I/O plugin to demonstrate the extensibility of TeraStitcher I/O (see [Write an IO plugin:example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)).
 
 Supported image formats:
- - none
+* none
 
 Accepted configuration parameters:
 * `astring`:   example parameter to pass a string

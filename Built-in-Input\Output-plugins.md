@@ -58,10 +58,10 @@ Supported image format extentions are:
 * `ims`
 
 
-Accepted configuration parameters:
-* channel
-* resolution
-* timepoint
+Accepted configuration parameters (only in reading operations):
+* `channel=<integer>` the channel to be read (default: all channels are read)
+* `resolution=<integer>`: the resolution to be read (default: resolution 0)
+* `timepoint=<integer>`: the timepoint to be read
 
 ___
 

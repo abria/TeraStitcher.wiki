@@ -29,6 +29,8 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 
 ## News
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-05-04. New version 1.10.0 comes along with a re-designed Merge step (multi-channel stitching is now supported, with multiple channel selection!) and major changes to the GUI (easier Import step, and more options in the Merge step). See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-04-13. New version 1.9.70 fixes many bugs related to big tiffs and multi-channel images (some bugs were signaled directly by users: thanks!). See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2016-09-30. New version 1.9.63 adds support for Big TIFF (tif files larger than 2 GB) and fixes a RAM allocation issue in the GUI when doing 2D stitching. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>

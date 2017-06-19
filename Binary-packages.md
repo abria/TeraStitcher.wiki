@@ -4,8 +4,8 @@ An installer that ships everything needed (executables, dependent libraries, lic
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.3-win64.exe](https://www.dropbox.com/s/bxxw13xo5tbm6f3/TeraStitcher-Qt5-standalone-1.10.3-win64.exe?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.2-Linux.sh](https://www.dropbox.com/s/gevcl07buc1jds0/TeraStitcher-Qt4-standalone-1.10.2-Linux.sh?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.2-Darwin.dmg](https://www.dropbox.com/s/qmndul804ncg3xk/TeraStitcher-Qt5-standalone-1.10.2-Darwin.dmg?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.3-Linux.sh](https://www.dropbox.com/s/agr6tlrogruethx/TeraStitcher-Qt4-standalone-1.10.3-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.3-Darwin.dmg](https://www.dropbox.com/s/w7ugqo93zt0nsc0/TeraStitcher-Qt5-standalone-1.10.3-Darwin.dmg?dl=1)
 
 ***
 

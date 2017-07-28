@@ -4,7 +4,8 @@
 * [From source code](https://github.com/abria/TeraStitcher/wiki/Get-and-build-source-code)
 
 ### [User's guide](https://github.com/abria/TeraStitcher/wiki/User's-guide)
-* Download [QuickGuide.pdf](https://www.dropbox.com/s/2g4iswe3ilv9a8b/QuickGuide.pdf?dl=1)
+* Download [QuickGuide](https://www.dropbox.com/s/2g4iswe3ilv9a8b/QuickGuide.pdf?dl=1)
+* Download [TeraTools guide](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1)
 * [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline)
   * [Step 1: Import](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import)
   * [Step 2: Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align)

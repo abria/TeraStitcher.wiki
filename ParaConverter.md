@@ -15,6 +15,7 @@
 
 ## Download
 Download [`paraconverter.py`](https://www.dropbox.com/s/h5oqeihwg1fqvph/paraconverter.py?dl=1).<br><br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> this version is no longer maintained. We have developed a new tool, named ParaConverter 2, that greatly outperforms ParaConverter. If you are interested, please contact the developers.<br><br>
 
 ## Usage
 **`mpirun`** **`-np`** `<number of processes+1>` **`python`** `<paraconverter.py path>` `<teraconverter options>`

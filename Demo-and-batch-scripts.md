@@ -2,8 +2,9 @@ We provide here a brief demonstration of the usage of both the [command line int
 
 >  <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> New demos will be added soon to cover most of the use cases. Meanwhile, you can find other demos (both of command line and GUI usage) and usage details in the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section.
 
-<br>
+<br><br>
 #### Command-line demo
+
 1. download the example dataset from [this link](https://drive.google.com/open?id=0Bw_NEuFt5pE6TEtQRkR6b2F0Q0U) (7 rar files) and unrar it to a location we will refer to as `<my_data>`. It is a `3`x`3` tiled mouse cerebellum image acquired using [CLSM](http://www.opticsinfobase.org/oe/abstract.cfm?uri=oe-20-18-20582). Each tile has size `512`x`512`x`1000` pixels and is stored as 2D tiff image series. Voxel size is `0.8`x`0.8`x`1.0` micrometers and reference system is `{Y, -X, Z}`. 
 
 2. [import the volume](https://github.com/abria/TeraStitcher/wiki/Step-1:-Import) into TeraStitcher to generate metadata files and an XML descriptor named `xml_import.xml`:

@@ -5,7 +5,7 @@ Platform | O.S.| File
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.9-win64.exe](https://www.dropbox.com/s/lednm8dklvqe1w3/TeraStitcher-Qt5-standalone-1.10.9-win64.exe?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.9-Linux.sh](https://www.dropbox.com/s/we8e8ax0qfie451/TeraStitcher-Qt4-standalone-1.10.9-Linux.sh?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.8-Darwin.dmg](https://www.dropbox.com/s/xf2y8vkh91jmkvd/TeraStitcher-Qt5-standalone-1.10.8-Darwin.dmg?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.9-Darwin.dmg](https://www.dropbox.com/s/cuf4wg5mu3vzxdg/TeraStitcher-Qt5-standalone-1.10.9-Darwin.dmg?dl=1)
 
 ***
 

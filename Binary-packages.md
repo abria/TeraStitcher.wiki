@@ -3,7 +3,7 @@ An installer that ships everything needed (executables, dependent libraries, lic
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.8-win64.exe](https://www.dropbox.com/s/xm6vcuqhcn1378b/TeraStitcher-Qt5-standalone-1.10.8-win64.exe?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.9-win64.exe](https://www.dropbox.com/s/lednm8dklvqe1w3/TeraStitcher-Qt5-standalone-1.10.9-win64.exe?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.8-Linux.sh](https://www.dropbox.com/s/fd0axxl47xbba8t/TeraStitcher-Qt4-standalone-1.10.8-Linux.sh?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.8-Darwin.dmg](https://www.dropbox.com/s/xf2y8vkh91jmkvd/TeraStitcher-Qt5-standalone-1.10.8-Darwin.dmg?dl=1)
 
@@ -14,7 +14,7 @@ Portable executables: you can run them from any device w/o dependencies.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.10.8-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.10.9-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.10.8-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.10.8-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
 

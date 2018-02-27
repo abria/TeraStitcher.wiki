@@ -1,4 +1,4 @@
-####Prerequisites
+#### Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
 * [Qt](http://www.qt.io/download/) (either 4 or 5) installed for (or built with) your C++ compiler
@@ -6,7 +6,7 @@
 
 * [CMake](http://www.cmake.org/) 3.* installed on your system
 
-####Step-by-step procedure
+#### Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>
 `$ git clone https://github.com/abria/TeraStitcher`<br><br>
 or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher/tarball/master) or [ZIP file](https://github.com/abria/TeraStitcher/zipball/master) and extract it to your designated `<source>` folder 

@@ -29,6 +29,8 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 
 ## News
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-03-01. New version 1.10.11 improves the precision of computed tile displacements. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-10-13. New version 1.10.8 fixes a bug that could cause to generate incorrect Big TIFFs. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2017-06-19. New version 1.10.3 fixes a major bug of previous versions 1.10.x that might cause the Merge step to crash when using the GUI executable. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>

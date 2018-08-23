@@ -3,9 +3,9 @@ An installer that ships everything needed (executables, dependent libraries, lic
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.12-win64.exe](https://www.dropbox.com/s/4p768l2mqnke5wz/TeraStitcher-Qt5-standalone-1.10.12-win64.exe?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.12-Linux.sh](https://www.dropbox.com/s/tu8gfirpj1ea51v/TeraStitcher-Qt4-standalone-1.10.12-Linux.sh?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.12-Darwin.dmg](https://www.dropbox.com/s/1wrelmnjf7uzo86/TeraStitcher-Qt5-standalone-1.10.12-Darwin.dmg?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.16-win64.exe](https://www.dropbox.com/s/70m8p81q3o159xf/TeraStitcher-Qt5-standalone-1.10.16-win64.exe?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.16-Linux.sh](https://www.dropbox.com/s/n8mwsdkm9s9oh1o/TeraStitcher-Qt4-standalone-1.10.16-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.16-Darwin.dmg](https://www.dropbox.com/s/4kb8nmxl8gk0sr9/TeraStitcher-Qt5-standalone-1.10.16-Darwin.dmg?dl=1)
 
 ***
 
@@ -14,9 +14,9 @@ Portable executables: you can run them from any device w/o dependencies.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.10.11-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.10.11-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.10.11-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.10.16-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.10.16-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.10.16-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
 
 ***
 

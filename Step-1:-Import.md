@@ -2,7 +2,8 @@ You can import your volume into TeraStitcher either [from a two-level hierarchy 
 
 <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/scheme-import.png" width="100%">
 ___
-### Import from two-level hierarchy of folders
+
+#### Import from two-level hierarchy of folders
 
 #### Prerequisites
 * a volume stored according a [two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders) 

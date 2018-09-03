@@ -118,7 +118,7 @@ Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 
-    in the file `step6pa![](https://www.dropbox.com/s/ljb2jpretdjtnz4/test_xml_import.png?dl=0)r2.txt` you find all details of execution including the total elapsed time.
+    in the file `step6par2.txt` you find all details of execution including the total elapsed time.
 
 
 

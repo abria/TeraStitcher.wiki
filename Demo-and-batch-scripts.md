@@ -80,39 +80,41 @@ We provide here a brief demonstration of the usage of the [command line interfac
 `teraconverter`(minimum required version: `3.1.19`)<br>
 `mergedisplacements` (minimum required version: `1.0.0`)
 
-5. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
+5. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
+
+6. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
 
         ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --
 
-6. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+7. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
 
    in the file `step2par2.txt` you find all details of execution including the total elapsed time.
 
-7. set the use of NVIDIA GPU<br>
+8. set the use of NVIDIA GPU<br>
 on Linux, MacOS X: `export USECUDA_X_NCC=1`<br>
 on Windows: `set USECUDA_X_NCC=1`
 
-8. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
+9. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
 
         ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
-9. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
+10. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
 
    consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
 
-10. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
+11. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
 In the working directory create the directory _stitched_<br>
 Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
-11. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
+12. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
 
         ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
 
-12. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+13. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 

@@ -1,10 +1,12 @@
+## Parallelization using Python scripts
+
 The [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) and the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) steps of the stitching pipeline are computation and I/O intensive. To speedup these steps when processing large images we leverage the ability of TeraStitcher to perform these steps on a portion of the image and implemented **ParaStitcher**, a driver program written in Python, that launches multiple instances of the tool in parallel. 
 
 A similar approach has been applied to the conversion task to speedup format conversion. To this aim we implemented **ParaConverter**, another driver program written in Python which lunches multiple instances of **[TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)**. 
 
 **ParaStither** and **ParaConverter** have been developed in collaboration with [CINECA](https://www.cineca.it/) within the [HBP project](https://www.humanbrainproject.eu/en/).
 
-Since [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align), [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter) are I/O intensive operations, both tools can approach ideal speedups (`n`CPUs = `n`x faster) only if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer. This is especially true for (https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter). See the [Limitations](https://github.com/abria/TeraStitcher/wiki/ParaConverter#limitations) section for more details.
+Since [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align), [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter) are I/O intensive operations, both tools can approach ideal speedups (`n`CPUs = `n`x faster) only if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer. This is especially true for (https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter). See the [Limitations](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs/_edit#limitations-of-paraconverter) section for more details.
 
 ## Limitations of ParaConverter
 Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. for compression/decompression), the whole dataset to be converted has to be first _read_ from the original format and then _written_ to the final format.

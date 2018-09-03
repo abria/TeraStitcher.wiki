@@ -34,7 +34,7 @@ Accepted configuration parameters:
 * `channel=<integer>`: the channel to be read
 ___
 
-#### dcimg
+### dcimg
 3D image-based I/O plugin that implements the format used by Hamamatsu cameras.
 
 Accepted configuration parameters:
@@ -43,7 +43,7 @@ Accepted configuration parameters:
 * `channel=<integer>`: the channel to be read
 ___
 
-#### opencv2D
+### opencv2D
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> available with the source code, not included in the precompiled binaries.
 
 2D image-based I/O plugin that uses the [OpenCV](http://opencv.org/) library to read/write 2D image files.
@@ -67,7 +67,7 @@ Accepted configuration parameters:
 * none
 ___
 
-#### exampleplugin2D
+### exampleplugin2D
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> available with the source code, not included in the precompiled binaries.
 A dummy 2D image-based I/O plugin to demonstrate the extensibility of TeraStitcher I/O (see [Write an IO plugin:example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)).
 

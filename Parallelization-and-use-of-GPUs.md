@@ -29,3 +29,26 @@ That said, in order to achieve **high speedups** with ParaConverter, one has to 
 * **the file format**: it is highly desirable to have a file format (both in input and in output) allowing to access only a portion of the dataset in a single I/O operation so that when multiple I/O operations are issued in parallel the same data are not accessed and transferred twice. Among the [file formats](https://github.com/abria/TeraStitcher/wiki/TeraConverter#supported-file-formats) supported by TeraConverter, tiled formats (both TIFF and Vaa3D), all Vaa3D formats, and HDF5 formats do meet this requirement.
 
 An important observation is that the achieved speedups should be evaluated taking into account the performance of the I/O subsystem. In other words it may be trivial achieve high speedups when the I/O subsystem supports transparently parallel I/O operations, while it could be considered a remarkable result to achieve even limited speedups thanks to a careful management of all other resources involved in the conversion on systems that do not support parallel I/O or support it at a limited extent.<br><br>
+
+## Download
+* [[link]](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) ParaStitcher Python driver 
+* [[link]](https://www.dropbox.com/s/865g7duwf2wl1hd/Paraconverter2.3.2.pyc?dl=1) ParaConverter Python driver<br><br>
+
+## Usage
+See Section 3 and Appendix D of the [TeraTools guide](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for usage of the scripts and further details. 
+
+See [How to Use Python, MPI and GPUs](www.google.it) for an example of use of **ParaStitcher**.
+
+See the following demo for how to use **ParaConverter**.
+
+## Demo
+* download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)
+* follow the [demo of TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter) to see how long it takes to convert the example image with one instance of TeraConverter
+* follow the demo below and in your case choose the appropriate number of processes depending on your CPUs<br><br>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=VbnANYGe7oU
+" target="_blank"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/paraconverter.demo.png" 
+alt="Click to play" width="100%" border="10" /></a>
+
+In this demo, we obtain a _speedup_ of 1.4x and an _efficiency_ of about 70% with 2 instances of TeraConverter running on a MacBook Pro with a dual-core CPU and input/output from/to the local SSD storage.<br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> the _efficiency_ is calculated as the ratio between _speedup_ and _degree of parallelism_, so in our case it is 1.4/2 = 0.7, or 70%. For more details about the highest achievable speedup and efficiency, see the next section. 
+<br><br>

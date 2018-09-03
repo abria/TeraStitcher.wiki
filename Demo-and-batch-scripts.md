@@ -71,7 +71,9 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
 
-3. download the file `xml_import.xml`, modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory
+3. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=0), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below)
+
+<img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
 
 4. download from [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools) a zip containing the precompiled binaries of executables:<br><br>
 `terastitcher` (minimum required version: `1.11.6`)<br>
@@ -102,19 +104,19 @@ on Windows: `set USECUDA_X_NCC=1`
 
    consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
 
-10. prepare for test execution of the Fusion step<br>
+10. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
 In the working directory create the directory _stitched_<br>
 Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
-11. test sequential execution of the Fusion step
+11. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
 
         ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
 
-12. test parallel execution of the Fusion step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+12. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 
-    in the file `step6par2.txt` you find all details of execution including the total elapsed time.
+    in the file `step6pa![](https://www.dropbox.com/s/ljb2jpretdjtnz4/test_xml_import.png?dl=0)r2.txt` you find all details of execution including the total elapsed time.
 
 
 

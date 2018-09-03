@@ -1,4 +1,46 @@
 TeraStitcher comes along with a set of image file format plugins that enable both 2D and 3D image I/O. The following plugins can be selected using the user inputs [`--imin_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_pluginstring) and [`--imout_plugin`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_pluginstring) for input and output, respectively. Some plugins support only input operations. Some plugins may need configuration parameters. You can input these by [`--imin_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imin_plugin_paramsstring-advanced) and [`--imout_plugin_params`](https://github.com/abria/TeraStitcher/wiki/User-Interface#--imout_plugin_paramsstring-advanced) for input and output, respectively. You can display a description of all available plugins, their configuration parameters and additional parameters required by some of their operations by running TeraStitcher with the command line option `--pluginsinfo`.
+
+___
+
+### tiff2D
+2D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write 2D tiffs. 
+
+Supported image format extentions are:
+* `TIFF`
+* `TIF`
+
+Accepted configuration parameters:
+* none
+
+___
+
+### tiff3D
+3D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write multipage tiffs. 
+
+Supported image format extentions are:
+* `TIFF`
+* `TIF`
+
+Accepted configuration parameters:
+* none
+___
+
+### IMS_HDF5
+3D image-based I/O plugin that uses the [HDF5](https://support.hdfgroup.org/HDF5/) library to o implement the format used by [Imaris](http://open.bitplane.com/ims). 
+
+Accepted configuration parameters:
+* `resolution=<integer>`: the resolution to be read
+* `timepoint=<integer>`: the timepoint to be read
+* `channel=<integer>`: the channel to be read
+___
+
+#### dcimg
+3D image-based I/O plugin that implements the format used by Hamamatsu cameras.
+
+Accepted configuration parameters:
+* `resolution=<integer>`: the resolution to be read
+* `timepoint=<integer>`: the timepoint to be read
+* `channel=<integer>`: the channel to be read
 ___
 
 #### opencv2D
@@ -23,46 +65,6 @@ Supported image format extentions are:
 
 Accepted configuration parameters:
 * none
-
-___
-
-#### tiff2D
-2D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write 2D tiffs. 
-
-Supported image format extentions are:
-* `TIFF`
-* `TIF`
-
-Accepted configuration parameters:
-* none
-
-___
-
-#### tiff3D
-3D image-based I/O plugin that uses the [libtiff](http://www.libtiff.org/) library to read/write multipage tiffs. 
-
-Supported image format extentions are:
-* `TIFF`
-* `TIF`
-
-Accepted configuration parameters:
-* none
-
-
-___
-
-#### IMS_HDF5
-3D image-based I/O plugin that uses the [HDF5](https://support.hdfgroup.org/HDF5/) library to read/write file that comply with the [Imaris File Format (IMS)](http://open.bitplane.com/ims). 
-
-Supported image format extentions are:
-* `ims`
-
-
-Accepted configuration parameters (only in reading operations):
-* `channel=<integer>` the channel to be read (default: all channels are read)
-* `resolution=<integer>`: the resolution to be read (default: resolution 0)
-* `timepoint=<integer>`: the timepoint to be read
-
 ___
 
 #### exampleplugin2D

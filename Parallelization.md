@@ -1,4 +1,4 @@
-## Parallelization using Python scripts
+## Parallelization using MPI and Python scripts
 
 The [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) and the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) steps of the stitching pipeline are computation and I/O intensive. To speedup these steps when processing large images we leverage the ability of TeraStitcher to perform these steps on a portion of the image and implemented **ParaStitcher**, a driver program written in Python, that launches multiple instances of the tool in parallel. 
 

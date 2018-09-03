@@ -10,7 +10,7 @@ Platform | O.S.| File
 ***
 
 ## TeraStitcher-portable (no GUI / only command-line tools)
-Portable executables: you can run them from any device w/o dependencies.
+Portable executables (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

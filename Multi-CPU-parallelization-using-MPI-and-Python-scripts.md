@@ -26,7 +26,7 @@ See Section 3 and Appendix D of the [TeraTools guide](https://www.dropbox.com/s/
 
 See [How to Use Python, MPI and GPUs](www.google.it) for an example of use of **ParaStitcher**.
 
-See the following demo for how to use **ParaConverter**.
+See the following demo for how to use **ParaConverter**.<br><br>
 
 ## Demo
 * download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)

@@ -6,7 +6,19 @@ A similar approach has been applied to the conversion task to speedup format con
 
 **ParaStither** and **ParaConverter** have been developed in collaboration with [CINECA](https://www.cineca.it/) within the [HBP project](https://www.humanbrainproject.eu/en/).
 
-Since [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align), [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter) are I/O intensive operations, both tools can approach ideal speedups (`n`CPUs = `n`x faster) only if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer. This is especially true for (https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter). See the [Limitations](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs/_edit#limitations-of-paraconverter) section for more details.
+Since [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align), [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter) are I/O intensive operations, both tools can approach ideal speedups (`n`CPUs = `n`x faster) only if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer. This is especially true for (https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter). See the [Limitations](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs/_edit#limitations-of-paraconverter) section for more details.<br><br>
+
+## Prerequisites
+1. Python 2. We suggest Python 2.7 ([download](https://www.python.org/download/releases/2.7/).
+
+2. a working MPI implementation. [MPICH](https://www.mpich.org/) and [Open-MPI](https://www.open-mpi.org/) are two valid options. For Linux and MacOS platforms we suggest Open-MPI v1.10 ([download](https://www.open-mpi.org/software/ompi/v1.10/) and [installation instructions](https://wiki.helsinki.fi/display/HUGG/Open+MPI+install+on+Mac+OS+X)). For Windows platforms we suggest Microsoft MPI ([download](https://msdn.microsoft.com/en-us/library/bb524831(v=vs.85).aspx) and [installation instructions](https://www.microsoft.com/en-us/download/details.aspx?id=56727)).
+To check that your MPI works and which implementation is running, just type `mpirun --version` or `mpiexec --version` (on Windows platforms only `mpiexec` is available). You should also check that you have a working `mpicc` compiler: just type `mpicc` and check if it can execute. <br>
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> If you are using CentOS or RedHat, there is a [known bug](https://bugzilla.redhat.com/show_bug.cgi?id=1148992) in the preinstalled `mpich` which may conflict with the requirement #3. Please remove any existing MPI installation (e.g. `yum remove mpich*`) and then install `openmpi` with `yum install mpi4py-openmpi`. To enable `openmpi`, run `module load openmpi-x86_64` or `module load mpi/openmpi-x86_64` (if you don't have the `module` utility, install it with `yum install environment-modules`). <br>
+
+3. MPI for Python (`mpi4py`, [installation instructions](https://mpi4py.readthedocs.io/en/stable/install.html))
+
+4. both a working TeraStitcher and TeraConverter executables ([download](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools)) in the system `PATH` (i.e. you must be able to call `terastitcher` and `teraconverter` from command-line from any place)<br><br>
+
 
 ## Limitations of ParaConverter
 Conversion of large 3D images is an **I/O bound** operation. Although some computation might be needed (e.g. for compression/decompression), the whole dataset to be converted has to be first _read_ from the original format and then _written_ to the final format.

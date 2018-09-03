@@ -24,7 +24,7 @@ To check that your MPI works and which implementation is running, just type `mpi
 ## Usage
 See Section 3 and Appendix D of the [TeraTools guide](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for usage of the scripts and further details. 
 
-See [How to Use Python, MPI and GPUs](www.google.it) for an example of use of **ParaStitcher**.
+See [How to Use Python, MPI and GPUs](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts) for an example of use of **ParaStitcher**.
 
 See the following demo for how to use **ParaConverter**.<br><br>
 

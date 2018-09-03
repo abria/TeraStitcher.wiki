@@ -25,7 +25,7 @@
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
 * [FAQ](https://github.com/abria/TeraStitcher/wiki/FAQ)
 
-### [Parallelization and use of GPUs](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
+### [Parallelization on CPU/GPU](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
 *[asd](asd)
 
 ### Developer's guide

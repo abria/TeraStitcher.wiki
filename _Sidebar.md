@@ -33,7 +33,7 @@
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 
-### [Parallelization](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
+### Parallelization
 * [Multi-CPU with MPI](https://github.com/abria/TeraStitcher/wiki/Multi-CPU-parallelization-using-MPI-and-Python-scripts)
 * [Multi-GPU with CUDA](https://github.com/abria/TeraStitcher/wiki/Multi-GPU-parallelization-using-CUDA)
 

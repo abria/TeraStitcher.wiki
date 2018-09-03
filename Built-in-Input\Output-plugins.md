@@ -69,6 +69,7 @@ ___
 
 ### exampleplugin2D
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> available with the source code, not included in the precompiled binaries.
+
 A dummy 2D image-based I/O plugin to demonstrate the extensibility of TeraStitcher I/O (see [Write an IO plugin:example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)).
 
 Supported image formats:

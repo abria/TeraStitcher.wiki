@@ -34,8 +34,8 @@
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 
 ### [Parallelization](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
-* [Prerequisites](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites)
-* [Limitations of ParaConverter](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#limitations-of-paraconverter)
+* [Multi-CPU with MPI](https://github.com/abria/TeraStitcher/wiki/Multi-CPU-parallelization-using-MPI-and-Python-scripts)
+* [Multi-GPU with CUDA](https://github.com/abria/TeraStitcher/wiki/Multi-GPU-parallelization-using-CUDA)
 
 ### About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)

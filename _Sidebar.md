@@ -33,7 +33,7 @@
 ### Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
-* [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter)
+* [Parallelization and use of GPUs](https://github.com/abria/TeraStitcher/wiki/ParaConverter)
 
 ### About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)

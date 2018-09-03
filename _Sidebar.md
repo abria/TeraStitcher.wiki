@@ -34,7 +34,7 @@
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
 
 ### [Parallelization](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
-* [https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites)
+* [Prerequisites](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites)
 * [Limitations of ParaConverter](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#limitations-of-paraconverter)
 
 ### About

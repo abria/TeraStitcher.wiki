@@ -1,6 +1,5 @@
 We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher and of the usage of Python with MPI and GPUs to speedup computation intensive steps of the pipeline.
 
-<br><br>
 ## Command-line demo
 
 1. download the example dataset from [this link](https://drive.google.com/open?id=0Bw_NEuFt5pE6TEtQRkR6b2F0Q0U) (7 rar files) and unrar it to a location we will refer to as `<my_data>`. It is a `3`x`3` tiled mouse cerebellum image acquired using [CLSM](http://www.opticsinfobase.org/oe/abstract.cfm?uri=oe-20-18-20582). Each tile has size `512`x`512`x`1000` pixels and is stored as 2D tiff image series. Voxel size is `0.8`x`0.8`x`1.0` micrometers and reference system is `{Y, -X, Z}`. 

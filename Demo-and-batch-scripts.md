@@ -1,9 +1,7 @@
-We provide here a brief demonstration of the usage of both the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher and the [graphical user interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-graphical-user-interface-gui) of Vaa3D-TeraStitcher. This demo is performed on a small example dataset available at [this link](https://drive.google.com/open?id=0Bw_NEuFt5pE6TEtQRkR6b2F0Q0U).
-
->  <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> New demos will be added soon to cover most of the use cases. Meanwhile, you can find other demos (both of command line and GUI usage) and usage details in the [Stitching pipeline](https://github.com/abria/TeraStitcher/wiki/Stitching-pipeline) section.
+We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher and of the usage of Python with MPI and GPUs to speedup computation intensive steps of the pipeline.
 
 <br><br>
-#### Command-line demo
+## Command-line demo
 
 1. download the example dataset from [this link](https://drive.google.com/open?id=0Bw_NEuFt5pE6TEtQRkR6b2F0Q0U) (7 rar files) and unrar it to a location we will refer to as `<my_data>`. It is a `3`x`3` tiled mouse cerebellum image acquired using [CLSM](http://www.opticsinfobase.org/oe/abstract.cfm?uri=oe-20-18-20582). Each tile has size `512`x`512`x`1000` pixels and is stored as 2D tiff image series. Voxel size is `0.8`x`0.8`x`1.0` micrometers and reference system is `{Y, -X, Z}`. 
 
@@ -68,6 +66,58 @@ We provide here a brief demonstration of the usage of both the [command line int
    Please note that there are [many other ways](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge#demo-command-line) to store stitched data. 
 
 <br><br>
-#### Vaa3D-TeraStitcher demo
+## Use Python, MPI and GPUs
 
-Download the .zip at [this link](https://www.dropbox.com/s/magfhhteh9j05o5/demo1-stitching.zip?dl=1) which contains both instructions and materials for this demo.
+1. create a working directory 
+
+2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) and extract it in the working directory (a subdirectory _tostitch_ will created containing 54 subdirectories)
+
+3. download the file `xml_import.xml`, modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory
+
+4. download from [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools) a zip containing the precompiled binaries of executables:<br><br>
+`terastitcher` (minimum required version: `1.11.6`)<br>
+`teraconverter`(minimum required version: `3.1.19`)<br>
+`mergedisplacements` (minimum required version: `1.0.0`)
+
+5. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
+
+        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --
+
+6. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+
+        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
+
+   in the file `step2par2.txt` you find all details of execution including the total elapsed time.
+
+7. set the use of NVIDIA GPU<br>
+on Linux, MacOS X: `export USECUDA_X_NCC=1`<br>
+on Windows: `set USECUDA_X_NCC=1`
+
+8. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
+
+        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
+
+9. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
+
+        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
+
+   consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
+
+10. prepare for test execution of the Fusion step<br>
+In the working directory create the directory _stitched_<br>
+Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
+
+11. test sequential execution of the Fusion step
+
+        ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
+
+12. test parallel execution of the Fusion step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
+
+        mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
+
+   in the file `step6par2.txt` you find all details of execution including the total elapsed time.
+
+
+
+
+

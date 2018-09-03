@@ -1,4 +1,4 @@
-We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher and of the usage of Python with MPI and GPUs to speedup computation intensive steps of the pipeline.
+We provide here a brief demonstration of the usage of the [command line interface](https://github.com/abria/TeraStitcher/wiki/User-Interface#-command-line-interface-cli) of TeraStitcher and of the [Usage of Python with MPI and GPUs](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) to speedup computation intensive steps of the pipeline.
 
 ## Command-line demo
 

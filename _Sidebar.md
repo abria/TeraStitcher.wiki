@@ -19,7 +19,7 @@
    * [Basic user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#-basic-user-inputs)
    * [Advanced user inputs](https://github.com/abria/TeraStitcher/wiki/User-Interface#-advanced-user-inputs)
 * [Supported volume formats](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats)
-   * [Two-level hierarchy of folders](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)
+   * [Folder hierarchy](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#two-level-hierarchy-of-folders)
    * [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors)
 * [Demo and batch scripts](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts)
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)

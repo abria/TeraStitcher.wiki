@@ -5,7 +5,7 @@
 
 TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled microscopy images even on workstations with relatively limited resources of memory (\<8 GB) and processing power. It exploits the knowledge of approximate tile positions and uses ad-hoc strategies and algorithms designed for such very large datasets. The produced images can be saved into a multiresolution representation to be efficiently visualized (see <a href="https://github.com/abria/TeraStitcher/wiki/TeraFly">TeraFly</a>) and processed.
 
-<p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Integrated Research Centre of <a href="http://www.unicampus.it/">University Campus Bio-Medico of Rome</a> (Italy).</p>
+<p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Department of Engineering of <a href="http://www.unicampus.it/">University Campus Bio-Medico of Rome</a> (Italy).</p>
 
 ## Quick navigation
 <a href="https://github.com/abria/TeraStitcher/wiki/Download-and-install"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Download-and-install">Download and install</a>
@@ -22,13 +22,17 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 * data subset selection
 * sparse data support
 * i/o plugin-based architecture
-* stitching of multi-channel images <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
-* support for big tiff files (> 4 GB) <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
-* HDF5-based formats with [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)  <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
-
-
+* stitching of multi-channel images
+* support for big tiff files (> 4 GB) 
+* HDF5-based formats
+* parallelization on multi-core platform <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
+* fast alignment computation on NVIDIA GPUs <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
 
 ## News
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added support for executing the computation intensive alignment step on NVIDIA GPUs (see section XX the [TeraTools documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for details). See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature.<br>
+
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added parallel execution of multiple TeraStitcher instances with MPI and the MPI Python inteface mpi4py (see section XX the [TeraTools documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for details). See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature. <br>
+
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-04-07. New version 1.10.12 improves the loading of unstitched subvolumes. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-03-01. New version 1.10.11 improves the precision of computed tile displacements. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>

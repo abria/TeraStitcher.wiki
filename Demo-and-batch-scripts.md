@@ -69,7 +69,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 1. create a working directory 
 
-2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) and extract it in the working directory (a subdirectory _tostitch_ will created containing 54 subdirectories)
+2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
 
 3. download the file `xml_import.xml`, modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory
 

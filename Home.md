@@ -7,12 +7,6 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 
 <p>Images for this research were produced by the <a href="http://www.lens.unifi.it/index.php?include=research/dynamic_research&researcharea=Biophysics&active=research&menu=research/biophysics/biophysics_menu">Biophisics lab</a> of <a href="http://www.lens.unifi.it/">LENS</a>. The software was developed by the Department of Engineering of <a href="http://www.unicampus.it/">University Campus Bio-Medico of Rome</a> (Italy).</p>
 
-## Quick navigation
-<a href="https://github.com/abria/TeraStitcher/wiki/Download-and-install"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_setup.png"  width="60"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Download-and-install">Download and install</a>
-------------- | -------------
-<a href="https://github.com/abria/TeraStitcher/wiki/User's-guide"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_help.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/User's-guide">**User's guide**</a>
-<a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide"><img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/icon_contribute.png"></a> | <a href="https://github.com/abria/TeraStitcher/wiki/Developer's-guide">**Developer's guide**</a>
-
 ## Main features
 * designed for images exceeding the TeraByte size
 * fast and reliable 3D stitching based on a multi-MIP approach

@@ -25,17 +25,17 @@
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
 * [FAQ](https://github.com/abria/TeraStitcher/wiki/FAQ)
 
-### [Parallelization on CPU/GPU](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
-*[asd](asd)
-
 ### Developer's guide
 * [Write an I/O plugin: example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)
 * [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
 
-
 ### Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)
+
+### [Parallelization](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs)
+* [https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#prerequisites)
+* [Limitations of ParaConverter](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs#limitations-of-paraconverter)
 
 ### About
 * [Contributors](https://github.com/abria/TeraStitcher/wiki/Contributors)

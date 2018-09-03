@@ -110,11 +110,11 @@ Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
         ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
 
-12. test parallel execution of the Fusion step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
+12. test parallel execution of the Fusion step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 
-   in the file `step6par2.txt` you find all details of execution including the total elapsed time.
+    in the file `step6par2.txt` you find all details of execution including the total elapsed time.
 
 
 

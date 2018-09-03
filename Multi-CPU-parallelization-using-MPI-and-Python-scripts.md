@@ -28,7 +28,7 @@ See [How to Use Python, MPI and GPUs](https://github.com/abria/TeraStitcher/wiki
 
 See the following demo for how to use **ParaConverter**.<br><br>
 
-## Demo
+## Demo of ParaConverter
 * download and unpack the example dataset at [this link](https://drive.google.com/file/d/0Bw_NEuFt5pE6QTNkQ1phSmExaG8/view?usp=sharing)
 * follow the [demo of TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter) to see how long it takes to convert the example image with one instance of TeraConverter
 * follow the demo below and in your case choose the appropriate number of processes depending on your CPUs<br><br>

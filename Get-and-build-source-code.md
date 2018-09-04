@@ -1,4 +1,4 @@
-#### Prerequisites
+## Prerequisites
 * 64-bit operating system
 * 64-bit C++ compiler
 * [Qt](http://www.qt.io/download/) (either 4 or 5) installed for (or built with) your C++ compiler
@@ -6,8 +6,8 @@
 * [HDF5](https://support.hdfgroup.org/HDF5/release/cmakebuild.html) static libraries compiled with your C++ compiler
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if either the `WITH_HDF5` option or any HDF5-based I/O plugin are enabled (disabled by default)
 * [CMake](http://www.cmake.org/) 3.* installed on your system
-
-#### Step-by-step procedure
+<br><br>
+## Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>
 `$ git clone https://github.com/abria/TeraStitcher`<br><br>
 or, alternatively, download the [TAR ball](https://github.com/abria/TeraStitcher/tarball/master) or [ZIP file](https://github.com/abria/TeraStitcher/zipball/master) and extract it to your designated `<source>` folder 

@@ -37,6 +37,9 @@ Download the example [here](https://www.dropbox.com/s/gqko06jtk7b89c9/xml_import
 ##### `volume_format`
 volume format identifier. For 2D-tiling over 2D image series (as in this case), it is `TiledXY|2Dseries` For 2D-tiling over 3D image series is `TiledXY|3Dseries`.
 ___
+##### `input_plugin`
+identifier of the I/O plugin to be used to read the image files.
+___
 ##### `stacks_dir`
 absolute path of the acquisition root directory.
 ___
@@ -65,6 +68,15 @@ ___
 number of slices per tile. In the case of sparse matrices and incomplete tiles (sparse data), this is the maximum number of slices per tile. 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20"> With the term "*slice*" we mean the tile image data sampled at a certain coordinate along `D` (or `Z`). For 2D image series, a slice does correspond to an image file, which is not necessarily true for 3D image series.
 
+___
+##### `N_CHANS`
+number of channels
+___
+##### `N_BYTESxCHAN`
+number of bytes used to code the voxels of one channel
+___
+##### `ROW,COL`
+indices (starting from 0) of the position in the tile matrix of the stack of slices
 ___
 ##### `ABS_V`, `ABS_H`, `ABS_D`
 estimated absolute position (in voxels) of the current tile in the image space respect to the origin. <br><br>_Before_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this position is calculated using [`mechanical_displacements`](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#mechanical_displacements) for `X` and `Y` and assuming perfect alignment along `Z` (i.e., `ABS_D=0` for all tiles). <br><br>_After_ running the [Place tiles](https://github.com/abria/TeraStitcher/wiki/Step-5:-Place) step, this is the "globally optimal" tile position calculated by TeraStitcher and used to merge tiles in the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step. 

@@ -1,4 +1,4 @@
-In this section, we provide a brief overview of the stitching pipeline used by our tool. For further details, please see our [Publications](https://github.com/abria/TeraStitcher/wiki/Publications).
+In this section, we provide a brief overview of the stitching pipeline used by our tool. For further details, please see the [QuickGuide](https://www.dropbox.com/s/2g4iswe3ilv9a8b/QuickGuide.pdf?dl=1), the [TeraTools Documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1), and our [Publications](https://github.com/abria/TeraStitcher/wiki/Publications).
 
 TeraStitcher uses a pipeline of 6 steps and [XML descriptors](https://github.com/abria/TeraStitcher/wiki/Supported-volume-formats#xml-descriptors) to input/output processing metadata. An overview of the pipeline is given below (**click on the steps for more details**).
 

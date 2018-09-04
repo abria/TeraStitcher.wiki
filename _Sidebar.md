@@ -25,10 +25,6 @@
 * [Built-in I/O plugins](https://github.com/abria/TeraStitcher/wiki/Built-in-Input%5COutput-plugins)
 * [FAQ](https://github.com/abria/TeraStitcher/wiki/FAQ)
 
-### Developer's guide
-* [Write an I/O plugin: example](https://github.com/abria/TeraStitcher/wiki/Write-an-IO-plugin:-example)
-* [Plugin-API details](https://github.com/abria/TeraStitcher/wiki/Plugin-API-details)
-
 ### Other Tera tools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)
 * [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)

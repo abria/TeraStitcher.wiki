@@ -82,11 +82,11 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 6. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
 
-        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
+       ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
 7. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
-        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
+       mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
 
    in the file `step2par2.txt` you find all details of execution including the total elapsed time.
 
@@ -96,7 +96,7 @@ on Windows: `set USECUDA_X_NCC=1`
 
 9. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
 
-        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
+       ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
 10. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
 
@@ -108,11 +108,13 @@ on Windows: `set USECUDA_X_NCC=1`
 In the working directory create the directory _stitched_<br>
 Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
-12. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
+12. Download the file `xml_merging.xml` from [this link](https://www.dropbox.com/s/da5zarpzt6mged6/xml_merging.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) as done at step 3, and put it in the working directory
+
+13. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
 
         ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
 
-13. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+14. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 

@@ -1,1 +1,0 @@
-Wiki maintained by [Alessandro Bria](https://github.com/abria)

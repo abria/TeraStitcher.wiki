@@ -84,9 +84,17 @@ ___
 [`H0`,`H1`) `x` [`V0`,`V1`) `x` [`D0`,`D1`) define the _x_-_y_-_z_ subset of the input data to process.
 
 ___
-##### `--parallel`
-Allows parallel execution of multiple instances of TeraConverter.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> activating this flag does not mean that multiple parallel instances will be launched automatically. Instead, this flag **must** be activated when multiple instances of TeraConverter are launched in parallel on the same input (partitioned into _n_ subsets for _n_ CPUs) and output. To fully automatize this process, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter).
+##### `--mdata_fname=<string>`
+File containing general metadata of the image.
+___
+##### `--ch_dir=<string>`
+Subdirectory to store the channel (single channel in tiled 4D format only).
+___
+##### `--clist=<string>`
+Subset of channels to be converted (default: all).
+___
+##### `--halve=<string>`
+Halving method (mean/max, default: mean).
 <br><br>
 
 ## Demo

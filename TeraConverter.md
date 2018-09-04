@@ -2,7 +2,7 @@ TeraConverter is a command-line tool for **converting** terabytes (and more) of 
 * **convert** one format (e.g. TIFF series) to another (e.g. [Imaris IMS file format](http://open.bitplane.com/Default.aspx?tabid=268))
 * generate a **multiresolution pyramid** suited for **real-time visualization** with [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly) and [BigDataViewer](http://imagej.net/BigDataViewer) 
 * **stitch** multiple image stacks given their positions (this replaces the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step of [TeraStitcher](https://github.com/abria/TeraStitcher/wiki))
-* perform _any_ of the previous tasks on a _x_-_y_-_z_ **subset** of the input data, with one or multiple CPUs (for more details about **parallel execution**, see [ParaConverter](https://github.com/abria/TeraStitcher/wiki/ParaConverter))
+* perform _any_ of the previous tasks on a _x_-_y_-_z_ **subset** of the input data, with one or multiple CPUs (for more details about **parallel execution**, see [here](https://github.com/abria/TeraStitcher/wiki/Multi-CPU-parallelization-using-MPI-and-Python-scripts))
 <br><br>
 
 ## Quick navigation

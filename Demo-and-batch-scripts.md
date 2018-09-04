@@ -82,7 +82,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 6. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
 
-        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --
+        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
 7. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
 

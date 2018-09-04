@@ -71,9 +71,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
 
-3. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below)
-
-<img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
+3. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below) <br><br> <img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
 
 4. download from [this link](https://www.dropbox.com/s/gevsxsbcodt9a77/MacOS_binaries_for_test.zip?dl=1) a zip containing the precompiled binaries of executables:<br><br>
 `terastitcher` (minimum required version: `1.11.6`)<br>
@@ -104,7 +102,7 @@ on Windows: `set USECUDA_X_NCC=1`
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
 
-   consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
+    consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
 
 11. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
 In the working directory create the directory _stitched_<br>

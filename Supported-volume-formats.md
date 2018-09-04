@@ -120,9 +120,3 @@ comma-separated block dimensions. Blank if tile is empty.
 ___
 ##### `BLOCKS_ABS_D`
 comma-separated block coordinates along `D` (or `Z`). Blank if tile is empty.
-___
-##### `N_CHANS`
-number of channels in the current tile.
-___
-##### `N_BYTESxCHAN`
-number of bytes per channel in the current tile.

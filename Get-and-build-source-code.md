@@ -6,6 +6,8 @@
 * [HDF5](https://support.hdfgroup.org/HDF5/release/cmakebuild.html) static libraries compiled with your C++ compiler
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if either the `WITH_HDF5` option or any HDF5-based I/O plugin are enabled (disabled by default)
 * [CMake](http://www.cmake.org/) 3.* installed on your system
+* _**you have read and accepted the terms and conditions stated in our [LICENSE](https://github.com/abria/TeraStitcher/wiki/LICENSE), in particular for what concerns the publications you should cite in your papers**_
+
 <br><br>
 ## Step-by-step procedure
 1. Clone the repository from the git shell to your designated `<source>` folder<br><br>

@@ -3,7 +3,8 @@
 * 64-bit C++ compiler
 * [Qt](http://www.qt.io/download/) (either 4 or 5) installed for (or built with) your C++ compiler
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if the `WITH_GUI` option is enabled (disabled by default)
-
+* [HDF5](https://support.hdfgroup.org/HDF5/release/cmakebuild.html) static libraries compiled with your C++ compiler
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> only needed if either the `WITH_HDF5` option or any HDF5-based I/O plugin are enabled (disabled by default)
 * [CMake](http://www.cmake.org/) 3.* installed on your system
 
 #### Step-by-step procedure

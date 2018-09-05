@@ -67,54 +67,56 @@ We provide here a brief demonstration of the usage of the [command line interfac
 <br><br>
 ## Use Python, MPI and GPUs
 
-1. create a working directory 
+1. check prerequisites for using [Python and MPI](https://github.com/abria/TeraStitcher/wiki/Multi-CPU-parallelization-using-MPI-and-Python-scripts#prerequisites) and [GPUs](https://github.com/abria/TeraStitcher/wiki/Multi-GPU-parallelization-using-CUDA#prerequisites)
 
-2. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
+2. create a working directory 
 
-3. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below) <br><br> <img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
+3. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
 
-4. download from [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools) the zip for your platform (Windows, Linux, MacOS X) containing the precompiled binaries of executables:<br><br>
+4. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below) <br><br> <img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
+
+5. download from [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools) the zip for your platform (Windows, Linux, MacOS X) containing the precompiled binaries of executables:<br><br>
 `terastitcher` (minimum required version: `1.11.6`)<br>
 `teraconverter`(minimum required version: `3.1.19`)<br>
 `mergedisplacements` (minimum required version: `1.0.0`)
 
-5. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
+6. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
 
-6. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
+7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
 
        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
-7. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+8. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; use `mpiexec` on Windows)
 
        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
 
    in the file `step2par2.txt` you find all details of execution including the total elapsed time.
 
-8. set the use of NVIDIA GPU<br>
+9. set the use of NVIDIA GPU<br>
 on Linux, MacOS X: `export USECUDA_X_NCC=1`<br>
 on Windows: `set USECUDA_X_NCC=1`
 
-9. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
+10. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
 
        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
-10. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np)
+11. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np, use `mpiexec` on Windows)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
 
     consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
 
-11. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
+12. prepare for test execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step<br>
 In the working directory create the directory _stitched_<br>
 Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
-12. Download the file `xml_merging.xml` from [this link](https://www.dropbox.com/s/da5zarpzt6mged6/xml_merging.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) as done at step 3, and put it in the working directory
+13. Download the file `xml_merging.xml` from [this link](https://www.dropbox.com/s/da5zarpzt6mged6/xml_merging.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) as done at step 3, and put it in the working directory
 
-13. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
+14. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step
 
         ./terastitcher -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/seq --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic --noprogressbar
 
-14. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`)
+15. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; use `mpiexec` on Windows)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 

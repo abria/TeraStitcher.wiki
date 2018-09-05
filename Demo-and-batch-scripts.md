@@ -80,11 +80,11 @@ We provide here a brief demonstration of the usage of the [command line interfac
 `teraconverter`(minimum required version: `3.1.19`)<br>
 `mergedisplacements` (minimum required version: `1.0.0`)
 
-6. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
+6. download from [this link](https://www.dropbox.com/s/dqstlfjbsc1cz04/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
 
 7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA (on Windows '/' should be changed with '\\')
 
-       ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
+        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
 8. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without CUDA_ (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; on Windows use `mpiexec` and '/' should be changed with '\\')
 
@@ -98,7 +98,7 @@ on Windows: `set USECUDA_X_NCC=1`
 
 10. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _with_ CUDA (on Windows '/' should be changed with '\\')
 
-       ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
+        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
 11. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _with_ CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np; on Windows use `mpiexec` and '/' should be changed with '\\')
 

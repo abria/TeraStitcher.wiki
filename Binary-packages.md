@@ -1,6 +1,6 @@
-## TeraStitcher-installer (GUI version) |
+## TeraStitcher-installer (GUI version)
 To install, just run the installer and follow the instructions.
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> This version is aligned with the open source repository, thus it is limited to version up to 1.10.*.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> This version is aligned with the source repository, thus it is limited to version up to 1.10.*.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
@@ -13,7 +13,7 @@ Platform | O.S.| File
 ## TeraStitcher-portable (command-line version)
 Portable executables (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies.
 
-> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> These executables include the CUDA implementation of the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step and other improvements that are not present in the open source code repository, which is only maintained up to version 1.10.*. Thus, the version of these executables is ahead of the version of the GUI installer.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> These executables include the CUDA implementation of the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step and other improvements that are not present in the source code repository, which is only maintained up to version 1.10.*. Thus, the version of these executables is ahead of the version of the GUI installer.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 

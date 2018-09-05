@@ -4,9 +4,9 @@ To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.16-win64.exe](https://www.dropbox.com/s/6j65svinhe2a55o/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.16-Linux.sh](https://www.dropbox.com/s/0ajmyqv3ue25clt/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.16-Darwin.dmg](https://www.dropbox.com/s/fmafkyu46eb4bd7/TeraStitcher-portable-1.11.6-Darwin.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.16-win64.exe](https://www.dropbox.com/s/70m8p81q3o159xf/TeraStitcher-Qt5-standalone-1.10.16-win64.exe?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.16-Linux.sh](https://www.dropbox.com/s/n8mwsdkm9s9oh1o/TeraStitcher-Qt4-standalone-1.10.16-Linux.sh?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.16-Darwin.dmg](https://www.dropbox.com/s/4kb8nmxl8gk0sr9/TeraStitcher-Qt5-standalone-1.10.16-Darwin.dmg?dl=1)
 
 ***
 
@@ -17,9 +17,9 @@ Portable executables (include both TeraStitcher and [TeraConverter](https://gith
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/kfx5dx4utpy2c3l/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.6-Linux.zip](https://www.dropbox.com/s/a8bwp6qsqmk2lt8/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.6-Darwin.zip](https://www.dropbox.com/s/il529zqud2sgsfe/TeraStitcher-portable-1.11.6-Darwin.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/6j65svinhe2a55o/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.6-Linux.zip](https://www.dropbox.com/s/0ajmyqv3ue25clt/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.6-Darwin.zip](https://www.dropbox.com/s/fmafkyu46eb4bd7/TeraStitcher-portable-1.11.6-Darwin.zip?dl=1)
 
 ***
 

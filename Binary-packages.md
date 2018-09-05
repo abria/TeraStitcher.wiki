@@ -1,5 +1,6 @@
-## TeraStitcher-installer (with GUI)
-An installer that ships everything needed (executables, dependent libraries, license, etc.). To install, just run the installer and follow the instructions.
+## TeraStitcher-installer (GUI version) |
+To install, just run the installer and follow the instructions.
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> This version is aligned with the open source repository, thus it is limited to version up to 1.10.*.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
@@ -9,14 +10,16 @@ Platform | O.S.| File
 
 ***
 
-## TeraStitcher-portable (no GUI / only command-line tools)
+## TeraStitcher-portable (command-line version)
 Portable executables (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies.
+
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> These executables include the CUDA implementation of the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step and other improvements that are not present in the open source code repository, which is only maintained up to version 1.10.*. Thus, the version of these executables is ahead of the version of the GUI installer.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.10.16-win64.zip](https://www.dropbox.com/sh/sifu33u8djq9tlr/AAApxvI6X079gUla9VUPNitka?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.10.16-Linux.zip](https://www.dropbox.com/sh/jx6bvuuy0n8g2rq/AABTIKaDdfsk3HTXW9TjTN4da?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.10.16-Darwin.zip](https://www.dropbox.com/sh/8w2ry0wva9vrt0p/AABlThe73PcBIwZq1vAS64pya?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/kfx5dx4utpy2c3l/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.6-Linux.zip](https://www.dropbox.com/s/a8bwp6qsqmk2lt8/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.6-Darwin.zip](https://www.dropbox.com/s/il529zqud2sgsfe/TeraStitcher-portable-1.11.6-Darwin.zip?dl=1)
 
 ***
 

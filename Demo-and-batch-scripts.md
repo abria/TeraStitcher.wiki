@@ -82,11 +82,11 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 6. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
 
-7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA
+7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA
 
        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
-8. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; use `mpiexec` on Windows)
+8. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without CUDA_ (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; use `mpiexec` on Windows)
 
        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
 
@@ -96,11 +96,11 @@ We provide here a brief demonstration of the usage of the [command line interfac
 on Linux, MacOS X: `export USECUDA_X_NCC=1`<br>
 on Windows: `set USECUDA_X_NCC=1`
 
-10. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step with CUDA
+10. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _with_ CUDA
 
        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq_cuda.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 
-11. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step without CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np, use `mpiexec` on Windows)
+11. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _with_ CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np, use `mpiexec` on Windows)
 
         mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
 

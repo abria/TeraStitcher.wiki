@@ -82,7 +82,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 6. download from [this link](https://www.dropbox.com/s/cqog0ndualhowii/Parastitcher3.1.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
 
-7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA (on Windows '/' should be changed with '\')
+7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA (on Windows '/' should be changed with '\\')
 
        ./terastitcher -2 --projin=./xml_import.xml --projout=./xml_displcomp_seq.xml --sV=58 --sH=33 --sD=0 --noprogressbar
 

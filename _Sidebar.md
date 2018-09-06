@@ -27,7 +27,7 @@
 
 ### Developer's guide
 * [Write an I/O plugin](https://github.com/abria/TeraStitcher/wiki/Write-an-I-O-plugin)
-* [Documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1)
+* [Documentation](https://www.dropbox.com/s/8gochjdilb4uad1/TeraTools%20documentation%20%28draft%20180819%29.pdf?dl=1)
 
 ### Other TeraTools
 * [TeraFly](https://github.com/abria/TeraStitcher/wiki/TeraFly)

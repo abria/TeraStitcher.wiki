@@ -80,7 +80,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 `teraconverter`(minimum required version: `3.1.19`)<br>
 `mergedisplacements` (minimum required version: `1.0.0`)
 
-6. download from [this link](https://www.dropbox.com/s/fl28qrvn0dqnhez/Parastitcher3.2.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
+6. download from [this link](https://www.dropbox.com/s/vmvh9q5wgw0orrp/Parastitcher3.2.0.pyc?dl=1) the Python script that executes in parallel multiple instances of TeraStitcher
 
 7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA (on Windows '/' should be changed with '\\')
 
@@ -88,7 +88,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 8. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without CUDA_ (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; on Windows use `mpiexec` and '/' should be changed with '\\')
 
-       mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
+       mpirun -np 3 python ./Parastitcher3.2.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2.xml --sV=58 --sH=33 --sD=0 > ./step2par2.txt
 
    in the file `step2par2.txt` you find all details of execution including the total elapsed time.
 
@@ -102,7 +102,7 @@ on Windows: `set USECUDA_X_NCC=1`
 
 11. test parallel execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _with_ CUDA (the command specifies a 2-way parallelism, to increase parallelism just change the value of option -np; on Windows use `mpiexec` and '/' should be changed with '\\')
 
-        mpirun -np 3 python ./Parastitcher3.1.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
+        mpirun -np 3 python ./Parastitcher3.2.0.pyc -2 --projin=./xml_import.xml --projout=./xml_displcomp_par2_cuda.xml --sV=58 --sH=33 --sD=0 > ./step2par2_cuda.txt
 
     consider that with just one NVIDIA GPU does not make sense to test more than a 2-way parallelism
 
@@ -118,7 +118,7 @@ Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
 15. test parallel execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (the command specifies a 2-way parallelism, to increase parallelism just change the value of option `-np`; on Windows use `mpiexec` and '/' should be changed with '\\')
 
-        mpirun -np 3 python ./Parastitcher3.1.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
+        mpirun -np 3 python ./Parastitcher3.2.0.pyc -6 --projin=./xml_merging.xml --volout_plugin="TiledXY|3Dseries" --volout=./stitched/par --resolutions=012 --slicewidth=256 --sliceheight=256 --slicedepth=256 --isotropic > ./step6par2.txt
 
     in the file `step6par2.txt` you find all details of execution including the total elapsed time.
 

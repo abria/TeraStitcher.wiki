@@ -18,7 +18,7 @@ To check that your MPI works and which implementation is running, just type `mpi
 4. both a working TeraStitcher and TeraConverter executables ([download](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools)) in the system `PATH` (i.e. you must be able to call `terastitcher` and `teraconverter` from command-line from any place)<br><br>
 
 ## Download
-* [[link]](https://www.dropbox.com/s/dqstlfjbsc1cz04/Parastitcher3.1.0.pyc?dl=1) ParaStitcher Python driver 
+* [[link]](https://www.dropbox.com/s/fl28qrvn0dqnhez/Parastitcher3.2.0.pyc?dl=1) ParaStitcher Python driver 
 * [[link]](https://www.dropbox.com/s/865g7duwf2wl1hd/Paraconverter2.3.2.pyc?dl=1) ParaConverter Python driver<br><br>
 
 ## Usage

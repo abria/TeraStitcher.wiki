@@ -23,9 +23,9 @@ TeraStitcher  is a free tool that enables the stitching of Teravoxel-sized tiled
 * fast alignment computation on NVIDIA GPUs <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset">
 
 ## News
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added support for executing the computation intensive alignment step on NVIDIA GPUs (see section XX the [TeraTools documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for details). See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature.<br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added support for executing the computation intensive alignment step on NVIDIA GPUs See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature.<br>
 
-<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added parallel execution of multiple TeraStitcher instances with MPI and the MPI Python inteface mpi4py (see section XX the [TeraTools documentation](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for details). See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature. <br>
+<img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-08-31. Added parallel execution of multiple TeraStitcher instances with MPI and the MPI Python inteface mpi4py. See the [this page](https://github.com/abria/TeraStitcher/wiki/Demo-and-batch-scripts#use-python-mpi-and-gpus) for a demo of this feature. <br>
 
 <img src="http://www.animatedgif.net/new/new2_e0.gif" class="imgreset"> 2018-04-07. New version 1.10.12 improves the loading of unstitched subvolumes. See the latest [binary](https://github.com/abria/TeraStitcher/wiki/Binary-packages) release!<br>
 

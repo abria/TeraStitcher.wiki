@@ -17,9 +17,9 @@ Portable executables (include both TeraStitcher and [TeraConverter](https://gith
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/6j65svinhe2a55o/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.6-Linux.zip](https://www.dropbox.com/s/0ajmyqv3ue25clt/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.6-Darwin.zip](https://www.dropbox.com/s/fmafkyu46eb4bd7/TeraStitcher-portable-1.11.6-Darwin.zip?dl=1)
+`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/gtji5hn2wut2gty/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.6-Linux.zip](https://www.dropbox.com/s/ubtmb76hef2mnw3/TeraStitcher-portable-1.11.6-Linux.zip?dl=1)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.6-Darwin.zip](https://www.dropbox.com/s/gtji5hn2wut2gty/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
 
 ***
 

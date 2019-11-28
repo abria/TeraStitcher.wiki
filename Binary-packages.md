@@ -17,10 +17,22 @@ Portable executables (include both TeraStitcher and [TeraConverter](https://gith
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-portable-1.11.6-win64.zip](https://www.dropbox.com/s/gtji5hn2wut2gty/TeraStitcher-portable-1.11.6-win64.zip?dl=1)
 `x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EbNl1bISJ0tNmJyeXfSKf10BNjNr3MvNb-7x5CmJFH-WFA?e=W76bih)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/ETkN-Z1tgitCmzmhtVWzXEEB2S4fu58WEVFd5G02R2gO5Q?e=3VY9RC)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EY2NoIliw51Elu7vuTTeFlgB_6Cz3Y-DAbgbXkVOcT5g-Q?e=GXrgH8)
+
+***
+
+## TeraStitcher-portable with support for Bioformats (command-line version)
+Portable executables that can read files using the Bioformats package (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies except that you need JRE installed. More information can be found in the TeraTools Guide.
+
+> <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> These executables include the CUDA implementation of the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step and other improvements not present in the source code repository, which is only maintained up to version 1.10.*. Thus, the version of these executables is ahead of the version of the GUI installer.
+
+Platform | O.S.| File                                 
+------------- | ------------- | ------------- 
+`x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EWYZPWLzECZHn51BrcQLae4BG7YVanO_Z1E7B6-PEXva_g?e=ZW08Cu)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/Eem6pKoi2SFLkNy5Uv6Ez-4BrYgKRNMyUxgvFooGiB0jNA?e=zJpuFn)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EVqg847IRWZMuUnVJmkSAqYBXbNIYIvbCNIiRfpnWl6s7Q?e=zOX5yD)
 
 ***
 

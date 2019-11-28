@@ -5,7 +5,7 @@ To install, just run the installer and follow the instructions.
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.16-win64.exe](https://www.dropbox.com/s/70m8p81q3o159xf/TeraStitcher-Qt5-standalone-1.10.16-win64.exe?dl=1)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.16-Linux.sh](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EaKMYDBGLNVPn9ueYJ_BnssB-g0DCJpSVe9hm2jBZqfGsw?e=qvp3te)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.16-Linux.sh](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EaKMYDBGLNVPn9ueYJ_BnssB-g0DCJpSVe9hm2jBZqfGsw?e=taML1q)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.16-Darwin.dmg](https://www.dropbox.com/s/4kb8nmxl8gk0sr9/TeraStitcher-Qt5-standalone-1.10.16-Darwin.dmg?dl=1)
 
 ***

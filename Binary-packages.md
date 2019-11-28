@@ -4,7 +4,7 @@ To install, just run the installer and follow the instructions.
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.16-win64.exe](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EZ1WfXU1cr1CjU15uMWh2UABsTZVaqIgrlqvPLWk4b52OA?e=qpDf5Q)
+`x64`| `Windows 7`+ | [TeraStitcher-Qt5-1.10.18-win64.exe](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EZ1WfXU1cr1CjU15uMWh2UABsTZVaqIgrlqvPLWk4b52OA?e=qpDf5Q)
 `x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-Qt4-1.10.18-Linux.sh](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EaKMYDBGLNVPn9ueYJ_BnssB-g0DCJpSVe9hm2jBZqfGsw?e=taML1q)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-Qt5-1.10.18-Darwin.dmg](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EVZTCEw4XotJrPRorDoQ72oB6UjkosBnBP2a9SHCt8j9LQ?e=s5ZSzs)
 

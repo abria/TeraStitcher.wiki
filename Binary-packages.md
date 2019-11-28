@@ -24,7 +24,7 @@ Platform | O.S.| File
 ***
 
 ## TeraStitcher-portable with support for Bioformats (command-line version)
-Portable executables that can read files using the Bioformats package (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies except that you need JRE installed. More information can be found in the TeraTools Guide.
+Portable executables that can read files using the Bioformats package (include both TeraStitcher and [TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)): you can run them from any device w/o dependencies except that you need JRE installed. More information can be found in the [TeraTools Documentation](https://unicampus365-my.sharepoint.com/:b:/g/personal/g_iannello_unicampus_it/EYT9KbapjBdGvTAD2_MdbKgB5gY_h9rlvHzqp6mUNqVhIw?e=s8GrFC).
 
 > <img src="https://raw.githubusercontent.com/abria/TeraStitcher/gh-pages/images/warning.gif" width="20" height="20"> These executables include the CUDA implementation of the [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step and other improvements not present in the source code repository, which is only maintained up to version 1.10.*. Thus, the version of these executables is ahead of the version of the GUI installer.
 

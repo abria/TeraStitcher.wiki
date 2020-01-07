@@ -18,7 +18,7 @@ Portable executables (include both TeraStitcher and [TeraConverter](https://gith
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EbNl1bISJ0tNmJyeXfSKf10BNjNr3MvNb-7x5CmJFH-WFA?e=W76bih)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/ETkN-Z1tgitCmzmhtVWzXEEB2S4fu58WEVFd5G02R2gO5Q?e=3VY9RC)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.tar.gz](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EeLssdv2skFBujhkk1OGkhsB_u5Lm4LwASh9EGFRKuEPEA?e=gOBnIM)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EY2NoIliw51Elu7vuTTeFlgB_6Cz3Y-DAbgbXkVOcT5g-Q?e=GXrgH8)
 
 ***
@@ -31,7 +31,7 @@ Portable executables that can read files using the Bioformats package (include b
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
 `x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EWYZPWLzECZHn51BrcQLae4BG7YVanO_Z1E7B6-PEXva_g?e=ZW08Cu)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/Eem6pKoi2SFLkNy5Uv6Ez-4BrYgKRNMyUxgvFooGiB0jNA?e=zJpuFn)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.tar.gz](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EeOijoWwL9xBheoGjty4KU4BlsV_x1iJk7hJTc38OFwWsg?e=Kjbfr4)
 `x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EVqg847IRWZMuUnVJmkSAqYBXbNIYIvbCNIiRfpnWl6s7Q?e=zOX5yD)
 
 ***

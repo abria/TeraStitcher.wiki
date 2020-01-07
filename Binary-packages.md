@@ -30,9 +30,9 @@ Portable executables that can read files using the Bioformats package (include b
 
 Platform | O.S.| File                                 
 ------------- | ------------- | ------------- 
-`x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EWYZPWLzECZHn51BrcQLae4BG7YVanO_Z1E7B6-PEXva_g?e=ZW08Cu)
-`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-Linux.tar.gz](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EeOijoWwL9xBheoGjty4KU4BlsV_x1iJk7hJTc38OFwWsg?e=Kjbfr4)
-`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EVqg847IRWZMuUnVJmkSAqYBXbNIYIvbCNIiRfpnWl6s7Q?e=zOX5yD)
+`x64`| `Windows 7`+<br>(does not include<br>CUDA code) | [TeraStitcher-portable-1.11.10-with-BF-win64.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EWYZPWLzECZHn51BrcQLae4BG7YVanO_Z1E7B6-PEXva_g?e=ZW08Cu)
+`x86_64`| `Linux Redhat`<br>`Linux Fedora`<br>`Linux Ubuntu`<br>`Linux CentOS` | [TeraStitcher-portable-1.11.10-with-BF-Linux.tar.gz](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EeOijoWwL9xBheoGjty4KU4BlsV_x1iJk7hJTc38OFwWsg?e=Kjbfr4)
+`x86_64`| `MacOS X 10.6`+| [TeraStitcher-portable-1.11.10-with-BF-Darwin.zip](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EVqg847IRWZMuUnVJmkSAqYBXbNIYIvbCNIiRfpnWl6s7Q?e=zOX5yD)
 
 ***
 

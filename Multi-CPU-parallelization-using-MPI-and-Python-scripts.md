@@ -2,7 +2,7 @@ The [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) and the [M
 
 A similar approach has been applied to the conversion task to speedup format conversion. To this aim we implemented **ParaConverter**, another driver program written in Python which lunches multiple instances of **[TeraConverter](https://github.com/abria/TeraStitcher/wiki/TeraConverter)**. 
 
-**ParaStither** and **ParaConverter** have been developed in collaboration with [CINECA](https://www.cineca.it/) within the [HBP project](https://www.humanbrainproject.eu/en/).
+**ParaStither** and **ParaConverter** can be used with both Python2 and Python3 and they have been developed in collaboration with [CINECA](https://www.cineca.it/) within the [HBP project](https://www.humanbrainproject.eu/en/).
 
 Since [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align), [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter) are I/O intensive operations, both tools can approach ideal speedups (`n`CPUs = `n`x faster) only if the I/O subsystem provides enough parallelism in both secondary storage access and data transfer. This is especially true for [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) and [conversion](https://github.com/abria/TeraStitcher/wiki/TeraConverter). See the [Limitations](https://github.com/abria/TeraStitcher/wiki/Parallelization-and-use-of-GPUs/_edit#limitations-of-paraconverter) section for more details.<br><br>
 
@@ -18,8 +18,8 @@ To check that your MPI works and which implementation is running, just type `mpi
 4. both a working TeraStitcher and TeraConverter executables ([download](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-no-gui--only-command-line-tools)) in the system `PATH` (i.e. you must be able to call `terastitcher` and `teraconverter` from command-line from any place)<br><br>
 
 ## Download
-* [[link]](https://www.dropbox.com/s/vmvh9q5wgw0orrp/Parastitcher3.2.0.pyc?dl=1) ParaStitcher Python driver 
-* [[link]](https://www.dropbox.com/s/83w5ka9shleftao/Paraconverter2.3.2.pyc?dl=1) ParaConverter Python driver<br><br>
+* [[link]](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EdkoPvMSTzZBontOWsu0SXsB6lgE7tvtSsh_4IL0R9LMYA?e=HQ3rlZ) ParaStitcher Python driver 
+* [[link]](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EQa_EbvYn-hJhGx4bt9woLEB7IIXdUhNVK5N9bc7ZzzTcQ?e=b2UTmT) ParaConverter Python driver<br><br>
 
 ## Usage
 See Section 3 and Appendix D of the [TeraTools guide](https://www.dropbox.com/s/0qmp1o27rcebnrp/TeraTools.pdf?dl=1) for usage of the scripts and further details. 

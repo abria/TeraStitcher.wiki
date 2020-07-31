@@ -80,7 +80,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 `teraconverter`(minimum required version: `3.1.19`)<br>
 `mergedisplacements` (minimum required version: `1.0.0`)
 
-6. download from [this link](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EdkoPvMSTzZBontOWsu0SXsB6lgE7tvtSsh_4IL0R9LMYA?e=HQ3rlZ) the Python script that executes in parallel multiple instances of TeraStitcher
+6. download from [this link](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/ESpl5jRw1chIsEAH-shQWYoB9caCgPMJhzijqoNZ5vR2RQ?e=BJ30ed) the Python script that executes in parallel multiple instances of TeraStitcher
 
 7. test sequential execution of [Align](https://github.com/abria/TeraStitcher/wiki/Step-2:-Align) step _without_ CUDA (on Windows '/' should be changed with '\\')
 

@@ -73,7 +73,7 @@ We provide here a brief demonstration of the usage of the [command line interfac
 
 3. download the test dataset from [this link](https://drive.google.com/file/d/1lvT5aXjcIXVIWocaVNo4hqEUXJsfDjJi/view?usp=sharing) (1,3 GB) and extract it in the working directory (a subdirectory _tostitch_ will be created containing 54 subdirectories)
 
-4. download the file `xml_import.xml` from [this link](https://www.dropbox.com/s/hebl7r5l15dbi2j/xml_import.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below) <br><br> <img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
+4. download the file `xml_import.xml` from [this link](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/ETYWnlOXTftJsTlTLVYVnaUB9in8Y0FIg1-jrkcCBSrezg?e=Z3cupW), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) and put it in the working directory (see snapshot below) <br><br> <img src="https://github.com/abria/TeraStitcher/blob/gh-pages/images/test_xml_import.png" width=70% height=70%>
 
 5. download from [this link](https://github.com/abria/TeraStitcher/wiki/Binary-packages#terastitcher-portable-command-line-version) the zip for your platform (Windows, Linux, MacOS X) containing the precompiled binaries of executables:<br><br>
 `terastitcher` (minimum required version: `1.11.6`)<br>

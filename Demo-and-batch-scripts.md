@@ -110,7 +110,7 @@ on Windows: `set USECUDA_X_NCC=1`
 In the working directory create the directory _stitched_<br>
 Create the subdirectories _seq_ and _par_ of the directory _stitched_<br>
 
-13. Download the file `xml_merging.xml` from [this link](https://www.dropbox.com/s/da5zarpzt6mged6/xml_merging.xml?dl=1), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) as done at step 3, and put it in the working directory
+13. Download the file `xml_merging.xml` from [this link](https://unicampus365-my.sharepoint.com/:u:/g/personal/g_iannello_unicampus_it/EacRE5YhzTdAvsR_H8hTU6AB_-kpx_27fGw-QSnBuHUSzg?e=HHucZ6), modify it specifying the actual complete path of the directory _tostitch_ at line 4 (attribute `value` of tag `stacks_dir`) as done at step 3, and put it in the working directory
 
 14. test sequential execution of the [Merge](https://github.com/abria/TeraStitcher/wiki/Step-6:-Merge) step (on Windows '/' should be changed with '\\')
 

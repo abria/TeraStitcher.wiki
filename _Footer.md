@@ -1,1 +1,1 @@
-Wiki maintained by [Alessandro Bria](https://github.com/abria).
+Wiki maintained by [Alessandro Bria](https://github.com/abria) and [Giulio Iannello](https://github.com/iannellog).
